@@ -194,7 +194,7 @@ $("hide").onchange=e=>$("list").classList.toggle("hidezh",e.target.checked);
 
 /* translate (free APIs, no key) */
 let ctl=null;
-const CACHE_KEY="kk-word-cache-v2";
+const CACHE_KEY="kk-word-cache-v3";
 let wcache={};
 try{wcache=JSON.parse(localStorage.getItem(CACHE_KEY)||"{}")}catch(e){}
 function saveCache(){try{localStorage.setItem(CACHE_KEY,JSON.stringify(wcache))}catch(e){}}
@@ -204,7 +204,7 @@ const CONTRACTION={"let's":"let","i'm":"i","don't":"do","can't":"can","won't":"w
 function ipaToKk(ipa){
   if(!ipa)return "";
   let s=ipa.replace(/^\/|\/$/g,"").replace(/[\[\]]/g,"");
-  s=s.replace(/ɹ/g,"r").replace(/ɡ/g,"g").replace(/ˈ/g,"ˋ").replace(/ˌ/g,"ˏ").replace(/eɪ/g,"e").replace(/oʊ/g,"o").replace(/əʊ/g,"o").replace(/əu/g,"o").replace(/ɜː/g,"ɝ").replace(/ɜ/g,"ɝ").replace(/ʉ/g,"u").replace(/ɐ/g,"ə").replace(/ː/g,"").replace(/\./g,"");
+  s=s.replace(/ɹ/g,"r").replace(/ɡ/g,"g").replace(/ˈ/g,"ˋ").replace(/ˌ/g,"ˏ").replace(/eɪ/g,"e").replace(/oʊ/g,"o").replace(/əʊ/g,"o").replace(/əu/g,"o").replace(/əʉ/g,"o").replace(/ɐʉ/g,"o").replace(/ɜː/g,"ɝ").replace(/ɜ/g,"ɝ").replace(/ʉ/g,"u").replace(/ɐ/g,"ə").replace(/ː/g,"").replace(/\./g,"");
   return s;
 }
 async function fetchJson(url,signal){const r=await fetch(url,{signal});if(!r.ok)throw new Error(r.status);return r.json()}
@@ -228,8 +228,13 @@ async function dictLookup(word,signal){
   try{
     const j=await fetchJson("https://api.dictionaryapi.dev/api/v2/entries/en/"+encodeURIComponent(word),signal);
     const e=j&&j[0];if(!e)return null;
-    let ipa=e.phonetic||"";
-    if(!ipa&&Array.isArray(e.phonetics)){const p=e.phonetics.find(x=>x.text);ipa=p?p.text:""}
+    let ipa="";
+    if(Array.isArray(e.phonetics)){
+      const us=e.phonetics.find(x=>x.text&&x.audio&&/-us\.mp3/.test(x.audio));
+      const any=e.phonetics.find(x=>x.text);
+      ipa=(us?us.text:(any?any.text:""))||"";
+    }
+    if(!ipa)ipa=e.phonetic||"";
     const pos=e.meanings&&e.meanings[0]&&e.meanings[0].partOfSpeech||"";
     return {kk:ipaToKk(ipa),pos:POS_ZH[pos]||pos};
   }catch(err){if(err.name==="AbortError")throw err;return null}
