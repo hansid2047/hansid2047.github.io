@@ -325,7 +325,7 @@ $("hide").onchange=e=>$("list").classList.toggle("hidezh",e.target.checked);
 
 /* translate (free APIs, no key) */
 let ctl=null;
-const CACHE_KEY="kk-word-cache-v4";
+const CACHE_KEY="kk-word-cache-v5";
 let wcache={};
 try{wcache=JSON.parse(localStorage.getItem(CACHE_KEY)||"{}")}catch(e){}
 function saveCache(){try{localStorage.setItem(CACHE_KEY,JSON.stringify(wcache))}catch(e){}}
@@ -335,7 +335,7 @@ const CONTRACTION={"let's":"let","i'm":"i","don't":"do","can't":"can","won't":"w
 function ipaToKk(ipa){
   if(!ipa)return "";
   let s=ipa.replace(/^\/|\/$/g,"").replace(/[\[\]]/g,"");
-  s=s.replace(/ɹ/g,"r").replace(/ɡ/g,"g").replace(/ˈ/g,"ˋ").replace(/ˌ/g,"ˏ").replace(/eɪ/g,"e").replace(/oʊ/g,"o").replace(/əʊ/g,"o").replace(/əu/g,"o").replace(/əʉ/g,"o").replace(/ɐʉ/g,"o").replace(/ɜː/g,"ɝ").replace(/ɜ/g,"ɝ").replace(/ʉ/g,"u").replace(/ɐ/g,"ə").replace(/ː/g,"").replace(/\./g,"");
+  s=s.replace(/ɹ/g,"r").replace(/ɡ/g,"g").replace(/ɒ/g,"ɑ").replace(/ˈ/g,"ˋ").replace(/ˌ/g,"ˏ").replace(/eɪ/g,"e").replace(/oʊ/g,"o").replace(/əʊ/g,"o").replace(/əu/g,"o").replace(/əʉ/g,"o").replace(/ɐʉ/g,"o").replace(/ɜː/g,"ɝ").replace(/ɜ/g,"ɝ").replace(/ʉ/g,"u").replace(/ɐ/g,"ə").replace(/ː/g,"").replace(/\./g,"");
   return s;
 }
 async function fetchJson(url,signal){const r=await fetch(url,{signal});if(!r.ok)throw new Error(r.status);return r.json()}
@@ -355,6 +355,40 @@ async function translateText(text,from,to,signal){
     return out;
   }
 }
+
+const ARP={AA:"ɑ",AE:"æ",AO:"ɔ",AW:"aʊ",AY:"aɪ",B:"b",CH:"tʃ",D:"d",DH:"ð",EH:"ɛ",EY:"e",F:"f",G:"g",HH:"h",IH:"ɪ",IY:"i",JH:"dʒ",K:"k",L:"l",M:"m",N:"n",NG:"ŋ",OW:"o",OY:"ɔɪ",P:"p",R:"r",S:"s",SH:"ʃ",T:"t",TH:"θ",UH:"ʊ",UW:"u",V:"v",W:"w",Y:"j",Z:"z",ZH:"ʒ"};
+const ARPV=new Set(["AA","AE","AH","AO","AW","AY","EH","ER","EY","IH","IY","OW","OY","UH","UW"]);
+function arpabetToKk(pron){
+  const parsed=[];
+  for(const t of pron.trim().split(/\s+/)){
+    const m=/^([A-Z]+)([0-2])?$/.exec(t);if(!m)return "";
+    parsed.push([m[1],m[2]||""]);
+  }
+  const out=[];
+  parsed.forEach(([ph,st],i)=>{
+    if(st==="1"||st==="2"){
+      let j=i;while(j>0&&!ARPV.has(parsed[j-1][0]))j--;
+      out.splice(j,0,st==="1"?"ˋ":"ˏ");
+    }
+    if(ph==="AH")out.push(st==="1"?"ʌ":"ə");
+    else if(ph==="ER")out.push(st==="0"?"ɚ":"ɝ");
+    else if(ARP[ph])out.push(ARP[ph]);
+    else out.push("");
+  });
+  return out.join("");
+}
+async function datamuseKk(word,signal){
+  try{
+    const j=await fetchJson("https://api.datamuse.com/words?sp="+encodeURIComponent(word)+"&md=r&max=1",signal);
+    if(j&&j[0]&&j[0].word&&j[0].word.toLowerCase()===word.toLowerCase()){
+      const tag=(j[0].tags||[]).find(t=>t.startsWith("pron:"));
+      if(tag)return arpabetToKk(tag.slice(5));
+    }
+  }catch(e){if(e.name==="AbortError")throw e}
+  return "";
+}
+let kkMap={};
+fetch("kk-map.json").then(r=>r.ok?r.json():{}).then(m=>{kkMap=m||{}}).catch(()=>{});
 async function dictLookup(word,signal){
   try{
     const j=await fetchJson("https://api.dictionaryapi.dev/api/v2/entries/en/"+encodeURIComponent(word),signal);
@@ -386,15 +420,18 @@ async function gtxWord(word,signal){
 }
 async function wordInfo(w,signal){
   const key=w.toLowerCase();
-  if(wcache[key]){const c=wcache[key];if(!c.kk&&(FALLBACK_KK[key]||FALLBACK_KK[CONTRACTION[key]||""])){c.kk=FALLBACK_KK[key]||FALLBACK_KK[CONTRACTION[key]];saveCache()}return c}
   const base=CONTRACTION[key]||key.replace(/'(s|re|ve|ll|d|m)$/,"");
+  if(wcache[key]&&wcache[key].kk)return wcache[key];
   let d=await dictLookup(base,signal);
   if(!d&&base.includes("-"))d=await dictLookup(base.split("-")[0],signal);
   const gw=await gtxWord(base,signal);
   let zh=gw?gw.zh:"";
   if(!zh){try{zh=await translateText(base,"en","zh-TW",signal)}catch(e){if(e.name==="AbortError")throw e}}
-  const info={kk:(d&&d.kk)||FALLBACK_KK[base]||FALLBACK_KK[key]||"",pos:(gw&&gw.pos)||(d?d.pos:""),zh:zh||"",audio:(d&&d.audio)||""};
-  wcache[key]=info;saveCache();
+  let kk=kkMap[base]||kkMap[key]||(d&&d.kk)||"";
+  if(!kk)kk=await datamuseKk(base,signal);
+  if(!kk)kk=FALLBACK_KK[base]||FALLBACK_KK[key]||"";
+  const info={kk,pos:(gw&&gw.pos)||(d?d.pos:""),zh:zh||"",audio:(d&&d.audio)||""};
+  if(kk){wcache[key]=info;saveCache()}
   return info;
 }
 function tokenize(en){
