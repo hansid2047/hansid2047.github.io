@@ -135,7 +135,7 @@ function renderBook(){
   const items=[...book.entries()].sort((a,b)=>b[1].at-a[1].at);
   $("list").replaceChildren(...items.map(([id,x])=>{
     const li=el("li"),say=el("button","say");
-    say.append(el("b",null,x.w),el("i",null,"["+x.kk+"]"),el("span",null,(x.pos?x.pos+"・":"")+x.zh));
+    say.append(el("b",null,x.w),el("i",null,x.kk?"["+x.kk+"]":""),el("span",null,(x.pos?x.pos+"・":"")+x.zh));
     say.onclick=()=>speak(x.w);
     const del=el("button","del","移除");del.setAttribute("aria-label","移除 "+x.w);del.onclick=()=>removeWord(id);
     li.append(say,del);return li;
@@ -151,14 +151,14 @@ function pick(t,btn){
   document.querySelectorAll(".tok").forEach(b=>b.classList.toggle("active",b===btn));
   markSaved();
   const again=el("button",null,"再聽一次");again.onclick=()=>speak(t.base);
-  $("detail").replaceChildren(el("span","w",t.base),el("span","k","["+t.kk+"]"),again,el("span","m",(t.pos?t.pos+"・":"")+t.zh),el("span","note","已在生詞本"));
+  $("detail").replaceChildren(el("span","w",t.base),el("span","k",t.kk?"["+t.kk+"]":""),again,el("span","m",(t.pos?t.pos+"・":"")+t.zh),el("span","note","已在生詞本"));
   $("detail").hidden=false;
 }
 function renderWords(){
   $("orig").textContent="原文："+current.zh;
   $("words").replaceChildren(...current.tokens.map(t=>{
     const b=el("button","tok");b.dataset.id=idOf(t.base);
-    b.append(el("b",null,(t.before||"")+t.w+(t.after||"")),el("i",null,"["+t.kk+"]"));
+    b.append(el("b",null,(t.before||"")+t.w+(t.after||"")),el("i",null,t.kk?"["+t.kk+"]":""));
     b.onclick=()=>pick(t,b);return b;
   }));
   $("detail").hidden=true;markSaved();
@@ -173,11 +173,12 @@ let wcache={};
 try{wcache=JSON.parse(localStorage.getItem(CACHE_KEY)||"{}")}catch(e){}
 function saveCache(){try{localStorage.setItem(CACHE_KEY,JSON.stringify(wcache))}catch(e){}}
 const POS_ZH={noun:"名詞",verb:"動詞",adjective:"形容詞",adverb:"副詞",preposition:"介系詞",pronoun:"代名詞",conjunction:"連接詞",interjection:"感嘆詞",article:"冠詞",determiner:"限定詞",exclamation:"感嘆詞",auxiliary:"助動詞"};
+const FALLBACK_KK={is:"ɪz",for:"fɔr",a:"ə",an:"ən",the:"ðə",of:"ʌv",and:"ænd",are:"ɑr",was:"wʌz",were:"wɚ",be:"bi",been:"bɪn",has:"hæz",have:"hæv",had:"hæd",do:"du",does:"dʌz",did:"dɪd",will:"wɪl",would:"wʊd",can:"kæn",could:"kʊd",should:"ʃʊd",may:"me",might:"maɪt",must:"mʌst",shall:"ʃæl",i:"aɪ",you:"ju",he:"hi",she:"ʃi",it:"ɪt",we:"wi",they:"ðe",this:"ðɪs",that:"ðæt",with:"wɪð",on:"ɑn",at:"æt",by:"baɪ",from:"frʌm",or:"ɔr",but:"bʌt",not:"nɑt",as:"æz",if:"ɪf",so:"so",than:"ðæn",then:"ðɛn",there:"ðɛr",here:"hɪr",what:"wʌt",when:"wɛn",where:"wɛr",who:"hu",how:"haʊ",all:"ɔl",my:"maɪ",your:"jʊr",his:"hɪz",her:"hɚ",our:"aʊr",their:"ðɛr",me:"mi",him:"hɪm",us:"ʌs",them:"ðɛm",am:"æm",go:"go",to:"tu",in:"ɪn",up:"ʌp",out:"aʊt",about:"əˋbaʊt",into:"ˋɪntu",over:"ˋovɚ",after:"ˋæftɚ",before:"bɪˋfɔr",very:"ˋvɛri",just:"dʒʌst",now:"naʊ",also:"ˋɔlso",only:"ˋonli",more:"mɔr",most:"most",other:"ˋʌðɚ",some:"sʌm",any:"ˋɛni",no:"no",yes:"jɛs"};
 const CONTRACTION={"let's":"let","i'm":"i","don't":"do","can't":"can","won't":"will","it's":"it","that's":"that","what's":"what","there's":"there","isn't":"is","aren't":"are","didn't":"did","doesn't":"do","couldn't":"could","shouldn't":"should","wouldn't":"would","i've":"i","we've":"we","they're":"they","you're":"you","he's":"he","she's":"she","i'll":"i","we'll":"we","you'll":"you","i'd":"i","we'd":"we","you'd":"you","they'd":"they","haven't":"have","hasn't":"have","wasn't":"was","weren't":"were"};
 function ipaToKk(ipa){
   if(!ipa)return "";
   let s=ipa.replace(/^\/|\/$/g,"").replace(/[\[\]]/g,"");
-  s=s.replace(/ɹ/g,"r").replace(/ɡ/g,"g").replace(/ˈ/g,"ˋ").replace(/ˌ/g,"ˏ").replace(/eɪ/g,"e").replace(/oʊ/g,"o").replace(/əʊ/g,"o").replace(/ɜː/g,"ɝ").replace(/ɜ/g,"ɝ").replace(/ʉ/g,"u").replace(/ɐ/g,"ə").replace(/ː/g,"").replace(/\./g,"");
+  s=s.replace(/ɹ/g,"r").replace(/ɡ/g,"g").replace(/ˈ/g,"ˋ").replace(/ˌ/g,"ˏ").replace(/eɪ/g,"e").replace(/oʊ/g,"o").replace(/əʊ/g,"o").replace(/əu/g,"o").replace(/ɜː/g,"ɝ").replace(/ɜ/g,"ɝ").replace(/ʉ/g,"u").replace(/ɐ/g,"ə").replace(/ː/g,"").replace(/\./g,"");
   return s;
 }
 async function fetchJson(url,signal){const r=await fetch(url,{signal});if(!r.ok)throw new Error(r.status);return r.json()}
@@ -228,7 +229,7 @@ async function wordInfo(w,signal){
   const gw=await gtxWord(base,signal);
   let zh=gw?gw.zh:"";
   if(!zh){try{zh=await translateText(base,"en","zh-TW",signal)}catch(e){if(e.name==="AbortError")throw e}}
-  const info={kk:d?d.kk:"",pos:(gw&&gw.pos)||(d?d.pos:""),zh:zh||""};
+  const info={kk:(d&&d.kk)||FALLBACK_KK[base]||FALLBACK_KK[key]||"",pos:(gw&&gw.pos)||(d?d.pos:""),zh:zh||""};
   wcache[key]=info;saveCache();
   return info;
 }
