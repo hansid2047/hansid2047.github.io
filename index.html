@@ -230,8 +230,8 @@ async function speak(text,rate,audioPath){
   const slow=r<0.75;
   setVoiceNote("播放中…");
   const sources=[
-    ["有道語音",t=>"https://dict.youdao.com/dictvoice?audio="+encodeURIComponent(t)+"&type=2",r,120],
-    ["Google 語音",t=>"https://translate.google.com/translate_tts?ie=UTF-8&client=tw-ob&tl=en&ttsspeed="+(slow?0.5:1)+"&q="+encodeURIComponent(t),slow?1:r,180]
+    ["Google 語音",t=>"https://translate.google.com/translate_tts?ie=UTF-8&client=tw-ob&tl=en&ttsspeed="+(slow?0.5:1)+"&q="+encodeURIComponent(t),slow?1:r,180],
+    ["有道語音",t=>"https://dict.youdao.com/dictvoice?audio="+encodeURIComponent(t)+"&type=2",r,120]
   ];
   const diag=[];
   if(audioPath){
