@@ -325,7 +325,7 @@ $("hide").onchange=e=>$("list").classList.toggle("hidezh",e.target.checked);
 
 /* translate (free APIs, no key) */
 let ctl=null;
-const CACHE_KEY="kk-word-cache-v5";
+const CACHE_KEY="kk-word-cache-v6";
 let wcache={};
 try{wcache=JSON.parse(localStorage.getItem(CACHE_KEY)||"{}")}catch(e){}
 function saveCache(){try{localStorage.setItem(CACHE_KEY,JSON.stringify(wcache))}catch(e){}}
@@ -422,7 +422,8 @@ async function gtxWord(word,signal){
 async function wordInfo(w,signal){
   const key=w.toLowerCase();
   const base=CONTRACTION[key]||key.replace(/'(s|re|ve|ll|d|m)$/,"");
-  if(wcache[key]&&wcache[key].kk)return wcache[key];
+  const mapKk=kkMap[base]||kkMap[key]||"";
+  if(wcache[key]&&wcache[key].kk&&(!mapKk||wcache[key].kk===mapKk))return wcache[key];
   let d=await dictLookup(base,signal);
   if(!d&&base.includes("-"))d=await dictLookup(base.split("-")[0],signal);
   const gw=await gtxWord(base,signal);
