@@ -94,11 +94,11 @@ select{font:500 14px var(--zh);color:var(--ink);background:var(--bg);border:1px 
   </section>
   <section>
     <div class="row between"><h2>英文翻譯 <span class="tag" id="example">範例</span></h2>
-      <div class="row"><label><input type="checkbox" id="slow">慢速</label><button id="sayAll">唸整句</button></div></div>
+      <div class="row"><label><input type="checkbox" id="slow">慢速</label><button id="sayAll">唸整句</button><button id="testVoice">測試發音</button></div></div>
     <p class="note" id="orig" style="margin-top:8px"></p>
     <div id="words" lang="en"></div>
     <div id="detail" class="row" aria-live="polite" hidden></div>
-    <p class="note" id="voiceNote">點任一英文單字試試看。KK 音標由免費字典音標轉換，重要場合請再查字典確認。</p>
+    <p class="note" id="voiceNote">點任一英文單字試試看（發音修復版 2026-12-13）。KK 音標由免費字典音標轉換，重要場合請再查字典確認。</p>
   </section>
 </main>
 <aside>
@@ -110,33 +110,32 @@ select{font:500 14px var(--zh);color:var(--ink);background:var(--bg);border:1px 
   </section>
 </aside>
 </div>
+<audio id="ttsPlayer" referrerpolicy="no-referrer" preload="auto" style="display:none"></audio>
 <script>
 const $=id=>document.getElementById(id);
 const el=(tag,cls,text)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(text!=null)e.textContent=text;return e};
 const T=(w,kk,zh,pos,after="",base)=>({w,kk,zh,pos,after,base:base||w.toLowerCase()});
 let current={zh:"我想學習如何唸英文單字。",tokens:[T("I","aɪ","我","代名詞","","I"),T("want","wɑnt","想要","動詞"),T("to","tu","（接不定詞）","介系詞"),T("learn","lɝn","學習","動詞"),T("how","haʊ","如何","副詞"),T("to","tu","（接不定詞）","介系詞"),T("pronounce","prəˋnaʊns","發音、唸出","動詞"),T("English","ˋɪŋglɪʃ","英文的","形容詞","","English"),T("words","wɝdz","單字（複數）","名詞",".")]};
 
-/* speech: real audio first (dictionary MP3 / Google TTS), speechSynthesis fallback */
+/* speech: Google TTS (no-referrer) -> Youdao -> speechSynthesis */
 const synth=window.speechSynthesis;
 if(synth){synth.getVoices();synth.onvoiceschanged=()=>synth.getVoices()}
-const player=new Audio();
-player.preload="auto";
+const player=document.getElementById("ttsPlayer");
 let playSeq=0,lastText="";
+const VOICE_HINT="點任一英文單字試試看（發音修復版 2026-12-13）。KK 音標由免費字典音標轉換，重要場合請再查字典確認。";
+function setVoiceNote(t){const n=$("voiceNote");if(n)n.textContent=t}
 function stopSpeech(){
   playSeq++;
-  try{player.pause();player.removeAttribute("src");player.load()}catch(e){}
+  try{player.pause()}catch(e){}
   if(synth)synth.cancel();
 }
-function ttsUrl(text,slow){
-  return "https://translate.google.com/translate_tts?ie=UTF-8&client=tw-ob&tl=en&ttsspeed="+(slow?0.5:1)+"&q="+encodeURIComponent(text);
-}
-function chunkText(text){
+function chunkText(text,maxLen){
   const parts=[];let rest=text.trim();
-  while(rest.length>180){
-    let cut=rest.lastIndexOf(". ",180);
-    if(cut<60)cut=rest.lastIndexOf(", ",180);
-    if(cut<60)cut=rest.lastIndexOf(" ",180);
-    if(cut<60)cut=180;
+  while(rest.length>maxLen){
+    let cut=rest.lastIndexOf(". ",maxLen);
+    if(cut<40)cut=rest.lastIndexOf(", ",maxLen);
+    if(cut<40)cut=rest.lastIndexOf(" ",maxLen);
+    if(cut<40)cut=maxLen;
     parts.push(rest.slice(0,cut+1).trim());rest=rest.slice(cut+1).trim();
   }
   if(rest)parts.push(rest);
@@ -146,12 +145,18 @@ function playUrl(url,rate){
   return new Promise((resolve,reject)=>{
     const cleanup=()=>{player.onended=null;player.onerror=null};
     player.onended=()=>{cleanup();resolve(true)};
-    player.onerror=()=>{cleanup();reject(new Error("audio"))};
+    player.onerror=()=>{cleanup();reject(new Error("audio-error"))};
     player.src=url;
     try{player.playbackRate=rate||1}catch(e){}
     const pr=player.play();
     if(pr&&pr.catch)pr.catch(err=>{cleanup();reject(err)});
   });
+}
+async function playChunks(text,makeUrl,rate,maxLen,seq){
+  for(const part of chunkText(text,maxLen)){
+    if(seq!==playSeq)throw new Error("stopped");
+    await playUrl(makeUrl(part),rate);
+  }
 }
 function synthSpeak(text,rate){
   return new Promise((resolve,reject)=>{
@@ -167,25 +172,33 @@ function synthSpeak(text,rate){
     synth.speak(u);
   });
 }
-function speak(text,rate){
-  text=(text||"").trim();if(!text)return;
+async function speak(text,rate){
+  text=(text||"").trim();if(!text)return "";
   const r=rate||($("slow").checked?0.6:0.95);
-  if(text===lastText&&(!player.paused||(synth&&synth.speaking))){stopSpeech();lastText="";return}
+  if(text===lastText&&(!player.paused||(synth&&synth.speaking))){stopSpeech();lastText="";setVoiceNote(VOICE_HINT);return ""}
   stopSpeech();lastText=text;
   const seq=++playSeq;
-  const slowTts=r<0.75;
-  const playRate=slowTts?1:r;
-  (async()=>{
+  const slow=r<0.75;
+  setVoiceNote("播放中…");
+  const sources=[
+    ["Google 語音",t=>"https://translate.google.com/translate_tts?ie=UTF-8&client=tw-ob&tl=en&ttsspeed="+(slow?0.5:1)+"&q="+encodeURIComponent(t),slow?1:r,180],
+    ["有道語音",t=>"https://dict.youdao.com/dictvoice?audio="+encodeURIComponent(t)+"&type=2",r,120]
+  ];
+  for(const [name,makeUrl,playRate,maxLen] of sources){
     try{
-      for(const part of chunkText(text)){
-        if(seq!==playSeq)return;
-        await playUrl(ttsUrl(part,slowTts),playRate);
-      }
-      return;
-    }catch(e){if(seq!==playSeq)return}
-    try{await synthSpeak(text,r)}
-    catch(e){if(seq===playSeq)$("voiceNote").textContent="無法播放語音。請確認裝置未靜音、音量已開啟，或改用 Safari、Chrome 開啟。"}
-  })();
+      await playChunks(text,makeUrl,playRate,maxLen,seq);
+      if(seq===playSeq)setVoiceNote(VOICE_HINT);
+      return name;
+    }catch(e){if(seq!==playSeq)return ""}
+  }
+  try{
+    await synthSpeak(text,r);
+    if(seq===playSeq)setVoiceNote(VOICE_HINT);
+    return "瀏覽器內建語音";
+  }catch(e){
+    if(seq===playSeq)setVoiceNote("無法播放語音。請確認裝置未靜音、音量已開啟，或改用 Safari、Chrome 開啟。");
+    return "";
+  }
 }
 
 /* notebook */
@@ -247,6 +260,7 @@ function renderWords(){
   $("detail").hidden=true;markSaved();
 }
 $("sayAll").onclick=()=>speak(current.tokens.map(t=>t.w+(t.after||"")).join(" "));
+$("testVoice").onclick=async()=>{const s=await speak("Hello, this is a test.");setVoiceNote(s?("測試完成：發音來源 "+s+"。點任一英文單字試試看。"):"測試失敗：所有發音來源都無法播放。請確認裝置未靜音、音量已開啟，或改用 Safari 開啟。")};
 $("hide").onchange=e=>$("list").classList.toggle("hidezh",e.target.checked);
 
 /* translate (free APIs, no key) */
