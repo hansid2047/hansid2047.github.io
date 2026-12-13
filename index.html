@@ -49,6 +49,28 @@ li .del{font-size:12px;padding:3px 9px;color:var(--muted)}
 .hidezh li .say span{visibility:hidden}
 .hidezh li .say:hover span,.hidezh li .say:focus span{visibility:visible}
 label{font-size:13px;color:var(--muted);display:inline-flex;gap:5px;align-items:center;cursor:pointer}
+.lesson h3{margin:14px 0 6px;font-size:15px}
+.lesson .meta{color:var(--muted);font-size:13px;margin:4px 0 0}
+select{font:500 14px var(--zh);color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:7px;padding:7px 10px;max-width:100%}
+#timer{font:700 20px var(--en);min-width:76px;text-align:center}
+.plan{display:grid;gap:6px;margin:8px 0 0}
+.plan label{color:var(--ink);font-size:14px;align-items:flex-start}
+.kkgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-top:8px}
+.kkcard{border:1px solid var(--line);border-radius:8px;padding:10px}
+.kkcard .sound{font:700 22px var(--en);color:var(--kk)}
+.kkcard p{margin:4px 0 8px;color:var(--muted);font-size:13px}
+.chip{border-radius:20px;padding:4px 10px;margin:0 4px 6px 0;font-family:var(--en)}
+.chip i{font-style:normal;color:var(--kk);font-size:13px;margin-left:5px}
+.sent{border-top:1px solid var(--line);padding:10px 0}
+.sent .en{font:400 21px/1.45 var(--en);overflow-wrap:anywhere}
+.sent .zh{color:var(--muted);margin-top:2px}
+.sent .tip{color:var(--kk);font-size:13px;margin-top:2px}
+.sent .row{margin-top:6px}
+.sent .n{font:700 14px var(--en);color:var(--muted);margin-right:8px}
+.hideen .sent .en{visibility:hidden}
+.hideen .sent:hover .en,.hideen .sent:focus-within .en{visibility:visible}
+.qs li{grid-template-columns:minmax(0,1fr)}
+.qs .en{font:400 18px var(--en)}
 @media (max-width:820px){.wrap{grid-template-columns:minmax(0,1fr)}}
 </style>
 <div class="wrap">
@@ -57,6 +79,10 @@ label{font-size:13px;color:var(--muted);display:inline-flex;gap:5px;align-items:
   <p>輸入中文，看英文和 KK 音標。點一下單字，就能聽發音、看中文意思，並收進生詞本。</p>
 </header>
 <main>
+  <section class="lesson">
+    <div class="row between"><h2>今日英文素材</h2><select id="lessonDate" aria-label="選擇日期"></select></div>
+    <div id="lessonBody"><p class="note" style="margin-top:8px">素材載入中…</p></div>
+  </section>
   <section>
     <h2><label for="src" style="font-size:15px;color:var(--ink)">中文內容</label></h2>
     <textarea id="src" maxlength="400" placeholder="例如：今天天氣很好，我們去公園散步吧。"></textarea>
@@ -92,14 +118,14 @@ let current={zh:"我想學習如何唸英文單字。",tokens:[T("I","aɪ","我"
 
 /* speech */
 const synth=window.speechSynthesis;
-function speak(text){
+function speak(text,rate){
   if(!synth){$("voiceNote").textContent="這個瀏覽器不支援語音朗讀，請改用 Chrome、Edge 或 Safari。";return}
   synth.cancel();
   const u=new SpeechSynthesisUtterance(text);
   const vs=synth.getVoices();
   const v=vs.find(v=>/en[-_]US/i.test(v.lang)&&/Google|Samantha|Aria|Jenny/.test(v.name))||vs.find(v=>/en[-_]US/i.test(v.lang))||vs.find(v=>/^en/i.test(v.lang));
   if(v)u.voice=v;
-  u.lang="en-US";u.rate=$("slow").checked?0.6:0.95;
+  u.lang="en-US";u.rate=rate||($("slow").checked?0.6:0.95);
   u.onerror=e=>{if(e.error!=="canceled"&&e.error!=="interrupted")$("voiceNote").textContent="無法播放語音。請確認裝置音量，或改用 Chrome、Safari 開啟。"};
   synth.speak(u);
 }
@@ -262,7 +288,71 @@ $("go").onclick=translate;
 $("stop").onclick=()=>ctl&&ctl.abort();
 $("src").addEventListener("keydown",e=>{if((e.ctrlKey||e.metaKey)&&e.key==="Enter")translate()});
 
-renderWords();renderBook();
+/* daily lesson */
+const DEFAULT_PLAN=[["0–5 分","暖身：唸今日生詞"],["5–15 分","KK 重點音操練"],["15–35 分","逐句跟讀素材"],["35–45 分","生詞＋句型造句"],["45–55 分","不看稿複述素材"],["55–60 分","回答口說問題"]];
+let lessons=[],curLesson=null,timerInt=null,timerLeft=3600;
+function lkey(suffix){return "kk-lesson-"+(curLesson?curLesson.date:"")+"-"+suffix}
+function lget(suffix,d){try{return JSON.parse(localStorage.getItem(lkey(suffix))||"null")??d}catch(e){return d}}
+function lset(suffix,v){try{localStorage.setItem(lkey(suffix),JSON.stringify(v))}catch(e){}}
+function fmtT(s){return String(Math.floor(s/60)).padStart(2,"0")+":"+String(s%60).padStart(2,"0")}
+function renderLesson(){
+  const L=curLesson,body=$("lessonBody");if(!L){body.replaceChildren(el("p","note","目前還沒有素材。"));return}
+  const done=lget("plan",{}),counts=lget("counts",{});
+  const head=el("div");
+  const title=el("h3",null,"第 "+L.day+" 課・"+L.title);title.style.fontSize="19px";
+  head.append(title,el("p","meta",L.date+"・"+L.type+"・程度 "+L.level+(L.titleZh?"・"+L.titleZh:"")+(L.sourceNote?"・"+L.sourceNote:"")));
+  const trow=el("div","row");trow.style.marginTop="10px";
+  const tspan=el("span",null,fmtT(timerLeft));tspan.id="timer";
+  const tbtn=el("button","primary",timerInt?"暫停":"開始 60 分鐘");
+  tbtn.onclick=()=>{if(timerInt){clearInterval(timerInt);timerInt=null}else{timerInt=setInterval(()=>{timerLeft=Math.max(0,timerLeft-1);tspan.textContent=fmtT(timerLeft);if(timerLeft===0){clearInterval(timerInt);timerInt=null;tbtn.textContent="開始 60 分鐘";tspan.textContent="完成！"}},1000)}tbtn.textContent=timerInt?"暫停":"開始 60 分鐘"};
+  const treset=el("button",null,"重設");treset.onclick=()=>{clearInterval(timerInt);timerInt=null;timerLeft=3600;tspan.textContent=fmtT(timerLeft);tbtn.textContent="開始 60 分鐘"};
+  trow.append(tspan,tbtn,treset);
+  const plan=el("div","plan");
+  (L.plan||DEFAULT_PLAN).forEach((p,i)=>{const lab=el("label");const cb=document.createElement("input");cb.type="checkbox";cb.checked=!!done[i];cb.onchange=()=>{done[i]=cb.checked;lset("plan",done)};lab.append(cb,el("span",null,p[0]+"　"+p[1]));plan.append(lab)});
+  const kkH=el("h3",null,"KK 重點音（點例字聽發音）");
+  const kkG=el("div","kkgrid");
+  (L.kkFocus||[]).forEach(f=>{const c=el("div","kkcard");c.append(el("div","sound","["+f.sound+"]"),el("p",null,f.tip||""));(f.words||[]).forEach(w=>{const b=el("button","chip",w.w);b.append(el("i",null,"["+w.kk+"]"));b.onclick=()=>speak(w.w,0.8);c.append(b)});kkG.append(c)});
+  const sH=el("h3",null,"逐句跟讀（每句先慢速聽，再跟唸 3 次）");
+  const toggles=el("div","row");
+  const hz=el("label");const hzc=document.createElement("input");hzc.type="checkbox";hz.append(hzc,el("span",null,"遮住中文")); 
+  const he=el("label");const hec=document.createElement("input");hec.type="checkbox";he.append(hec,el("span",null,"遮住英文（複述用）"));
+  toggles.append(hz,he);
+  const sWrap=el("div");
+  hzc.onchange=()=>sWrap.querySelectorAll(".zh").forEach(z=>z.style.visibility=hzc.checked?"hidden":"visible");
+  hec.onchange=()=>sWrap.classList.toggle("hideen",hec.checked);
+  (L.sentences||[]).forEach((s,i)=>{
+    const d=el("div","sent");
+    const en=el("div","en");en.append(el("span","n",String(i+1)),el("span",null,s.en));
+    d.append(en,el("div","zh",s.zh||""));
+    if(s.tip)d.append(el("div","tip","提示："+s.tip));
+    const r=el("div","row");
+    const b1=el("button",null,"唸這句");b1.onclick=()=>speak(s.en,0.95);
+    const b2=el("button",null,"慢速唸");b2.onclick=()=>speak(s.en,0.6);
+    const b3=el("button",null,"跟讀 +1（"+(counts[i]||0)+"）");b3.onclick=()=>{counts[i]=(counts[i]||0)+1;lset("counts",counts);b3.textContent="跟讀 +1（"+counts[i]+"）"};
+    r.append(b1,b2,b3);d.append(r);sWrap.append(d);
+  });
+  const vH=el("h3",null,"今日生詞（點一下聽發音並收進生詞本）");
+  const vWrap=el("div");
+  (L.vocab||[]).forEach(v=>{const b=el("button","chip",v.w);b.append(el("i",null,"["+v.kk+"] "+v.zh));b.onclick=()=>{speak(v.w,0.85);addWord({base:v.w.toLowerCase(),kk:v.kk,zh:v.zh,pos:v.pos})};vWrap.append(b)});
+  const parts=[head,trow,plan,kkH,kkG,sH,toggles,sWrap,vH,vWrap];
+  if(L.pattern){const pH=el("h3",null,"今日句型");const p=el("div");const pen=el("div","en",L.pattern.en);pen.style.cssText="font:400 20px var(--en)";p.append(pen,el("div","zh",L.pattern.zh||""));(L.pattern.examples||[]).forEach(x=>{const b=el("button","chip",x);b.onclick=()=>speak(x,0.9);p.append(b)});parts.push(pH,p)}
+  if(L.questions&&L.questions.length){const qH=el("h3",null,"口說問題（唸出來回答）");const ul=el("ul","qs");L.questions.forEach(q=>{const li=el("li");const b=el("button","say");b.append(el("span","en",q.en),el("span",null,q.zh||""));b.onclick=()=>speak(q.en,0.9);li.append(b);ul.append(li)});parts.push(qH,ul)}
+  body.replaceChildren(...parts);
+}
+async function loadLessons(){
+  try{const r=await fetch("lessons.json?d="+new Date().toISOString().slice(0,10));if(!r.ok)throw new Error(r.status);const j=await r.json();lessons=(j.lessons||[]).slice().sort((a,b)=>b.date.localeCompare(a.date))}
+  catch(e){lessons=[]}
+  const sel=$("lessonDate");
+  if(!lessons.length){$("lessonBody").replaceChildren(el("p","note","素材載入失敗，請重新整理頁面。"));return}
+  sel.replaceChildren(...lessons.map(L=>{const o=document.createElement("option");o.value=L.date;o.textContent=L.date+" 第"+L.day+"課 "+L.title;return o}));
+  const today=new Date().toLocaleDateString("en-CA",{timeZone:"Asia/Taipei"});
+  curLesson=lessons.find(L=>L.date===today)||lessons[0];
+  sel.value=curLesson.date;
+  sel.onchange=()=>{curLesson=lessons.find(L=>L.date===sel.value);timerLeft=3600;clearInterval(timerInt);timerInt=null;renderLesson()};
+  renderLesson();
+}
+
+renderWords();renderBook();loadLessons();
 $("where").textContent="生詞存在這個瀏覽器。";
 
 </script>
