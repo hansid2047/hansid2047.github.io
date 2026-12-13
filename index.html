@@ -162,11 +162,11 @@ function playUrl(url,rate){
   return new Promise((resolve,reject)=>{
     const cleanup=()=>{player.onended=null;player.onerror=null};
     player.onended=()=>{cleanup();resolve(true)};
-    player.onerror=()=>{cleanup();reject(new Error("audio-error"))};
+    player.onerror=()=>{cleanup();const c=player.error?player.error.code:"?";reject(new Error("media-error-"+c+" ns="+player.networkState))};
     player.src=url;
     try{player.playbackRate=rate||1}catch(e){}
     const pr=player.play();
-    if(pr&&pr.catch)pr.catch(err=>{cleanup();reject(err)});
+    if(pr&&pr.catch)pr.catch(err=>{cleanup();reject(new Error((err&&err.name)||"play-rejected"))});
   });
 }
 async function playChunks(text,makeUrl,rate,maxLen,seq){
@@ -201,13 +201,16 @@ async function speak(text,rate){
     ["有道語音",t=>"https://dict.youdao.com/dictvoice?audio="+encodeURIComponent(t)+"&type=2",r,120],
     ["Google 語音",t=>"https://translate.google.com/translate_tts?ie=UTF-8&client=tw-ob&tl=en&ttsspeed="+(slow?0.5:1)+"&q="+encodeURIComponent(t),slow?1:r,180]
   ];
+  const diag=[];
   for(const [name,makeUrl,playRate,maxLen] of sources){
     try{
       await playChunks(text,makeUrl,playRate,maxLen,seq);
       if(seq===playSeq)setVoiceNote(VOICE_HINT);
+      window.__voiceDiag=diag;
       return name;
-    }catch(e){if(seq!==playSeq)return ""}
+    }catch(e){if(seq!==playSeq)return "";diag.push(name+"："+(e&&e.message||e))}
   }
+  window.__voiceDiag=diag;
   try{
     await synthSpeak(text,r);
     if(seq===playSeq)setVoiceNote(VOICE_HINT);
@@ -277,7 +280,7 @@ function renderWords(){
   $("detail").hidden=true;markSaved();
 }
 $("sayAll").onclick=()=>speak(current.tokens.map(t=>t.w+(t.after||"")).join(" "));
-$("testVoice").onclick=async()=>{const s=await speak("Hello, this is a test.");setVoiceNote(s?("測試完成：發音來源 "+s+"。點任一英文單字試試看。"):"測試失敗：所有發音來源都無法播放。請確認裝置未靜音、音量已開啟，或改用 Safari 開啟。")};
+$("testVoice").onclick=async()=>{const s=await speak("Hello, this is a test.");const d=(window.__voiceDiag||[]).join("；");setVoiceNote((s?("測試完成：發音來源 "+s+"。"):"測試失敗：所有發音來源都無法播放。")+(d?("診斷："+d+"。"):"")+"點任一英文單字試試看。")};
 $("hide").onchange=e=>$("list").classList.toggle("hidezh",e.target.checked);
 
 /* translate (free APIs, no key) */
