@@ -1,4 +1,5 @@
-<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<!doctype html><html><head>
+<meta name="referrer" content="no-referrer"><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
 <title>KK 開口說</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gentium+Book+Plus:wght@400;700&family=Noto+Sans+TC:wght@400;500;700&display=swap">
@@ -122,6 +123,22 @@ const synth=window.speechSynthesis;
 if(synth){synth.getVoices();synth.onvoiceschanged=()=>synth.getVoices()}
 const player=document.getElementById("ttsPlayer");
 let playSeq=0,lastText="";
+let audioUnlocked=false;
+function unlockAudio(){
+  if(audioUnlocked)return;audioUnlocked=true;
+  try{
+    const sr=8000,n=800,buf=new ArrayBuffer(44+n),v=new DataView(buf);
+    const wstr=(o,s)=>{for(let i=0;i<s.length;i++)v.setUint8(o+i,s.charCodeAt(i))};
+    wstr(0,"RIFF");v.setUint32(4,36+n,true);wstr(8,"WAVEfmt ");v.setUint32(16,16,true);
+    v.setUint16(20,1,true);v.setUint16(22,1,true);v.setUint32(24,sr,true);v.setUint32(28,sr,true);
+    v.setUint16(32,1,true);v.setUint16(34,8,true);wstr(36,"data");v.setUint32(40,n,true);
+    for(let i=0;i<n;i++)v.setUint8(44+i,128);
+    player.src=URL.createObjectURL(new Blob([buf],{type:"audio/wav"}));
+    const pr=player.play();if(pr&&pr.catch)pr.catch(()=>{});
+  }catch(e){}
+}
+document.addEventListener("pointerdown",unlockAudio,{once:true});
+
 const VOICE_HINT="點任一英文單字試試看（發音修復版 2026-12-13）。KK 音標由免費字典音標轉換，重要場合請再查字典確認。";
 function setVoiceNote(t){const n=$("voiceNote");if(n)n.textContent=t}
 function stopSpeech(){
@@ -169,7 +186,7 @@ function synthSpeak(text,rate){
     u.onend=()=>resolve(true);
     u.onerror=e=>{if(e.error==="canceled"||e.error==="interrupted")resolve(false);else reject(new Error(e.error||"synth"))};
     if(synth.paused)synth.resume();
-    synth.speak(u);
+    setTimeout(()=>synth.speak(u),60);
   });
 }
 async function speak(text,rate){
@@ -181,8 +198,8 @@ async function speak(text,rate){
   const slow=r<0.75;
   setVoiceNote("播放中…");
   const sources=[
-    ["Google 語音",t=>"https://translate.google.com/translate_tts?ie=UTF-8&client=tw-ob&tl=en&ttsspeed="+(slow?0.5:1)+"&q="+encodeURIComponent(t),slow?1:r,180],
-    ["有道語音",t=>"https://dict.youdao.com/dictvoice?audio="+encodeURIComponent(t)+"&type=2",r,120]
+    ["有道語音",t=>"https://dict.youdao.com/dictvoice?audio="+encodeURIComponent(t)+"&type=2",r,120],
+    ["Google 語音",t=>"https://translate.google.com/translate_tts?ie=UTF-8&client=tw-ob&tl=en&ttsspeed="+(slow?0.5:1)+"&q="+encodeURIComponent(t),slow?1:r,180]
   ];
   for(const [name,makeUrl,playRate,maxLen] of sources){
     try{
