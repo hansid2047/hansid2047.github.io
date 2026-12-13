@@ -1,1 +1,1564 @@
-{"lessons":[{"date":"2026-12-13","day":1,"kkFocus":[{"sound":"ɔr","tip":"嘴巴張開，舌頭往後捲一點，唸「ㄛㄦ」。warm、wore、stronger 都有這個音。","words":[{"kk":"wɔrm","w":"warm"},{"kk":"wɔr","w":"wore"},{"kk":"ˋstrɔŋgɚ","w":"stronger"}]},{"sound":"aɪ","tip":"從「ㄚ」滑到「ㄧ」，是一個滑音。tightly、kindness 裡都有。","words":[{"kk":"ˋtaɪtli","w":"tightly"},{"kk":"ˋkaɪndnɪs","w":"kindness"},{"kk":"aɪ","w":"I"}]},{"sound":"ʃ","tip":"嘴唇微圓，唸「ㄕ」但舌頭不捲。shone、shone 的 sh 就是這個音。","words":[{"kk":"ʃon","w":"shone"},{"kk":"ʃaɪn","w":"shine"},{"kk":"ˋɪŋglɪʃ","w":"English"}]}],"level":"A2","pattern":{"en":"I am stronger than you.","examples":["Today is warmer than yesterday.","This book is easier than that one."],"zh":"我比你更強。（形容詞比較級 + than）"},"questions":[{"en":"Who won in the story, the Wind or the Sun?","zh":"故事裡誰贏了，北風還是太陽？"},{"en":"Do you like warm days or cold days?","zh":"你喜歡溫暖的日子還是寒冷的日子？"},{"en":"What do you wear on a cold day?","zh":"寒冷的日子你會穿什麼？"}],"sentences":[{"en":"The North Wind and the Sun had a quarrel.","tip":"quarrel 唸 ˋkwɔrəl，重音在第一音節。","zh":"北風和太陽吵了起來。"},{"en":"Each one said, \"I am stronger than you.\"","tip":"stronger than 是比較級句型。","zh":"他們各說：「我比你更強。」"},{"en":"They saw a man walking on the road.","tip":"walking 的 -ing 要唸清楚，不要吞掉。","zh":"他們看見一個男人在路上走。"},{"en":"The man wore a warm coat.","tip":"wore 和 warm 都有 ɔr 音，嘴巴張開唸。","zh":"那個男人穿著一件溫暖的外套。"},{"en":"The Wind said, \"I can make him take off his coat.\"","tip":"take off 連在一起唸，off 的 f 要輕輕帶過。","zh":"北風說：「我可以讓他脫下外套。」"},{"en":"The Wind blew hard and cold.","tip":"blew 是 blow 的過去式，唸 blu。","zh":"北風用力地吹，又冷又強。"},{"en":"But the man held his coat tightly.","tip":"tightly 的 aɪ 滑音要唸滿。","zh":"但那個男人緊緊抓著他的外套。"},{"en":"Then the Sun shone warmly.","tip":"shone 開頭的 ʃ，嘴唇微圓。","zh":"然後太陽溫暖地照耀。"},{"en":"The man felt hot and took off his coat.","tip":"took 是 take 的過去式，唸 tʊk。","zh":"那個男人覺得很熱，就脫下了外套。"},{"en":"Kindness and warmth often win.","tip":"這句是故事的結論，唸慢一點、穩一點。","zh":"溫和與溫暖常常會贏。"}],"sourceNote":"伊索寓言，自寫簡化版","title":"The North Wind and the Sun","titleZh":"北風與太陽","type":"短篇故事","vocab":[{"kk":"ˋkwɔrəl","pos":"名詞","w":"quarrel","zh":"爭吵"},{"kk":"ˋstrɔŋgɚ","pos":"形容詞","w":"stronger","zh":"更強的"},{"kk":"wɔr","pos":"動詞","w":"wore","zh":"穿著（wear 的過去式）"},{"kk":"blu","pos":"動詞","w":"blew","zh":"吹（blow 的過去式）"},{"kk":"ˋtaɪtli","pos":"副詞","w":"tightly","zh":"緊緊地"},{"kk":"ʃon","pos":"動詞","w":"shone","zh":"照耀（shine 的過去式）"},{"kk":"ˋwɔrmli","pos":"副詞","w":"warmly","zh":"溫暖地"},{"kk":"ˋkaɪndnɪs","pos":"名詞","w":"kindness","zh":"溫和、仁慈"},{"kk":"wɔrmθ","pos":"名詞","w":"warmth","zh":"溫暖"}]}]}
+{
+ "lessons": [
+  {
+   "date": "2026-12-13",
+   "day": 1,
+   "kkFocus": [
+    {
+     "sound": "ɔr",
+     "tip": "嘴巴張開，舌頭往後捲一點，唸「ㄛㄦ」。warm、wore、stronger 都有這個音。",
+     "words": [
+      {
+       "kk": "wɔrm",
+       "w": "warm"
+      },
+      {
+       "kk": "wɔr",
+       "w": "wore"
+      },
+      {
+       "kk": "ˋstrɔŋgɚ",
+       "w": "stronger"
+      }
+     ]
+    },
+    {
+     "sound": "aɪ",
+     "tip": "從「ㄚ」滑到「ㄧ」，是一個滑音。tightly、kindness 裡都有。",
+     "words": [
+      {
+       "kk": "ˋtaɪtli",
+       "w": "tightly"
+      },
+      {
+       "kk": "ˋkaɪndnɪs",
+       "w": "kindness"
+      },
+      {
+       "kk": "aɪ",
+       "w": "I"
+      }
+     ]
+    },
+    {
+     "sound": "ʃ",
+     "tip": "嘴唇微圓，唸「ㄕ」但舌頭不捲。shone、shone 的 sh 就是這個音。",
+     "words": [
+      {
+       "kk": "ʃon",
+       "w": "shone"
+      },
+      {
+       "kk": "ʃaɪn",
+       "w": "shine"
+      },
+      {
+       "kk": "ˋɪŋglɪʃ",
+       "w": "English"
+      }
+     ]
+    }
+   ],
+   "level": "A2",
+   "pattern": {
+    "en": "I am stronger than you.",
+    "examples": [
+     "Today is warmer than yesterday.",
+     "This book is easier than that one."
+    ],
+    "zh": "我比你更強。（形容詞比較級 + than）"
+   },
+   "questions": [
+    {
+     "en": "Who won in the story, the Wind or the Sun?",
+     "zh": "故事裡誰贏了，北風還是太陽？"
+    },
+    {
+     "en": "Do you like warm days or cold days?",
+     "zh": "你喜歡溫暖的日子還是寒冷的日子？"
+    },
+    {
+     "en": "What do you wear on a cold day?",
+     "zh": "寒冷的日子你會穿什麼？"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "The North Wind and the Sun had a quarrel.",
+     "tip": "quarrel 唸 ˋkwɔrəl，重音在第一音節。",
+     "zh": "北風和太陽吵了起來。"
+    },
+    {
+     "en": "Each one said, \"I am stronger than you.\"",
+     "tip": "stronger than 是比較級句型。",
+     "zh": "他們各說：「我比你更強。」"
+    },
+    {
+     "en": "They saw a man walking on the road.",
+     "tip": "walking 的 -ing 要唸清楚，不要吞掉。",
+     "zh": "他們看見一個男人在路上走。"
+    },
+    {
+     "en": "The man wore a warm coat.",
+     "tip": "wore 和 warm 都有 ɔr 音，嘴巴張開唸。",
+     "zh": "那個男人穿著一件溫暖的外套。"
+    },
+    {
+     "en": "The Wind said, \"I can make him take off his coat.\"",
+     "tip": "take off 連在一起唸，off 的 f 要輕輕帶過。",
+     "zh": "北風說：「我可以讓他脫下外套。」"
+    },
+    {
+     "en": "The Wind blew hard and cold.",
+     "tip": "blew 是 blow 的過去式，唸 blu。",
+     "zh": "北風用力地吹，又冷又強。"
+    },
+    {
+     "en": "But the man held his coat tightly.",
+     "tip": "tightly 的 aɪ 滑音要唸滿。",
+     "zh": "但那個男人緊緊抓著他的外套。"
+    },
+    {
+     "en": "Then the Sun shone warmly.",
+     "tip": "shone 開頭的 ʃ，嘴唇微圓。",
+     "zh": "然後太陽溫暖地照耀。"
+    },
+    {
+     "en": "The man felt hot and took off his coat.",
+     "tip": "took 是 take 的過去式，唸 tʊk。",
+     "zh": "那個男人覺得很熱，就脫下了外套。"
+    },
+    {
+     "en": "Kindness and warmth often win.",
+     "tip": "這句是故事的結論，唸慢一點、穩一點。",
+     "zh": "溫和與溫暖常常會贏。"
+    }
+   ],
+   "sourceNote": "伊索寓言，自寫簡化版",
+   "title": "The North Wind and the Sun",
+   "titleZh": "北風與太陽",
+   "type": "短篇故事",
+   "vocab": [
+    {
+     "kk": "ˋkwɔrəl",
+     "pos": "名詞",
+     "w": "quarrel",
+     "zh": "爭吵"
+    },
+    {
+     "kk": "ˋstrɔŋgɚ",
+     "pos": "形容詞",
+     "w": "stronger",
+     "zh": "更強的"
+    },
+    {
+     "kk": "wɔr",
+     "pos": "動詞",
+     "w": "wore",
+     "zh": "穿著（wear 的過去式）"
+    },
+    {
+     "kk": "blu",
+     "pos": "動詞",
+     "w": "blew",
+     "zh": "吹（blow 的過去式）"
+    },
+    {
+     "kk": "ˋtaɪtli",
+     "pos": "副詞",
+     "w": "tightly",
+     "zh": "緊緊地"
+    },
+    {
+     "kk": "ʃon",
+     "pos": "動詞",
+     "w": "shone",
+     "zh": "照耀（shine 的過去式）"
+    },
+    {
+     "kk": "ˋwɔrmli",
+     "pos": "副詞",
+     "w": "warmly",
+     "zh": "溫暖地"
+    },
+    {
+     "kk": "ˋkaɪndnɪs",
+     "pos": "名詞",
+     "w": "kindness",
+     "zh": "溫和、仁慈"
+    },
+    {
+     "kk": "wɔrmθ",
+     "pos": "名詞",
+     "w": "warmth",
+     "zh": "溫暖"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "day": 2,
+   "type": "新聞簡化",
+   "title": "Winter Comes to Taiwan",
+   "titleZh": "冬天來到台灣",
+   "level": "A2",
+   "sourceNote": "新聞主題：冬季天氣與健康，簡化改寫",
+   "kkFocus": [
+    {
+     "sound": "ɪ",
+     "tip": "短音「ㄧ」，嘴巴放鬆、唸短一點。winter、wind 都有。",
+     "words": [
+      {
+       "w": "winter",
+       "kk": "ˋwɪntɚ"
+      },
+      {
+       "w": "wind",
+       "kk": "wɪnd"
+      },
+      {
+       "w": "drink",
+       "kk": "drɪŋk"
+      }
+     ]
+    },
+    {
+     "sound": "ɛ",
+     "tip": "唸「ㄝ」，嘴巴微開。weather、get、health 都有。",
+     "words": [
+      {
+       "w": "weather",
+       "kk": "ˋwɛðɚ"
+      },
+      {
+       "w": "get",
+       "kk": "gɛt"
+      },
+      {
+       "w": "health",
+       "kk": "hɛlθ"
+      }
+     ]
+    },
+    {
+     "sound": "o",
+     "tip": "唸「ㄡ」，嘴唇收圓。cold、coat、below 都有。",
+     "words": [
+      {
+       "w": "cold",
+       "kk": "kold"
+      },
+      {
+       "w": "coat",
+       "kk": "kot"
+      },
+      {
+       "w": "below",
+       "kk": "bɪˋlo"
+      }
+     ]
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Winter is coming to Taiwan.",
+     "zh": "冬天來到台灣了。",
+     "tip": "winter 的 ɪ 唸短一點。"
+    },
+    {
+     "en": "The weather is getting colder this week.",
+     "zh": "這週天氣變得更冷了。",
+     "tip": "getting colder 是「變得更冷」。"
+    },
+    {
+     "en": "In the morning, the wind feels cold.",
+     "zh": "早上，風吹起來很冷。",
+     "tip": "feels 是「感覺起來」。"
+    },
+    {
+     "en": "Many people wear warm coats and scarves.",
+     "zh": "很多人穿溫暖的外套和圍巾。",
+     "tip": "scarves 是 scarf 的複數。"
+    },
+    {
+     "en": "Doctors say we should drink warm water.",
+     "zh": "醫生說我們應該喝溫水。",
+     "tip": "should 後面直接接動詞。"
+    },
+    {
+     "en": "We should also wash our hands often.",
+     "zh": "我們也應該常常洗手。",
+     "tip": "often 唸 ˋɔfən。"
+    },
+    {
+     "en": "Old people should keep their bodies warm.",
+     "zh": "老人家應該讓身體保持溫暖。",
+     "tip": "keep ... warm 是「保持溫暖」。"
+    },
+    {
+     "en": "At night, the temperature may fall below fifteen degrees.",
+     "zh": "晚上氣溫可能降到十五度以下。",
+     "tip": "temperature 音節多，慢慢唸：ˋtɛm-prə-tʃɚ。"
+    },
+    {
+     "en": "People in the mountains may see frost.",
+     "zh": "山上的人可能看得到霜。",
+     "tip": "frost 是「霜」。"
+    },
+    {
+     "en": "Stay warm, and take care of your health.",
+     "zh": "保持溫暖，照顧好你的健康。",
+     "tip": "take care of 是「照顧」。"
+    }
+   ],
+   "vocab": [
+    {
+     "w": "winter",
+     "kk": "ˋwɪntɚ",
+     "zh": "冬天",
+     "pos": "名詞"
+    },
+    {
+     "w": "weather",
+     "kk": "ˋwɛðɚ",
+     "zh": "天氣",
+     "pos": "名詞"
+    },
+    {
+     "w": "colder",
+     "kk": "ˋkoldɚ",
+     "zh": "更冷的",
+     "pos": "形容詞"
+    },
+    {
+     "w": "scarf",
+     "kk": "skɑrf",
+     "zh": "圍巾",
+     "pos": "名詞"
+    },
+    {
+     "w": "doctor",
+     "kk": "ˋdɑktɚ",
+     "zh": "醫生",
+     "pos": "名詞"
+    },
+    {
+     "w": "temperature",
+     "kk": "ˋtɛmprətʃɚ",
+     "zh": "氣溫",
+     "pos": "名詞"
+    },
+    {
+     "w": "below",
+     "kk": "bɪˋlo",
+     "zh": "在……以下",
+     "pos": "介系詞"
+    },
+    {
+     "w": "frost",
+     "kk": "frɔst",
+     "zh": "霜",
+     "pos": "名詞"
+    },
+    {
+     "w": "health",
+     "kk": "hɛlθ",
+     "zh": "健康",
+     "pos": "名詞"
+    }
+   ],
+   "pattern": {
+    "en": "We should drink warm water.",
+    "zh": "我們應該喝溫水。（should + 動詞，表示建議）",
+    "examples": [
+     "You should wear a coat.",
+     "We should go to bed early."
+    ]
+   },
+   "questions": [
+    {
+     "en": "Do you like winter?",
+     "zh": "你喜歡冬天嗎？"
+    },
+    {
+     "en": "What do you wear in winter?",
+     "zh": "冬天你穿什麼？"
+    },
+    {
+     "en": "How do you stay healthy?",
+     "zh": "你怎麼保持健康？"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "day": 3,
+   "type": "短篇故事",
+   "title": "The Tortoise and the Hare",
+   "titleZh": "龜兔賽跑",
+   "level": "A2",
+   "sourceNote": "伊索寓言，自寫簡化版",
+   "kkFocus": [
+    {
+     "sound": "æ",
+     "tip": "唸「ㄚㄝ」之間，嘴巴張大。fast、laugh、ran 都有。",
+     "words": [
+      {
+       "w": "fast",
+       "kk": "fæst"
+      },
+      {
+       "w": "laugh",
+       "kk": "læf"
+      },
+      {
+       "w": "ran",
+       "kk": "ræn"
+      }
+     ]
+    },
+    {
+     "sound": "e",
+     "tip": "唸「ㄟ」，嘴角往兩邊拉。race、take、today 都有。",
+     "words": [
+      {
+       "w": "race",
+       "kk": "res"
+      },
+      {
+       "w": "take",
+       "kk": "tek"
+      },
+      {
+       "w": "today",
+       "kk": "təˋde"
+      }
+     ]
+    },
+    {
+     "sound": "ɑ",
+     "tip": "唸「ㄚ」，嘴巴張開、聲音往後。stop、not、hot 都有。",
+     "words": [
+      {
+       "w": "stop",
+       "kk": "stɑp"
+      },
+      {
+       "w": "not",
+       "kk": "nɑt"
+      },
+      {
+       "w": "hot",
+       "kk": "hɑt"
+      }
+     ]
+    }
+   ],
+   "sentences": [
+    {
+     "en": "A hare laughed at a slow tortoise.",
+     "zh": "一隻野兔嘲笑一隻慢吞吞的烏龜。",
+     "tip": "laughed at 是「嘲笑」。"
+    },
+    {
+     "en": "\"You are too slow,\" said the hare.",
+     "zh": "野兔說：「你太慢了。」",
+     "tip": "too slow 是「太慢」。"
+    },
+    {
+     "en": "The tortoise said, \"Let us have a race.\"",
+     "zh": "烏龜說：「我們來比賽吧。」",
+     "tip": "Let us 是「讓我們」。"
+    },
+    {
+     "en": "The race began in the morning.",
+     "zh": "比賽在早上開始了。",
+     "tip": "began 是 begin 的過去式。"
+    },
+    {
+     "en": "The hare ran very fast.",
+     "zh": "野兔跑得非常快。",
+     "tip": "ran 是 run 的過去式。"
+    },
+    {
+     "en": "Soon, the hare stopped to rest.",
+     "zh": "不久，野兔停下來休息。",
+     "tip": "stopped to rest 是「停下來休息」。"
+    },
+    {
+     "en": "\"I can sleep a little,\" he said.",
+     "zh": "他說：「我可以睡一下。」",
+     "tip": "a little 是「一點點」。"
+    },
+    {
+     "en": "The tortoise walked and walked.",
+     "zh": "烏龜一直走、一直走。",
+     "tip": "重複 walked 表示持續走。"
+    },
+    {
+     "en": "At last, the tortoise reached the finish line.",
+     "zh": "最後，烏龜到達了終點線。",
+     "tip": "at last 是「終於」。"
+    },
+    {
+     "en": "Slow and steady wins the race.",
+     "zh": "慢而穩定的人贏得比賽。",
+     "tip": "steady 是「穩定」。"
+    }
+   ],
+   "vocab": [
+    {
+     "w": "tortoise",
+     "kk": "ˋtɔrtəs",
+     "zh": "烏龜",
+     "pos": "名詞"
+    },
+    {
+     "w": "hare",
+     "kk": "hɛr",
+     "zh": "野兔",
+     "pos": "名詞"
+    },
+    {
+     "w": "laugh",
+     "kk": "læf",
+     "zh": "笑、嘲笑",
+     "pos": "動詞"
+    },
+    {
+     "w": "race",
+     "kk": "res",
+     "zh": "比賽",
+     "pos": "名詞"
+    },
+    {
+     "w": "began",
+     "kk": "bɪˋgæn",
+     "zh": "開始（begin 的過去式）",
+     "pos": "動詞"
+    },
+    {
+     "w": "rest",
+     "kk": "rɛst",
+     "zh": "休息",
+     "pos": "動詞"
+    },
+    {
+     "w": "steady",
+     "kk": "ˋstɛdi",
+     "zh": "穩定的",
+     "pos": "形容詞"
+    },
+    {
+     "w": "reach",
+     "kk": "ritʃ",
+     "zh": "到達",
+     "pos": "動詞"
+    },
+    {
+     "w": "finish",
+     "kk": "ˋfɪnɪʃ",
+     "zh": "終點、完成",
+     "pos": "名詞"
+    }
+   ],
+   "pattern": {
+    "en": "You are too slow.",
+    "zh": "你太慢了。（too + 形容詞，表示「太……」）",
+    "examples": [
+     "This bag is too heavy.",
+     "The tea is too hot."
+    ]
+   },
+   "questions": [
+    {
+     "en": "Are you fast or slow in the morning?",
+     "zh": "你早上動作快還是慢？"
+    },
+    {
+     "en": "Do you like running?",
+     "zh": "你喜歡跑步嗎？"
+    },
+    {
+     "en": "What do you do every day to learn English?",
+     "zh": "你每天做什麼來學英文？"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "day": 4,
+   "type": "新聞簡化",
+   "title": "People Exercise in the Park",
+   "titleZh": "人們在公園運動",
+   "level": "A2",
+   "sourceNote": "新聞主題：運動與健康，簡化改寫",
+   "kkFocus": [
+    {
+     "sound": "ʌ",
+     "tip": "唸短「ㄚ」，嘴巴放鬆。run、sun、us 都有。",
+     "words": [
+      {
+       "w": "run",
+       "kk": "rʌn"
+      },
+      {
+       "w": "sun",
+       "kk": "sʌn"
+      },
+      {
+       "w": "us",
+       "kk": "ʌs"
+      }
+     ]
+    },
+    {
+     "sound": "u",
+     "tip": "唸「ㄨ」，嘴唇收圓往前。do、music、you 都有。",
+     "words": [
+      {
+       "w": "do",
+       "kk": "du"
+      },
+      {
+       "w": "music",
+       "kk": "ˋmjuzɪk"
+      },
+      {
+       "w": "you",
+       "kk": "ju"
+      }
+     ]
+    },
+    {
+     "sound": "ɪŋ",
+     "tip": "結尾的「ㄧㄥ」，舌頭後部頂上顎。walking、running、dancing 都有。",
+     "words": [
+      {
+       "w": "walking",
+       "kk": "ˋwɔkɪŋ"
+      },
+      {
+       "w": "running",
+       "kk": "ˋrʌnɪŋ"
+      },
+      {
+       "w": "dancing",
+       "kk": "ˋdænsɪŋ"
+      }
+     ]
+    }
+   ],
+   "sentences": [
+    {
+     "en": "More people are exercising in parks.",
+     "zh": "越來越多人在公園運動。",
+     "tip": "exercising 結尾 ɪŋ 要唸清楚。"
+    },
+    {
+     "en": "In the early morning, old people do tai chi.",
+     "zh": "清晨，老人家打太極。",
+     "tip": "tai chi 是「太極」。"
+    },
+    {
+     "en": "Young people run along the river.",
+     "zh": "年輕人沿著河邊跑步。",
+     "tip": "along 是「沿著」。"
+    },
+    {
+     "en": "Some people dance to music.",
+     "zh": "有些人隨著音樂跳舞。",
+     "tip": "dance to music 是「隨音樂跳舞」。"
+    },
+    {
+     "en": "Exercise makes our bodies strong.",
+     "zh": "運動讓我們的身體強壯。",
+     "tip": "makes ... strong 是「使……強壯」。"
+    },
+    {
+     "en": "It also makes us feel happy.",
+     "zh": "它也讓我們感到快樂。",
+     "tip": "also 是「也」。"
+    },
+    {
+     "en": "Doctors say thirty minutes a day is good.",
+     "zh": "醫生說一天三十分鐘就很好。",
+     "tip": "thirty 唸 ˋθɝti。"
+    },
+    {
+     "en": "We do not need expensive shoes.",
+     "zh": "我們不需要昂貴的鞋子。",
+     "tip": "expensive 是「昂貴的」。"
+    },
+    {
+     "en": "We just need to start.",
+     "zh": "我們只需要開始。",
+     "tip": "just 是「只是」。"
+    },
+    {
+     "en": "A healthy body helps us work and learn.",
+     "zh": "健康的身體幫助我們工作和學習。",
+     "tip": "healthy 唸 ˋhɛlθi。"
+    }
+   ],
+   "vocab": [
+    {
+     "w": "exercise",
+     "kk": "ˋɛksɚsaɪz",
+     "zh": "運動",
+     "pos": "名詞"
+    },
+    {
+     "w": "park",
+     "kk": "pɑrk",
+     "zh": "公園",
+     "pos": "名詞"
+    },
+    {
+     "w": "river",
+     "kk": "ˋrɪvɚ",
+     "zh": "河流",
+     "pos": "名詞"
+    },
+    {
+     "w": "dance",
+     "kk": "dæns",
+     "zh": "跳舞",
+     "pos": "動詞"
+    },
+    {
+     "w": "strong",
+     "kk": "strɔŋ",
+     "zh": "強壯的",
+     "pos": "形容詞"
+    },
+    {
+     "w": "happy",
+     "kk": "ˋhæpi",
+     "zh": "快樂的",
+     "pos": "形容詞"
+    },
+    {
+     "w": "expensive",
+     "kk": "ɪkˋspɛnsɪv",
+     "zh": "昂貴的",
+     "pos": "形容詞"
+    },
+    {
+     "w": "healthy",
+     "kk": "ˋhɛlθi",
+     "zh": "健康的",
+     "pos": "形容詞"
+    },
+    {
+     "w": "minute",
+     "kk": "ˋmɪnɪt",
+     "zh": "分鐘",
+     "pos": "名詞"
+    }
+   ],
+   "pattern": {
+    "en": "Exercise makes us feel happy.",
+    "zh": "運動讓我們感到快樂。（make + 人 + 感覺）",
+    "examples": [
+     "Music makes me happy.",
+     "Rain makes the road wet."
+    ]
+   },
+   "questions": [
+    {
+     "en": "Do you exercise every day?",
+     "zh": "你每天運動嗎？"
+    },
+    {
+     "en": "What sport do you like?",
+     "zh": "你喜歡什麼運動？"
+    },
+    {
+     "en": "Where do you like to walk?",
+     "zh": "你喜歡在哪裡散步？"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "day": 5,
+   "type": "短篇故事",
+   "title": "The Boy Who Cried Wolf",
+   "titleZh": "狼來了",
+   "level": "A2",
+   "sourceNote": "伊索寓言，自寫簡化版",
+   "kkFocus": [
+    {
+     "sound": "aʊ",
+     "tip": "從「ㄚ」滑到「ㄨ」。shout、now、how 都有。",
+     "words": [
+      {
+       "w": "shout",
+       "kk": "ʃaʊt"
+      },
+      {
+       "w": "now",
+       "kk": "naʊ"
+      },
+      {
+       "w": "how",
+       "kk": "haʊ"
+      }
+     ]
+    },
+    {
+     "sound": "ɔɪ",
+     "tip": "從「ㄛ」滑到「ㄧ」。boy、noise、join 都有。",
+     "words": [
+      {
+       "w": "boy",
+       "kk": "bɔɪ"
+      },
+      {
+       "w": "noise",
+       "kk": "nɔɪz"
+      },
+      {
+       "w": "join",
+       "kk": "dʒɔɪn"
+      }
+     ]
+    },
+    {
+     "sound": "ɪr",
+     "tip": "唸「ㄧㄦ」。near、hear、here 都有。",
+     "words": [
+      {
+       "w": "near",
+       "kk": "nɪr"
+      },
+      {
+       "w": "hear",
+       "kk": "hɪr"
+      },
+      {
+       "w": "here",
+       "kk": "hɪr"
+      }
+     ]
+    }
+   ],
+   "sentences": [
+    {
+     "en": "A boy watched sheep on a hill.",
+     "zh": "一個男孩在山丘上看守羊群。",
+     "tip": "watched 是「看守」。"
+    },
+    {
+     "en": "One day, he shouted, \"Wolf! Wolf!\"",
+     "zh": "有一天，他大喊：「狼來了！狼來了！」",
+     "tip": "shouted 的 aʊ 滑音唸滿。"
+    },
+    {
+     "en": "People ran up the hill to help him.",
+     "zh": "人們跑上山丘去幫助他。",
+     "tip": "ran up 是「跑上去」。"
+    },
+    {
+     "en": "But there was no wolf.",
+     "zh": "但根本沒有狼。",
+     "tip": "there was no 是「沒有」。"
+    },
+    {
+     "en": "The boy laughed at the people.",
+     "zh": "男孩嘲笑那些人。",
+     "tip": "laughed at 是「嘲笑」。"
+    },
+    {
+     "en": "The next day, he shouted again.",
+     "zh": "隔天，他又大喊。",
+     "tip": "again 唸 əˋgɛn。"
+    },
+    {
+     "en": "Again, there was no wolf.",
+     "zh": "又一次，根本沒有狼。",
+     "tip": "重複 again 加強語氣。"
+    },
+    {
+     "en": "On the third day, a real wolf came.",
+     "zh": "第三天，一隻真正的狼來了。",
+     "tip": "real 唸 ˋriəl。"
+    },
+    {
+     "en": "The boy shouted, but nobody came.",
+     "zh": "男孩大喊，但沒有人來。",
+     "tip": "nobody 是「沒有人」。"
+    },
+    {
+     "en": "Nobody believes a liar, even when he tells the truth.",
+     "zh": "沒有人相信說謊的人，即使他說真話。",
+     "tip": "truth 唸 truθ，結尾 θ 輕咬舌尖。"
+    }
+   ],
+   "vocab": [
+    {
+     "w": "sheep",
+     "kk": "ʃip",
+     "zh": "羊",
+     "pos": "名詞"
+    },
+    {
+     "w": "hill",
+     "kk": "hɪl",
+     "zh": "山丘",
+     "pos": "名詞"
+    },
+    {
+     "w": "shout",
+     "kk": "ʃaʊt",
+     "zh": "大喊",
+     "pos": "動詞"
+    },
+    {
+     "w": "again",
+     "kk": "əˋgɛn",
+     "zh": "再次",
+     "pos": "副詞"
+    },
+    {
+     "w": "real",
+     "kk": "ˋriəl",
+     "zh": "真正的",
+     "pos": "形容詞"
+    },
+    {
+     "w": "nobody",
+     "kk": "ˋnobɑdi",
+     "zh": "沒有人",
+     "pos": "代名詞"
+    },
+    {
+     "w": "believe",
+     "kk": "bɪˋliv",
+     "zh": "相信",
+     "pos": "動詞"
+    },
+    {
+     "w": "liar",
+     "kk": "ˋlaɪɚ",
+     "zh": "說謊的人",
+     "pos": "名詞"
+    },
+    {
+     "w": "truth",
+     "kk": "truθ",
+     "zh": "真相",
+     "pos": "名詞"
+    }
+   ],
+   "pattern": {
+    "en": "There was no wolf.",
+    "zh": "根本沒有狼。（There was no + 名詞）",
+    "examples": [
+     "There was no rain yesterday.",
+     "There is no time today."
+    ]
+   },
+   "questions": [
+    {
+     "en": "Do you like stories with animals?",
+     "zh": "你喜歡有動物的故事嗎？"
+    },
+    {
+     "en": "Is it good to tell the truth?",
+     "zh": "說真話好嗎？"
+    },
+    {
+     "en": "What animals do you like?",
+     "zh": "你喜歡什麼動物？"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "day": 6,
+   "type": "新聞簡化",
+   "title": "Taiwan's Night Markets",
+   "titleZh": "台灣的夜市",
+   "level": "A2",
+   "sourceNote": "新聞主題：台灣夜市文化，簡化改寫",
+   "kkFocus": [
+    {
+     "sound": "ɑ",
+     "tip": "唸「ㄚ」，嘴巴張開。hot、shop、stop 都有。",
+     "words": [
+      {
+       "w": "hot",
+       "kk": "hɑt"
+      },
+      {
+       "w": "shop",
+       "kk": "ʃɑp"
+      },
+      {
+       "w": "stop",
+       "kk": "stɑp"
+      }
+     ]
+    },
+    {
+     "sound": "ʃ",
+     "tip": "嘴唇微圓唸「ㄕ」。fish、delicious、shop 都有。",
+     "words": [
+      {
+       "w": "fish",
+       "kk": "fɪʃ"
+      },
+      {
+       "w": "delicious",
+       "kk": "dɪˋlɪʃəs"
+      },
+      {
+       "w": "shop",
+       "kk": "ʃɑp"
+      }
+     ]
+    },
+    {
+     "sound": "tʃ",
+     "tip": "唸「ㄑ」但舌頭不捲。chicken、watch、teach 都有。",
+     "words": [
+      {
+       "w": "chicken",
+       "kk": "ˋtʃɪkɪn"
+      },
+      {
+       "w": "watch",
+       "kk": "wɑtʃ"
+      },
+      {
+       "w": "teach",
+       "kk": "titʃ"
+      }
+     ]
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Night markets are famous in Taiwan.",
+     "zh": "夜市在台灣很有名。",
+     "tip": "famous 唸 ˋfeməs。"
+    },
+    {
+     "en": "Many visitors love to walk and eat there.",
+     "zh": "很多遊客喜歡在那裡邊走邊吃。",
+     "tip": "visitors 是「遊客」。"
+    },
+    {
+     "en": "You can find fried chicken and bubble tea.",
+     "zh": "你可以找到炸雞和珍珠奶茶。",
+     "tip": "bubble tea 是「珍珠奶茶」。"
+    },
+    {
+     "en": "Some stalls sell fish balls and noodles.",
+     "zh": "有些攤位賣魚丸和麵。",
+     "tip": "stall 是「攤位」。"
+    },
+    {
+     "en": "The food is cheap and delicious.",
+     "zh": "食物便宜又好吃。",
+     "tip": "delicious 的 ʃ 唸清楚。"
+    },
+    {
+     "en": "Bright lights make the street lively.",
+     "zh": "明亮的燈光讓街道很熱鬧。",
+     "tip": "lively 是「熱鬧的」。"
+    },
+    {
+     "en": "People also play games and buy small gifts.",
+     "zh": "人們也玩遊戲、買小禮物。",
+     "tip": "gifts 是「禮物」。"
+    },
+    {
+     "en": "On weekends, night markets are very crowded.",
+     "zh": "週末時，夜市非常擁擠。",
+     "tip": "crowded 唸 ˋkraʊdɪd。"
+    },
+    {
+     "en": "Please bring your own bag.",
+     "zh": "請帶你自己的袋子。",
+     "tip": "your own 是「你自己的」。"
+    },
+    {
+     "en": "Let us keep the market clean.",
+     "zh": "讓我們保持夜市乾淨。",
+     "tip": "keep ... clean 是「保持乾淨」。"
+    }
+   ],
+   "vocab": [
+    {
+     "w": "famous",
+     "kk": "ˋfeməs",
+     "zh": "有名的",
+     "pos": "形容詞"
+    },
+    {
+     "w": "visitor",
+     "kk": "ˋvɪzɪtɚ",
+     "zh": "遊客",
+     "pos": "名詞"
+    },
+    {
+     "w": "fried",
+     "kk": "fraɪd",
+     "zh": "油炸的",
+     "pos": "形容詞"
+    },
+    {
+     "w": "delicious",
+     "kk": "dɪˋlɪʃəs",
+     "zh": "好吃的",
+     "pos": "形容詞"
+    },
+    {
+     "w": "stall",
+     "kk": "stɔl",
+     "zh": "攤位",
+     "pos": "名詞"
+    },
+    {
+     "w": "bright",
+     "kk": "braɪt",
+     "zh": "明亮的",
+     "pos": "形容詞"
+    },
+    {
+     "w": "crowded",
+     "kk": "ˋkraʊdɪd",
+     "zh": "擁擠的",
+     "pos": "形容詞"
+    },
+    {
+     "w": "gift",
+     "kk": "gɪft",
+     "zh": "禮物",
+     "pos": "名詞"
+    },
+    {
+     "w": "clean",
+     "kk": "klin",
+     "zh": "乾淨的",
+     "pos": "形容詞"
+    }
+   ],
+   "pattern": {
+    "en": "You can find fried chicken there.",
+    "zh": "你可以在那裡找到炸雞。（You can find + 東西 + 地點）",
+    "examples": [
+     "You can find books in the library.",
+     "You can find fresh fish at the market."
+    ]
+   },
+   "questions": [
+    {
+     "en": "Do you like night markets?",
+     "zh": "你喜歡夜市嗎？"
+    },
+    {
+     "en": "What food do you like there?",
+     "zh": "你在夜市喜歡吃什麼？"
+    },
+    {
+     "en": "Do you go with friends or family?",
+     "zh": "你和朋友去還是和家人去？"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "day": 7,
+   "type": "生活對話",
+   "title": "Checking In at a Hotel",
+   "titleZh": "在飯店辦理入住",
+   "level": "A2",
+   "sourceNote": "旅行英文對話（宜蘭員工旅遊適用）",
+   "kkFocus": [
+    {
+     "sound": "ɪ",
+     "tip": "短音「ㄧ」。trip、visit、is 都有。",
+     "words": [
+      {
+       "w": "trip",
+       "kk": "trɪp"
+      },
+      {
+       "w": "visit",
+       "kk": "ˋvɪzɪt"
+      },
+      {
+       "w": "is",
+       "kk": "ɪz"
+      }
+     ]
+    },
+    {
+     "sound": "ɛr",
+     "tip": "唸「ㄝㄦ」。where、there、their 都有。",
+     "words": [
+      {
+       "w": "where",
+       "kk": "wɛr"
+      },
+      {
+       "w": "there",
+       "kk": "ðɛr"
+      },
+      {
+       "w": "their",
+       "kk": "ðɛr"
+      }
+     ]
+    },
+    {
+     "sound": "ɝ",
+     "tip": "唸「ㄦ」，舌頭捲起。first、work、learn 都有。",
+     "words": [
+      {
+       "w": "first",
+       "kk": "fɝst"
+      },
+      {
+       "w": "work",
+       "kk": "wɝk"
+      },
+      {
+       "w": "learn",
+       "kk": "lɝn"
+      }
+     ]
+    }
+   ],
+   "sentences": [
+    {
+     "en": "A: Hello, we have a reservation.",
+     "zh": "A：你好，我們有訂房。",
+     "tip": "reservation 唸 ˏrɛzɚˋveʃən。"
+    },
+    {
+     "en": "B: Welcome! What is your name, please?",
+     "zh": "B：歡迎！請問你的名字是？",
+     "tip": "welcome 唸 ˋwɛlkəm。"
+    },
+    {
+     "en": "A: My name is Han. We booked a room for two nights.",
+     "zh": "A：我叫 Han。我們訂了兩個晚上的房間。",
+     "tip": "booked 是「訂了」。"
+    },
+    {
+     "en": "B: Your room is on the third floor.",
+     "zh": "B：你的房間在三樓。",
+     "tip": "third 唸 θɝd，θ 輕咬舌尖。"
+    },
+    {
+     "en": "A: Is breakfast included?",
+     "zh": "A：有包含早餐嗎？",
+     "tip": "included 是「包含」。"
+    },
+    {
+     "en": "B: Yes, breakfast is from seven to ten.",
+     "zh": "B：有，早餐從七點到十點。",
+     "tip": "from ... to ... 是「從……到……」。"
+    },
+    {
+     "en": "A: Where can we park our car?",
+     "zh": "A：我們可以把車停在哪裡？",
+     "tip": "where 的 ɛr 唸滿。"
+    },
+    {
+     "en": "B: The parking lot is behind the hotel.",
+     "zh": "B：停車場在飯店後面。",
+     "tip": "behind 是「在後面」。"
+    },
+    {
+     "en": "A: Thank you very much.",
+     "zh": "A：非常謝謝你。",
+     "tip": "thank 的 θ 輕咬舌尖。"
+    },
+    {
+     "en": "B: Enjoy your trip to Yilan!",
+     "zh": "B：祝你宜蘭之旅愉快！",
+     "tip": "enjoy 唸 ɪnˋdʒɔɪ。"
+    }
+   ],
+   "vocab": [
+    {
+     "w": "reservation",
+     "kk": "ˏrɛzɚˋveʃən",
+     "zh": "訂房",
+     "pos": "名詞"
+    },
+    {
+     "w": "welcome",
+     "kk": "ˋwɛlkəm",
+     "zh": "歡迎",
+     "pos": "動詞"
+    },
+    {
+     "w": "booked",
+     "kk": "bʊkt",
+     "zh": "訂了（book 的過去式）",
+     "pos": "動詞"
+    },
+    {
+     "w": "floor",
+     "kk": "flɔr",
+     "zh": "樓層",
+     "pos": "名詞"
+    },
+    {
+     "w": "breakfast",
+     "kk": "ˋbrɛkfəst",
+     "zh": "早餐",
+     "pos": "名詞"
+    },
+    {
+     "w": "included",
+     "kk": "ɪnˋkludɪd",
+     "zh": "包含的",
+     "pos": "形容詞"
+    },
+    {
+     "w": "parking",
+     "kk": "ˋpɑrkɪŋ",
+     "zh": "停車",
+     "pos": "名詞"
+    },
+    {
+     "w": "behind",
+     "kk": "bɪˋhaɪnd",
+     "zh": "在後面",
+     "pos": "介系詞"
+    },
+    {
+     "w": "enjoy",
+     "kk": "ɪnˋdʒɔɪ",
+     "zh": "享受",
+     "pos": "動詞"
+    }
+   ],
+   "pattern": {
+    "en": "Where can we park our car?",
+    "zh": "我們可以把車停在哪裡？（Where can we + 動詞）",
+    "examples": [
+     "Where can we eat dinner?",
+     "Where can we buy tickets?"
+    ]
+   },
+   "questions": [
+    {
+     "en": "Do you like traveling?",
+     "zh": "你喜歡旅行嗎？"
+    },
+    {
+     "en": "Where do you want to go?",
+     "zh": "你想去哪裡？"
+    },
+    {
+     "en": "What do you pack for a trip?",
+     "zh": "旅行你會打包什麼？"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "day": 8,
+   "type": "週複習",
+   "title": "Week 1 Review",
+   "titleZh": "第一週複習",
+   "level": "A2",
+   "sourceNote": "複習本週 7 課的重點句與生詞",
+   "kkFocus": [
+    {
+     "sound": "ɔr",
+     "tip": "複習：嘴巴張開唸「ㄛㄦ」。warm、wore、floor 都有。",
+     "words": [
+      {
+       "w": "warm",
+       "kk": "wɔrm"
+      },
+      {
+       "w": "wore",
+       "kk": "wɔr"
+      },
+      {
+       "w": "floor",
+       "kk": "flɔr"
+      }
+     ]
+    },
+    {
+     "sound": "aɪ",
+     "tip": "複習：從「ㄚ」滑到「ㄧ」。tightly、kindness、bright 都有。",
+     "words": [
+      {
+       "w": "tightly",
+       "kk": "ˋtaɪtli"
+      },
+      {
+       "w": "kindness",
+       "kk": "ˋkaɪndnɪs"
+      },
+      {
+       "w": "bright",
+       "kk": "braɪt"
+      }
+     ]
+    },
+    {
+     "sound": "ʃ",
+     "tip": "複習：嘴唇微圓唸「ㄕ」。shone、fish、sheep 都有。",
+     "words": [
+      {
+       "w": "shone",
+       "kk": "ʃon"
+      },
+      {
+       "w": "fish",
+       "kk": "fɪʃ"
+      },
+      {
+       "w": "sheep",
+       "kk": "ʃip"
+      }
+     ]
+    }
+   ],
+   "sentences": [
+    {
+     "en": "The Sun shone warmly.",
+     "zh": "太陽溫暖地照耀。（第 1 課）",
+     "tip": "shone 的 ʃ 嘴唇微圓。"
+    },
+    {
+     "en": "Kindness and warmth often win.",
+     "zh": "溫和與溫暖常常會贏。（第 1 課）",
+     "tip": "結論句，唸穩一點。"
+    },
+    {
+     "en": "Winter is coming to Taiwan.",
+     "zh": "冬天來到台灣了。（第 2 課）",
+     "tip": "winter 的 ɪ 唸短。"
+    },
+    {
+     "en": "We should drink warm water.",
+     "zh": "我們應該喝溫水。（第 2 課）",
+     "tip": "should + 動詞。"
+    },
+    {
+     "en": "Slow and steady wins the race.",
+     "zh": "慢而穩定的人贏得比賽。（第 3 課）",
+     "tip": "steady 是「穩定」。"
+    },
+    {
+     "en": "Exercise makes us feel happy.",
+     "zh": "運動讓我們感到快樂。（第 4 課）",
+     "tip": "makes us feel 是「讓我們感到」。"
+    },
+    {
+     "en": "Nobody believes a liar.",
+     "zh": "沒有人相信說謊的人。（第 5 課）",
+     "tip": "liar 唸 ˋlaɪɚ。"
+    },
+    {
+     "en": "Night markets are famous in Taiwan.",
+     "zh": "夜市在台灣很有名。（第 6 課）",
+     "tip": "famous 唸 ˋfeməs。"
+    },
+    {
+     "en": "Where can we park our car?",
+     "zh": "我們可以把車停在哪裡？（第 7 課）",
+     "tip": "where 的 ɛr 唸滿。"
+    },
+    {
+     "en": "I can learn English step by step.",
+     "zh": "我可以一步一步學英文。（本週結語）",
+     "tip": "step by step 是「一步一步」。"
+    }
+   ],
+   "vocab": [
+    {
+     "w": "warm",
+     "kk": "wɔrm",
+     "zh": "溫暖的",
+     "pos": "形容詞"
+    },
+    {
+     "w": "stronger",
+     "kk": "ˋstrɔŋgɚ",
+     "zh": "更強的",
+     "pos": "形容詞"
+    },
+    {
+     "w": "winter",
+     "kk": "ˋwɪntɚ",
+     "zh": "冬天",
+     "pos": "名詞"
+    },
+    {
+     "w": "race",
+     "kk": "res",
+     "zh": "比賽",
+     "pos": "名詞"
+    },
+    {
+     "w": "exercise",
+     "kk": "ˋɛksɚsaɪz",
+     "zh": "運動",
+     "pos": "名詞"
+    },
+    {
+     "w": "truth",
+     "kk": "truθ",
+     "zh": "真相",
+     "pos": "名詞"
+    },
+    {
+     "w": "famous",
+     "kk": "ˋfeməs",
+     "zh": "有名的",
+     "pos": "形容詞"
+    },
+    {
+     "w": "reservation",
+     "kk": "ˏrɛzɚˋveʃən",
+     "zh": "訂房",
+     "pos": "名詞"
+    },
+    {
+     "w": "steady",
+     "kk": "ˋstɛdi",
+     "zh": "穩定的",
+     "pos": "形容詞"
+    }
+   ],
+   "pattern": {
+    "en": "I can learn English step by step.",
+    "zh": "我可以一步一步學英文。（step by step = 一步一步）",
+    "examples": [
+     "I read step by step.",
+     "We walk step by step."
+    ]
+   },
+   "questions": [
+    {
+     "en": "What was your favorite lesson this week?",
+     "zh": "這週你最喜歡哪一課？"
+    },
+    {
+     "en": "Which word is hard for you?",
+     "zh": "哪個單字對你很難？"
+    },
+    {
+     "en": "What do you want to learn next week?",
+     "zh": "下週你想學什麼？"
+    }
+   ]
+  }
+ ]
+}
