@@ -160,13 +160,25 @@ function chunkText(text,maxLen){
 }
 function playUrl(url,rate){
   return new Promise((resolve,reject)=>{
-    const cleanup=()=>{player.onended=null;player.onerror=null};
-    player.onended=()=>{cleanup();resolve(true)};
-    player.onerror=()=>{cleanup();const c=player.error?player.error.code:"?";reject(new Error("media-error-"+c+" ns="+player.networkState))};
+    let settled=false,started=false,lastT=0,lastAdvance=Date.now();
+    const done=(fn,val)=>{if(settled)return;settled=true;cleanup();fn(val)};
+    const cleanup=()=>{player.onended=null;player.onerror=null;player.ontimeupdate=null;clearInterval(timer)};
+    player.onended=()=>done(resolve,true);
+    player.onerror=()=>{const c=player.error?player.error.code:"?";done(reject,new Error("media-error-"+c+" ns="+player.networkState))};
+    player.ontimeupdate=()=>{
+      if(player.currentTime>0.05){started=true;if(player.currentTime!==lastT){lastT=player.currentTime;lastAdvance=Date.now()}}
+      const d=player.duration;
+      if(isFinite(d)&&d>0&&player.currentTime>=d-0.2)done(resolve,true);
+    };
+    const timer=setInterval(()=>{
+      const now=Date.now();
+      if(!started&&now-lastAdvance>7000)done(reject,new Error("no-progress"));
+      else if(started&&now-lastAdvance>2500)done(resolve,true);
+    },400);
     player.src=url;
     try{player.playbackRate=rate||1}catch(e){}
     const pr=player.play();
-    if(pr&&pr.catch)pr.catch(err=>{cleanup();reject(new Error((err&&err.name)||"play-rejected"))});
+    if(pr&&pr.catch)pr.catch(err=>done(reject,new Error((err&&err.name)||"play-rejected")));
   });
 }
 async function playChunks(text,makeUrl,rate,maxLen,seq){
@@ -189,7 +201,27 @@ function synthSpeak(text,rate){
     setTimeout(()=>synth.speak(u),60);
   });
 }
-async function speak(text,rate){
+
+const bundleCache=new Map(),blobCache=new Map();
+async function resolveAudio(audioPath){
+  if(blobCache.has(audioPath))return blobCache.get(audioPath);
+  const m=/^(.*)\/([^/]+)\.mp3$/.exec(audioPath||"");
+  if(!m)throw new Error("bad-audio-path");
+  const bundlePath=m[1]+".json",key=m[2];
+  if(!bundleCache.has(bundlePath)){
+    const r=await fetch(bundlePath);
+    if(!r.ok)throw new Error("bundle-"+r.status);
+    bundleCache.set(bundlePath,await r.json());
+  }
+  const b64=bundleCache.get(bundlePath)[key];
+  if(!b64)throw new Error("bundle-missing-"+key);
+  const bin=atob(b64),bytes=new Uint8Array(bin.length);
+  for(let i=0;i<bin.length;i++)bytes[i]=bin.charCodeAt(i);
+  const url=URL.createObjectURL(new Blob([bytes],{type:"audio/mpeg"}));
+  blobCache.set(audioPath,url);
+  return url;
+}
+async function speak(text,rate,audioPath){
   text=(text||"").trim();if(!text)return "";
   const r=rate||($("slow").checked?0.6:0.95);
   if(text===lastText&&(!player.paused||(synth&&synth.speaking))){stopSpeech();lastText="";setVoiceNote(VOICE_HINT);return ""}
@@ -202,6 +234,14 @@ async function speak(text,rate){
     ["Google 語音",t=>"https://translate.google.com/translate_tts?ie=UTF-8&client=tw-ob&tl=en&ttsspeed="+(slow?0.5:1)+"&q="+encodeURIComponent(t),slow?1:r,180]
   ];
   const diag=[];
+  if(audioPath){
+    try{
+      await playUrl(await resolveAudio(audioPath),r);
+      if(seq===playSeq)setVoiceNote(VOICE_HINT);
+      window.__voiceDiag=diag;
+      return "課程音檔";
+    }catch(e){if(seq!==playSeq)return "";diag.push("課程音檔："+(e&&e.message||e))}
+  }
   for(const [name,makeUrl,playRate,maxLen] of sources){
     try{
       await playChunks(text,makeUrl,playRate,maxLen,seq);
@@ -409,7 +449,7 @@ function renderLesson(){
   (L.plan||DEFAULT_PLAN).forEach((p,i)=>{const lab=el("label");const cb=document.createElement("input");cb.type="checkbox";cb.checked=!!done[i];cb.onchange=()=>{done[i]=cb.checked;lset("plan",done)};lab.append(cb,el("span",null,p[0]+"　"+p[1]));plan.append(lab)});
   const kkH=el("h3",null,"KK 重點音（點例字聽發音）");
   const kkG=el("div","kkgrid");
-  (L.kkFocus||[]).forEach(f=>{const c=el("div","kkcard");c.append(el("div","sound","["+f.sound+"]"),el("p",null,f.tip||""));(f.words||[]).forEach(w=>{const b=el("button","chip",w.w);b.append(el("i",null,"["+w.kk+"]"));b.onclick=()=>speak(w.w,0.8);c.append(b)});kkG.append(c)});
+  (L.kkFocus||[]).forEach(f=>{const c=el("div","kkcard");c.append(el("div","sound","["+f.sound+"]"),el("p",null,f.tip||""));(f.words||[]).forEach(w=>{const b=el("button","chip",w.w);b.append(el("i",null,"["+w.kk+"]"));b.onclick=()=>speak(w.w,0.8,w.audio);c.append(b)});kkG.append(c)});
   const sH=el("h3",null,"逐句跟讀（每句先慢速聽，再跟唸 3 次）");
   const toggles=el("div","row");
   const hz=el("label");const hzc=document.createElement("input");hzc.type="checkbox";hz.append(hzc,el("span",null,"遮住中文")); 
@@ -424,17 +464,17 @@ function renderLesson(){
     d.append(en,el("div","zh",s.zh||""));
     if(s.tip)d.append(el("div","tip","提示："+s.tip));
     const r=el("div","row");
-    const b1=el("button",null,"唸這句");b1.onclick=()=>speak(s.en,0.95);
-    const b2=el("button",null,"慢速唸");b2.onclick=()=>speak(s.en,0.6);
+    const b1=el("button",null,"唸這句");b1.onclick=()=>speak(s.en,0.95,s.audio);
+    const b2=el("button",null,"慢速唸");b2.onclick=()=>speak(s.en,0.6,s.audio);
     const b3=el("button",null,"跟讀 +1（"+(counts[i]||0)+"）");b3.onclick=()=>{counts[i]=(counts[i]||0)+1;lset("counts",counts);b3.textContent="跟讀 +1（"+counts[i]+"）"};
     r.append(b1,b2,b3);d.append(r);sWrap.append(d);
   });
   const vH=el("h3",null,"今日生詞（點一下聽發音並收進生詞本）");
   const vWrap=el("div");
-  (L.vocab||[]).forEach(v=>{const b=el("button","chip",v.w);b.append(el("i",null,"["+v.kk+"] "+v.zh));b.onclick=()=>{speak(v.w,0.85);addWord({base:v.w.toLowerCase(),kk:v.kk,zh:v.zh,pos:v.pos})};vWrap.append(b)});
+  (L.vocab||[]).forEach(v=>{const b=el("button","chip",v.w);b.append(el("i",null,"["+v.kk+"] "+v.zh));b.onclick=()=>{speak(v.w,0.85,v.audio);addWord({base:v.w.toLowerCase(),kk:v.kk,zh:v.zh,pos:v.pos})};vWrap.append(b)});
   const parts=[head,trow,plan,kkH,kkG,sH,toggles,sWrap,vH,vWrap];
-  if(L.pattern){const pH=el("h3",null,"今日句型");const p=el("div");const pen=el("div","en",L.pattern.en);pen.style.cssText="font:400 20px var(--en)";p.append(pen,el("div","zh",L.pattern.zh||""));(L.pattern.examples||[]).forEach(x=>{const b=el("button","chip",x);b.onclick=()=>speak(x,0.9);p.append(b)});parts.push(pH,p)}
-  if(L.questions&&L.questions.length){const qH=el("h3",null,"口說問題（唸出來回答）");const ul=el("ul","qs");L.questions.forEach(q=>{const li=el("li");const b=el("button","say");b.append(el("span","en",q.en),el("span",null,q.zh||""));b.onclick=()=>speak(q.en,0.9);li.append(b);ul.append(li)});parts.push(qH,ul)}
+  if(L.pattern){const pH=el("h3",null,"今日句型");const p=el("div");const pen=el("div","en",L.pattern.en);pen.style.cssText="font:400 20px var(--en)";p.append(pen,el("div","zh",L.pattern.zh||""));(L.pattern.examples||[]).forEach((x,i)=>{const b=el("button","chip",x);b.onclick=()=>speak(x,0.9,(L.pattern.exampleAudio||[])[i]);p.append(b)});parts.push(pH,p)}
+  if(L.questions&&L.questions.length){const qH=el("h3",null,"口說問題（唸出來回答）");const ul=el("ul","qs");L.questions.forEach(q=>{const li=el("li");const b=el("button","say");b.append(el("span","en",q.en),el("span",null,q.zh||""));b.onclick=()=>speak(q.en,0.9,q.audio);li.append(b);ul.append(li)});parts.push(qH,ul)}
   body.replaceChildren(...parts);
 }
 async function loadLessons(){
