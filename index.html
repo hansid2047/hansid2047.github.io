@@ -116,20 +116,77 @@ const el=(tag,cls,text)=>{const e=document.createElement(tag);if(cls)e.className
 const T=(w,kk,zh,pos,after="",base)=>({w,kk,zh,pos,after,base:base||w.toLowerCase()});
 let current={zh:"我想學習如何唸英文單字。",tokens:[T("I","aɪ","我","代名詞","","I"),T("want","wɑnt","想要","動詞"),T("to","tu","（接不定詞）","介系詞"),T("learn","lɝn","學習","動詞"),T("how","haʊ","如何","副詞"),T("to","tu","（接不定詞）","介系詞"),T("pronounce","prəˋnaʊns","發音、唸出","動詞"),T("English","ˋɪŋglɪʃ","英文的","形容詞","","English"),T("words","wɝdz","單字（複數）","名詞",".")]};
 
-/* speech */
+/* speech: real audio first (dictionary MP3 / Google TTS), speechSynthesis fallback */
 const synth=window.speechSynthesis;
-function speak(text,rate){
-  if(!synth){$("voiceNote").textContent="這個瀏覽器不支援語音朗讀，請改用 Chrome、Edge 或 Safari。";return}
-  synth.cancel();
-  const u=new SpeechSynthesisUtterance(text);
-  const vs=synth.getVoices();
-  const v=vs.find(v=>/en[-_]US/i.test(v.lang)&&/Google|Samantha|Aria|Jenny/.test(v.name))||vs.find(v=>/en[-_]US/i.test(v.lang))||vs.find(v=>/^en/i.test(v.lang));
-  if(v)u.voice=v;
-  u.lang="en-US";u.rate=rate||($("slow").checked?0.6:0.95);
-  u.onerror=e=>{if(e.error!=="canceled"&&e.error!=="interrupted")$("voiceNote").textContent="無法播放語音。請確認裝置音量，或改用 Chrome、Safari 開啟。"};
-  synth.speak(u);
+if(synth){synth.getVoices();synth.onvoiceschanged=()=>synth.getVoices()}
+const player=new Audio();
+player.preload="auto";
+let playSeq=0,lastText="";
+function stopSpeech(){
+  playSeq++;
+  try{player.pause();player.removeAttribute("src");player.load()}catch(e){}
+  if(synth)synth.cancel();
 }
-if(synth)synth.getVoices();
+function ttsUrl(text,slow){
+  return "https://translate.google.com/translate_tts?ie=UTF-8&client=tw-ob&tl=en&ttsspeed="+(slow?0.5:1)+"&q="+encodeURIComponent(text);
+}
+function chunkText(text){
+  const parts=[];let rest=text.trim();
+  while(rest.length>180){
+    let cut=rest.lastIndexOf(". ",180);
+    if(cut<60)cut=rest.lastIndexOf(", ",180);
+    if(cut<60)cut=rest.lastIndexOf(" ",180);
+    if(cut<60)cut=180;
+    parts.push(rest.slice(0,cut+1).trim());rest=rest.slice(cut+1).trim();
+  }
+  if(rest)parts.push(rest);
+  return parts;
+}
+function playUrl(url,rate){
+  return new Promise((resolve,reject)=>{
+    const cleanup=()=>{player.onended=null;player.onerror=null};
+    player.onended=()=>{cleanup();resolve(true)};
+    player.onerror=()=>{cleanup();reject(new Error("audio"))};
+    player.src=url;
+    try{player.playbackRate=rate||1}catch(e){}
+    const pr=player.play();
+    if(pr&&pr.catch)pr.catch(err=>{cleanup();reject(err)});
+  });
+}
+function synthSpeak(text,rate){
+  return new Promise((resolve,reject)=>{
+    if(!synth){reject(new Error("no-synth"));return}
+    const u=new SpeechSynthesisUtterance(text);
+    const vs=synth.getVoices();
+    const v=vs.find(v=>/en[-_]US/i.test(v.lang)&&/Google|Samantha|Aria|Jenny/.test(v.name))||vs.find(v=>/en[-_]US/i.test(v.lang))||vs.find(v=>/^en/i.test(v.lang));
+    if(v)u.voice=v;
+    u.lang="en-US";u.rate=rate;
+    u.onend=()=>resolve(true);
+    u.onerror=e=>{if(e.error==="canceled"||e.error==="interrupted")resolve(false);else reject(new Error(e.error||"synth"))};
+    if(synth.paused)synth.resume();
+    synth.speak(u);
+  });
+}
+function speak(text,rate){
+  text=(text||"").trim();if(!text)return;
+  const r=rate||($("slow").checked?0.6:0.95);
+  if(text===lastText&&(!player.paused||(synth&&synth.speaking))){stopSpeech();lastText="";return}
+  stopSpeech();lastText=text;
+  const seq=++playSeq;
+  const slowTts=r<0.75;
+  const playRate=slowTts?1:r;
+  (async()=>{
+    try{
+      for(const part of chunkText(text)){
+        if(seq!==playSeq)return;
+        await playUrl(ttsUrl(part,slowTts),playRate);
+      }
+      return;
+    }catch(e){if(seq!==playSeq)return}
+    try{await synthSpeak(text,r)}
+    catch(e){if(seq===playSeq)$("voiceNote").textContent="無法播放語音。請確認裝置未靜音、音量已開啟，或改用 Safari、Chrome 開啟。"}
+  })();
+}
 
 /* notebook */
 const KEY="kk-notebook";
@@ -194,7 +251,7 @@ $("hide").onchange=e=>$("list").classList.toggle("hidezh",e.target.checked);
 
 /* translate (free APIs, no key) */
 let ctl=null;
-const CACHE_KEY="kk-word-cache-v3";
+const CACHE_KEY="kk-word-cache-v4";
 let wcache={};
 try{wcache=JSON.parse(localStorage.getItem(CACHE_KEY)||"{}")}catch(e){}
 function saveCache(){try{localStorage.setItem(CACHE_KEY,JSON.stringify(wcache))}catch(e){}}
@@ -228,15 +285,17 @@ async function dictLookup(word,signal){
   try{
     const j=await fetchJson("https://api.dictionaryapi.dev/api/v2/entries/en/"+encodeURIComponent(word),signal);
     const e=j&&j[0];if(!e)return null;
-    let ipa="";
+    let ipa="",audio="";
     if(Array.isArray(e.phonetics)){
       const us=e.phonetics.find(x=>x.text&&x.audio&&/-us\.mp3/.test(x.audio));
       const any=e.phonetics.find(x=>x.text);
       ipa=(us?us.text:(any?any.text:""))||"";
+      const au=e.phonetics.find(x=>x.audio&&/-us\.mp3/.test(x.audio))||e.phonetics.find(x=>x.audio);
+      audio=au?au.audio:"";
     }
     if(!ipa)ipa=e.phonetic||"";
     const pos=e.meanings&&e.meanings[0]&&e.meanings[0].partOfSpeech||"";
-    return {kk:ipaToKk(ipa),pos:POS_ZH[pos]||pos};
+    return {kk:ipaToKk(ipa),pos:POS_ZH[pos]||pos,audio};
   }catch(err){if(err.name==="AbortError")throw err;return null}
 }
 async function gtxWord(word,signal){
@@ -260,7 +319,7 @@ async function wordInfo(w,signal){
   const gw=await gtxWord(base,signal);
   let zh=gw?gw.zh:"";
   if(!zh){try{zh=await translateText(base,"en","zh-TW",signal)}catch(e){if(e.name==="AbortError")throw e}}
-  const info={kk:(d&&d.kk)||FALLBACK_KK[base]||FALLBACK_KK[key]||"",pos:(gw&&gw.pos)||(d?d.pos:""),zh:zh||""};
+  const info={kk:(d&&d.kk)||FALLBACK_KK[base]||FALLBACK_KK[key]||"",pos:(gw&&gw.pos)||(d?d.pos:""),zh:zh||"",audio:(d&&d.audio)||""};
   wcache[key]=info;saveCache();
   return info;
 }
