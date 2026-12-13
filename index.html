@@ -140,7 +140,7 @@ function unlockAudio(){
 document.addEventListener("pointerdown",unlockAudio,{once:true});
 
 const VOICE_HINT="點任一英文單字試試看（發音修復版 2026-12-13）。KK 音標由免費字典音標轉換，重要場合請再查字典確認。";
-function setVoiceNote(t){const n=$("voiceNote");if(n)n.textContent=t}
+function setVoiceNote(t){const n=$("voiceNote");if(n&&t)n.textContent=t}
 function stopSpeech(){
   playSeq++;
   try{player.pause()}catch(e){}
