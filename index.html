@@ -365,8 +365,9 @@ function arpabetToKk(pron){
     parsed.push([m[1],m[2]||""]);
   }
   const out=[];
+  const vowelCount=parsed.filter(([ph])=>ARPV.has(ph)).length;
   parsed.forEach(([ph,st],i)=>{
-    if(st==="1"||st==="2"){
+    if(vowelCount>1&&(st==="1"||st==="2")){
       let j=i;while(j>0&&!ARPV.has(parsed[j-1][0]))j--;
       out.splice(j,0,st==="1"?"ˋ":"ˏ");
     }
