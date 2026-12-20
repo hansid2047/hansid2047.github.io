@@ -3464,6 +3464,1623 @@
           "audio": "audio/2026-12-27/q3.mp3"
         }
       ]
+    },
+    {
+      "date": "2026-12-28",
+      "day": 16,
+      "type": "新聞簡化",
+      "title": "Getting Ready for the New Year",
+      "titleZh": "準備迎接新年",
+      "level": "A2",
+      "sourceNote": "新聞主題：台北跨年晚會與101煙火，簡化改寫",
+      "kkFocus": [
+        {
+          "sound": "j",
+          "tip": "唸「ㄧ」開頭的滑音，舌頭先抬起。year、young、yes 都有。",
+          "words": [
+            {
+              "w": "year",
+              "kk": "jɪr",
+              "audio": "audio/2026-12-28/k1-1.mp3"
+            },
+            {
+              "w": "young",
+              "kk": "jʌŋ",
+              "audio": "audio/2026-12-28/k1-2.mp3"
+            },
+            {
+              "w": "yes",
+              "kk": "jɛs",
+              "audio": "audio/2026-12-28/k1-3.mp3"
+            }
+          ]
+        },
+        {
+          "sound": "f",
+          "tip": "上齒輕碰下唇，送氣唸「ㄈ」。fireworks、fun、friend 都有。",
+          "words": [
+            {
+              "w": "fireworks",
+              "kk": "ˋfaɪrˏwɝks",
+              "audio": "audio/2026-12-28/k2-1.mp3"
+            },
+            {
+              "w": "fun",
+              "kk": "fʌn",
+              "audio": "audio/2026-12-28/k2-2.mp3"
+            },
+            {
+              "w": "friend",
+              "kk": "frɛnd",
+              "audio": "audio/2026-12-28/k2-3.mp3"
+            }
+          ]
+        },
+        {
+          "sound": "s",
+          "tip": "舌尖靠近上齒，唸「ㄙ」。city、celebrate、sing 都有。",
+          "words": [
+            {
+              "w": "city",
+              "kk": "ˋsɪti",
+              "audio": "audio/2026-12-28/k3-1.mp3"
+            },
+            {
+              "w": "celebrate",
+              "kk": "ˋsɛləˏbret",
+              "audio": "audio/2026-12-28/k3-2.mp3"
+            },
+            {
+              "w": "sing",
+              "kk": "sɪŋ",
+              "audio": "audio/2026-12-28/k3-3.mp3"
+            }
+          ]
+        }
+      ],
+      "sentences": [
+        {
+          "en": "The New Year is almost here.",
+          "zh": "新年快到了。",
+          "tip": "almost 是「幾乎、快要」。",
+          "audio": "audio/2026-12-28/s1.mp3"
+        },
+        {
+          "en": "Many people in Taipei are getting ready for New Year's Eve.",
+          "zh": "很多台北人正在準備跨年夜。",
+          "tip": "get ready for 是「為……做準備」。",
+          "audio": "audio/2026-12-28/s2.mp3"
+        },
+        {
+          "en": "There will be a big concert in the city.",
+          "zh": "市區將有一場大型演唱會。",
+          "tip": "There will be 是「將會有」。",
+          "audio": "audio/2026-12-28/s3.mp3"
+        },
+        {
+          "en": "Singers will sing songs for the crowd.",
+          "zh": "歌手將為群眾唱歌。",
+          "tip": "crowd 唸 kraʊd，是「群眾」。",
+          "audio": "audio/2026-12-28/s4.mp3"
+        },
+        {
+          "en": "At midnight, fireworks will light up the sky.",
+          "zh": "午夜時，煙火將點亮天空。",
+          "tip": "light up 是「點亮」。",
+          "audio": "audio/2026-12-28/s5.mp3"
+        },
+        {
+          "en": "Taipei 101 will shine with bright colors.",
+          "zh": "台北101將閃耀明亮的色彩。",
+          "tip": "shine 是「發光、閃耀」。",
+          "audio": "audio/2026-12-28/s6.mp3"
+        },
+        {
+          "en": "Friends will count down together.",
+          "zh": "朋友們將一起倒數。",
+          "tip": "count down 是「倒數」。",
+          "audio": "audio/2026-12-28/s7.mp3"
+        },
+        {
+          "en": "Some people will watch the show at home.",
+          "zh": "有些人會在家看節目。",
+          "tip": "at home 是「在家」。",
+          "audio": "audio/2026-12-28/s8.mp3"
+        },
+        {
+          "en": "The MRT will run all night for visitors.",
+          "zh": "捷運將整夜運行，方便遊客。",
+          "tip": "all night 是「整夜」。",
+          "audio": "audio/2026-12-28/s9.mp3"
+        },
+        {
+          "en": "Let us say goodbye to the old year with a smile.",
+          "zh": "讓我們微笑著向舊的一年說再見。",
+          "tip": "say goodbye to 是「向……說再見」。",
+          "audio": "audio/2026-12-28/s10.mp3"
+        }
+      ],
+      "vocab": [
+        {
+          "w": "fireworks",
+          "kk": "ˋfaɪrˏwɝks",
+          "zh": "煙火",
+          "pos": "名詞",
+          "audio": "audio/2026-12-28/v1.mp3"
+        },
+        {
+          "w": "midnight",
+          "kk": "ˋmɪdˏnaɪt",
+          "zh": "午夜",
+          "pos": "名詞",
+          "audio": "audio/2026-12-28/v2.mp3"
+        },
+        {
+          "w": "concert",
+          "kk": "ˋkɑnsɚt",
+          "zh": "演唱會",
+          "pos": "名詞",
+          "audio": "audio/2026-12-28/v3.mp3"
+        },
+        {
+          "w": "crowd",
+          "kk": "kraʊd",
+          "zh": "群眾",
+          "pos": "名詞",
+          "audio": "audio/2026-12-28/v4.mp3"
+        },
+        {
+          "w": "singer",
+          "kk": "ˋsɪŋɚ",
+          "zh": "歌手",
+          "pos": "名詞",
+          "audio": "audio/2026-12-28/v5.mp3"
+        },
+        {
+          "w": "celebrate",
+          "kk": "ˋsɛləˏbret",
+          "zh": "慶祝",
+          "pos": "動詞",
+          "audio": "audio/2026-12-28/v6.mp3"
+        },
+        {
+          "w": "color",
+          "kk": "ˋkʌlɚ",
+          "zh": "顏色",
+          "pos": "名詞",
+          "audio": "audio/2026-12-28/v7.mp3"
+        },
+        {
+          "w": "sky",
+          "kk": "skaɪ",
+          "zh": "天空",
+          "pos": "名詞",
+          "audio": "audio/2026-12-28/v8.mp3"
+        },
+        {
+          "w": "smile",
+          "kk": "smaɪl",
+          "zh": "微笑",
+          "pos": "名詞",
+          "audio": "audio/2026-12-28/v9.mp3"
+        }
+      ],
+      "pattern": {
+        "en": "There will be a big concert in the city.",
+        "zh": "市區將有一場大型演唱會。（There will be + 名詞，表示「將會有」）",
+        "examples": [
+          "There will be fireworks at midnight.",
+          "There will be many people in the square."
+        ],
+        "audio": "audio/2026-12-28/p0.mp3",
+        "exampleAudio": [
+          "audio/2026-12-28/p1.mp3",
+          "audio/2026-12-28/p2.mp3"
+        ]
+      },
+      "questions": [
+        {
+          "en": "Do you like fireworks?",
+          "zh": "你喜歡煙火嗎？",
+          "audio": "audio/2026-12-28/q1.mp3"
+        },
+        {
+          "en": "Who do you spend New Year's Eve with?",
+          "zh": "你和誰一起跨年？",
+          "audio": "audio/2026-12-28/q2.mp3"
+        },
+        {
+          "en": "What is your wish for the new year?",
+          "zh": "你對新年有什麼願望？",
+          "audio": "audio/2026-12-28/q3.mp3"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "day": 17,
+      "type": "短篇故事",
+      "title": "The Lion and the Mouse",
+      "titleZh": "獅子與老鼠",
+      "level": "A2",
+      "sourceNote": "伊索寓言，自寫簡化版",
+      "kkFocus": [
+        {
+          "sound": "m",
+          "tip": "雙唇閉起來唸「ㄇ」。mouse、small、morning 都有。",
+          "words": [
+            {
+              "w": "mouse",
+              "kk": "maʊs",
+              "audio": "audio/2026-12-29/k1-1.mp3"
+            },
+            {
+              "w": "small",
+              "kk": "smɔl",
+              "audio": "audio/2026-12-29/k1-2.mp3"
+            },
+            {
+              "w": "morning",
+              "kk": "ˋmɔrnɪŋ",
+              "audio": "audio/2026-12-29/k1-3.mp3"
+            }
+          ]
+        },
+        {
+          "sound": "ʒ",
+          "tip": "唸「ㄖ」但舌頭不捲、聲帶震動。usually、measure、pleasure 都有。",
+          "words": [
+            {
+              "w": "usually",
+              "kk": "ˋjuʒuəli",
+              "audio": "audio/2026-12-29/k2-1.mp3"
+            },
+            {
+              "w": "measure",
+              "kk": "ˋmɛʒɚ",
+              "audio": "audio/2026-12-29/k2-2.mp3"
+            },
+            {
+              "w": "pleasure",
+              "kk": "ˋplɛʒɚ",
+              "audio": "audio/2026-12-29/k2-3.mp3"
+            }
+          ]
+        },
+        {
+          "sound": "ʊ",
+          "tip": "短音「ㄨ」，嘴唇放鬆。good、wood、look 都有。",
+          "words": [
+            {
+              "w": "good",
+              "kk": "gʊd",
+              "audio": "audio/2026-12-29/k3-1.mp3"
+            },
+            {
+              "w": "wood",
+              "kk": "wʊd",
+              "audio": "audio/2026-12-29/k3-2.mp3"
+            },
+            {
+              "w": "look",
+              "kk": "lʊk",
+              "audio": "audio/2026-12-29/k3-3.mp3"
+            }
+          ]
+        }
+      ],
+      "sentences": [
+        {
+          "en": "A lion was sleeping in the forest.",
+          "zh": "一隻獅子正在森林裡睡覺。",
+          "tip": "was sleeping 是「正在睡覺」。",
+          "audio": "audio/2026-12-29/s1.mp3"
+        },
+        {
+          "en": "A small mouse ran over his paw.",
+          "zh": "一隻小老鼠跑過他的腳掌。",
+          "tip": "ran over 是「跑過」。",
+          "audio": "audio/2026-12-29/s2.mp3"
+        },
+        {
+          "en": "The lion woke up and caught the mouse.",
+          "zh": "獅子醒來，抓住了老鼠。",
+          "tip": "caught 是 catch 的過去式，唸 kɔt。",
+          "audio": "audio/2026-12-29/s3.mp3"
+        },
+        {
+          "en": "\"Please let me go,\" said the mouse.",
+          "zh": "老鼠說：「請放我走。」",
+          "tip": "let me go 是「放我走」。",
+          "audio": "audio/2026-12-29/s4.mp3"
+        },
+        {
+          "en": "\"One day, I may help you.\"",
+          "zh": "「有一天，我可能會幫助你。」",
+          "tip": "may 是「可能」。",
+          "audio": "audio/2026-12-29/s5.mp3"
+        },
+        {
+          "en": "The lion laughed, but he let the mouse go.",
+          "zh": "獅子笑了，但他放走了老鼠。",
+          "tip": "but 表示轉折「但是」。",
+          "audio": "audio/2026-12-29/s6.mp3"
+        },
+        {
+          "en": "A few days later, hunters caught the lion in a net.",
+          "zh": "幾天後，獵人用網子抓住了獅子。",
+          "tip": "a few days later 是「幾天後」。",
+          "audio": "audio/2026-12-29/s7.mp3"
+        },
+        {
+          "en": "The mouse heard the lion roar.",
+          "zh": "老鼠聽見獅子的吼聲。",
+          "tip": "heard 是 hear 的過去式。",
+          "audio": "audio/2026-12-29/s8.mp3"
+        },
+        {
+          "en": "She bit the ropes with her small teeth.",
+          "zh": "她用小牙齒咬斷了繩子。",
+          "tip": "bit 是 bite 的過去式，唸 bɪt。",
+          "audio": "audio/2026-12-29/s9.mp3"
+        },
+        {
+          "en": "Even a small friend can be a great help.",
+          "zh": "即使是小小的朋友，也能幫上大忙。",
+          "tip": "even 是「即使」。",
+          "audio": "audio/2026-12-29/s10.mp3"
+        }
+      ],
+      "vocab": [
+        {
+          "w": "lion",
+          "kk": "ˋlaɪən",
+          "zh": "獅子",
+          "pos": "名詞",
+          "audio": "audio/2026-12-29/v1.mp3"
+        },
+        {
+          "w": "mouse",
+          "kk": "maʊs",
+          "zh": "老鼠",
+          "pos": "名詞",
+          "audio": "audio/2026-12-29/v2.mp3"
+        },
+        {
+          "w": "forest",
+          "kk": "ˋfɔrɪst",
+          "zh": "森林",
+          "pos": "名詞",
+          "audio": "audio/2026-12-29/v3.mp3"
+        },
+        {
+          "w": "paw",
+          "kk": "pɔ",
+          "zh": "腳掌",
+          "pos": "名詞",
+          "audio": "audio/2026-12-29/v4.mp3"
+        },
+        {
+          "w": "caught",
+          "kk": "kɔt",
+          "zh": "抓住（catch 的過去式）",
+          "pos": "動詞",
+          "audio": "audio/2026-12-29/v5.mp3"
+        },
+        {
+          "w": "hunter",
+          "kk": "ˋhʌntɚ",
+          "zh": "獵人",
+          "pos": "名詞",
+          "audio": "audio/2026-12-29/v6.mp3"
+        },
+        {
+          "w": "net",
+          "kk": "nɛt",
+          "zh": "網子",
+          "pos": "名詞",
+          "audio": "audio/2026-12-29/v7.mp3"
+        },
+        {
+          "w": "roar",
+          "kk": "rɔr",
+          "zh": "吼叫",
+          "pos": "動詞",
+          "audio": "audio/2026-12-29/v8.mp3"
+        },
+        {
+          "w": "teeth",
+          "kk": "tiθ",
+          "zh": "牙齒",
+          "pos": "名詞",
+          "audio": "audio/2026-12-29/v9.mp3"
+        }
+      ],
+      "pattern": {
+        "en": "Please let me go.",
+        "zh": "請放我走。（let + 人 + 動詞，表示「讓……」）",
+        "examples": [
+          "Let me help you.",
+          "Please let the bird go."
+        ],
+        "audio": "audio/2026-12-29/p0.mp3",
+        "exampleAudio": [
+          "audio/2026-12-29/p1.mp3",
+          "audio/2026-12-29/p2.mp3"
+        ]
+      },
+      "questions": [
+        {
+          "en": "Do you like lions?",
+          "zh": "你喜歡獅子嗎？",
+          "audio": "audio/2026-12-29/q1.mp3"
+        },
+        {
+          "en": "Can a small person help a big person?",
+          "zh": "小人物能幫助大人物嗎？",
+          "audio": "audio/2026-12-29/q2.mp3"
+        },
+        {
+          "en": "Who helps you when you are in trouble?",
+          "zh": "當你遇到困難時，誰會幫助你？",
+          "audio": "audio/2026-12-29/q3.mp3"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "day": 18,
+      "type": "新聞簡化",
+      "title": "Hot Soup on Cold Days",
+      "titleZh": "寒冷天氣裡的熱湯",
+      "level": "A2",
+      "sourceNote": "新聞主題：冬季飲食與健康，簡化改寫",
+      "kkFocus": [
+        {
+          "sound": "h",
+          "tip": "輕輕送氣唸「ㄏ」。hot、healthy、home 都有。",
+          "words": [
+            {
+              "w": "hot",
+              "kk": "hɑt",
+              "audio": "audio/2026-12-30/k1-1.mp3"
+            },
+            {
+              "w": "healthy",
+              "kk": "ˋhɛlθi",
+              "audio": "audio/2026-12-30/k1-2.mp3"
+            },
+            {
+              "w": "home",
+              "kk": "hom",
+              "audio": "audio/2026-12-30/k1-3.mp3"
+            }
+          ]
+        },
+        {
+          "sound": "p",
+          "tip": "雙唇彈開送氣唸「ㄆ」。soup、pepper、people 都有。",
+          "words": [
+            {
+              "w": "soup",
+              "kk": "sup",
+              "audio": "audio/2026-12-30/k2-1.mp3"
+            },
+            {
+              "w": "pepper",
+              "kk": "ˋpɛpɚ",
+              "audio": "audio/2026-12-30/k2-2.mp3"
+            },
+            {
+              "w": "people",
+              "kk": "ˋpipəl",
+              "audio": "audio/2026-12-30/k2-3.mp3"
+            }
+          ]
+        },
+        {
+          "sound": "u",
+          "tip": "唸「ㄨ」，嘴唇收圓往前。soup、food、noodle 都有。",
+          "words": [
+            {
+              "w": "soup",
+              "kk": "sup",
+              "audio": "audio/2026-12-30/k3-1.mp3"
+            },
+            {
+              "w": "food",
+              "kk": "fud",
+              "audio": "audio/2026-12-30/k3-2.mp3"
+            },
+            {
+              "w": "noodle",
+              "kk": "ˋnudəl",
+              "audio": "audio/2026-12-30/k3-3.mp3"
+            }
+          ]
+        }
+      ],
+      "sentences": [
+        {
+          "en": "The weather is cold and rainy this week.",
+          "zh": "這週天氣又冷又下雨。",
+          "tip": "rainy 是「下雨的」。",
+          "audio": "audio/2026-12-30/s1.mp3"
+        },
+        {
+          "en": "Many people in Taiwan love hot pot in winter.",
+          "zh": "很多台灣人冬天喜歡吃火鍋。",
+          "tip": "hot pot 是「火鍋」。",
+          "audio": "audio/2026-12-30/s2.mp3"
+        },
+        {
+          "en": "Hot soup makes our bodies feel warm.",
+          "zh": "熱湯讓我們的身體感到溫暖。",
+          "tip": "makes ... feel 是「讓……感到」。",
+          "audio": "audio/2026-12-30/s3.mp3"
+        },
+        {
+          "en": "Families sit around a big pot and talk.",
+          "zh": "家人們圍坐在大鍋旁聊天。",
+          "tip": "sit around 是「圍坐」。",
+          "audio": "audio/2026-12-30/s4.mp3"
+        },
+        {
+          "en": "They cook meat, vegetables, and noodles.",
+          "zh": "他們煮肉、蔬菜和麵。",
+          "tip": "vegetables 音節多，慢慢唸。",
+          "audio": "audio/2026-12-30/s5.mp3"
+        },
+        {
+          "en": "Some people like spicy soup with pepper.",
+          "zh": "有些人喜歡加胡椒的辣湯。",
+          "tip": "spicy 是「辣的」。",
+          "audio": "audio/2026-12-30/s6.mp3"
+        },
+        {
+          "en": "Doctors say we should eat more vegetables.",
+          "zh": "醫生說我們應該多吃蔬菜。",
+          "tip": "more 是「更多」。",
+          "audio": "audio/2026-12-30/s7.mp3"
+        },
+        {
+          "en": "We should not eat too much salty food.",
+          "zh": "我們不應該吃太多鹹的食物。",
+          "tip": "too much 是「太多」。",
+          "audio": "audio/2026-12-30/s8.mp3"
+        },
+        {
+          "en": "A warm meal brings family closer together.",
+          "zh": "一頓溫暖的餐點讓家人更親近。",
+          "tip": "bring ... closer 是「讓……更親近」。",
+          "audio": "audio/2026-12-30/s9.mp3"
+        },
+        {
+          "en": "Let us enjoy a healthy winter dinner.",
+          "zh": "讓我們享用一頓健康的冬日晚餐。",
+          "tip": "enjoy 是「享用、享受」。",
+          "audio": "audio/2026-12-30/s10.mp3"
+        }
+      ],
+      "vocab": [
+        {
+          "w": "soup",
+          "kk": "sup",
+          "zh": "湯",
+          "pos": "名詞",
+          "audio": "audio/2026-12-30/v1.mp3"
+        },
+        {
+          "w": "pot",
+          "kk": "pɑt",
+          "zh": "鍋子",
+          "pos": "名詞",
+          "audio": "audio/2026-12-30/v2.mp3"
+        },
+        {
+          "w": "vegetable",
+          "kk": "ˋvɛdʒtəbəl",
+          "zh": "蔬菜",
+          "pos": "名詞",
+          "audio": "audio/2026-12-30/v3.mp3"
+        },
+        {
+          "w": "noodle",
+          "kk": "ˋnudəl",
+          "zh": "麵",
+          "pos": "名詞",
+          "audio": "audio/2026-12-30/v4.mp3"
+        },
+        {
+          "w": "spicy",
+          "kk": "ˋspaɪsi",
+          "zh": "辣的",
+          "pos": "形容詞",
+          "audio": "audio/2026-12-30/v5.mp3"
+        },
+        {
+          "w": "pepper",
+          "kk": "ˋpɛpɚ",
+          "zh": "胡椒",
+          "pos": "名詞",
+          "audio": "audio/2026-12-30/v6.mp3"
+        },
+        {
+          "w": "salty",
+          "kk": "ˋsɔlti",
+          "zh": "鹹的",
+          "pos": "形容詞",
+          "audio": "audio/2026-12-30/v7.mp3"
+        },
+        {
+          "w": "dinner",
+          "kk": "ˋdɪnɚ",
+          "zh": "晚餐",
+          "pos": "名詞",
+          "audio": "audio/2026-12-30/v8.mp3"
+        },
+        {
+          "w": "rainy",
+          "kk": "ˋreni",
+          "zh": "下雨的",
+          "pos": "形容詞",
+          "audio": "audio/2026-12-30/v9.mp3"
+        }
+      ],
+      "pattern": {
+        "en": "We should not eat too much salty food.",
+        "zh": "我們不應該吃太多鹹的食物。（should not + 動詞，表示「不應該」）",
+        "examples": [
+          "You should not drink too much coffee.",
+          "We should not stay up too late."
+        ],
+        "audio": "audio/2026-12-30/p0.mp3",
+        "exampleAudio": [
+          "audio/2026-12-30/p1.mp3",
+          "audio/2026-12-30/p2.mp3"
+        ]
+      },
+      "questions": [
+        {
+          "en": "Do you like hot pot?",
+          "zh": "你喜歡吃火鍋嗎？",
+          "audio": "audio/2026-12-30/q1.mp3"
+        },
+        {
+          "en": "What soup do you like?",
+          "zh": "你喜歡什麼湯？",
+          "audio": "audio/2026-12-30/q2.mp3"
+        },
+        {
+          "en": "Who do you eat dinner with?",
+          "zh": "你和誰一起吃晚餐？",
+          "audio": "audio/2026-12-30/q3.mp3"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "day": 19,
+      "type": "短篇故事",
+      "title": "The Goose with the Golden Eggs",
+      "titleZh": "會下金蛋的鵝",
+      "level": "A2",
+      "sourceNote": "伊索寓言，自寫簡化版",
+      "kkFocus": [
+        {
+          "sound": "g",
+          "tip": "唸「ㄍ」但聲帶震動。goose、golden、egg 都有。",
+          "words": [
+            {
+              "w": "goose",
+              "kk": "gus",
+              "audio": "audio/2026-12-31/k1-1.mp3"
+            },
+            {
+              "w": "golden",
+              "kk": "ˋgoldən",
+              "audio": "audio/2026-12-31/k1-2.mp3"
+            },
+            {
+              "w": "egg",
+              "kk": "ɛg",
+              "audio": "audio/2026-12-31/k1-3.mp3"
+            }
+          ]
+        },
+        {
+          "sound": "d",
+          "tip": "舌尖頂上齒齦，唸「ㄉ」。day、laid、sad 都有。",
+          "words": [
+            {
+              "w": "day",
+              "kk": "de",
+              "audio": "audio/2026-12-31/k2-1.mp3"
+            },
+            {
+              "w": "laid",
+              "kk": "led",
+              "audio": "audio/2026-12-31/k2-2.mp3"
+            },
+            {
+              "w": "sad",
+              "kk": "sæd",
+              "audio": "audio/2026-12-31/k2-3.mp3"
+            }
+          ]
+        },
+        {
+          "sound": "e",
+          "tip": "唸「ㄟ」，嘴角往兩邊拉。lay、way、say 都有。",
+          "words": [
+            {
+              "w": "lay",
+              "kk": "le",
+              "audio": "audio/2026-12-31/k3-1.mp3"
+            },
+            {
+              "w": "way",
+              "kk": "we",
+              "audio": "audio/2026-12-31/k3-2.mp3"
+            },
+            {
+              "w": "say",
+              "kk": "se",
+              "audio": "audio/2026-12-31/k3-3.mp3"
+            }
+          ]
+        }
+      ],
+      "sentences": [
+        {
+          "en": "A farmer had a special goose.",
+          "zh": "一位農夫有一隻特別的鵝。",
+          "tip": "special 是「特別的」。",
+          "audio": "audio/2026-12-31/s1.mp3"
+        },
+        {
+          "en": "Every day, the goose laid a golden egg.",
+          "zh": "每天，這隻鵝都下一顆金蛋。",
+          "tip": "laid 是 lay 的過去式，唸 led。",
+          "audio": "audio/2026-12-31/s2.mp3"
+        },
+        {
+          "en": "The farmer sold the eggs and became rich.",
+          "zh": "農夫賣掉金蛋，變得富有。",
+          "tip": "became 是 become 的過去式。",
+          "audio": "audio/2026-12-31/s3.mp3"
+        },
+        {
+          "en": "But he wanted more gold, faster.",
+          "zh": "但他想要更多金子，而且要更快。",
+          "tip": "faster 是「更快」。",
+          "audio": "audio/2026-12-31/s4.mp3"
+        },
+        {
+          "en": "\"There must be gold inside the goose,\" he said.",
+          "zh": "他說：「鵝的身體裡一定有金子。」",
+          "tip": "must be 是「一定是」。",
+          "audio": "audio/2026-12-31/s5.mp3"
+        },
+        {
+          "en": "He killed the goose to look inside.",
+          "zh": "他殺了鵝，想看看裡面。",
+          "tip": "to look 是「為了看」。",
+          "audio": "audio/2026-12-31/s6.mp3"
+        },
+        {
+          "en": "But there was no gold inside.",
+          "zh": "但裡面根本沒有金子。",
+          "tip": "there was no 是「沒有」。",
+          "audio": "audio/2026-12-31/s7.mp3"
+        },
+        {
+          "en": "Now the farmer had no eggs at all.",
+          "zh": "現在農夫一顆蛋也沒有了。",
+          "tip": "at all 加強語氣「完全」。",
+          "audio": "audio/2026-12-31/s8.mp3"
+        },
+        {
+          "en": "He felt sad and sorry.",
+          "zh": "他感到難過又後悔。",
+          "tip": "felt 是 feel 的過去式。",
+          "audio": "audio/2026-12-31/s9.mp3"
+        },
+        {
+          "en": "Do not be greedy, or you may lose everything.",
+          "zh": "不要貪心，否則你可能失去一切。",
+          "tip": "greedy 是「貪心的」。",
+          "audio": "audio/2026-12-31/s10.mp3"
+        }
+      ],
+      "vocab": [
+        {
+          "w": "goose",
+          "kk": "gus",
+          "zh": "鵝",
+          "pos": "名詞",
+          "audio": "audio/2026-12-31/v1.mp3"
+        },
+        {
+          "w": "golden",
+          "kk": "ˋgoldən",
+          "zh": "金色的",
+          "pos": "形容詞",
+          "audio": "audio/2026-12-31/v2.mp3"
+        },
+        {
+          "w": "egg",
+          "kk": "ɛg",
+          "zh": "蛋",
+          "pos": "名詞",
+          "audio": "audio/2026-12-31/v3.mp3"
+        },
+        {
+          "w": "farmer",
+          "kk": "ˋfɑrmɚ",
+          "zh": "農夫",
+          "pos": "名詞",
+          "audio": "audio/2026-12-31/v4.mp3"
+        },
+        {
+          "w": "rich",
+          "kk": "rɪtʃ",
+          "zh": "富有的",
+          "pos": "形容詞",
+          "audio": "audio/2026-12-31/v5.mp3"
+        },
+        {
+          "w": "inside",
+          "kk": "ɪnˋsaɪd",
+          "zh": "裡面",
+          "pos": "介系詞",
+          "audio": "audio/2026-12-31/v6.mp3"
+        },
+        {
+          "w": "kill",
+          "kk": "kɪl",
+          "zh": "殺",
+          "pos": "動詞",
+          "audio": "audio/2026-12-31/v7.mp3"
+        },
+        {
+          "w": "greedy",
+          "kk": "ˋgridi",
+          "zh": "貪心的",
+          "pos": "形容詞",
+          "audio": "audio/2026-12-31/v8.mp3"
+        },
+        {
+          "w": "lose",
+          "kk": "luz",
+          "zh": "失去",
+          "pos": "動詞",
+          "audio": "audio/2026-12-31/v9.mp3"
+        }
+      ],
+      "pattern": {
+        "en": "There must be gold inside.",
+        "zh": "裡面一定有金子。（There must be + 名詞，表示推測「一定有」）",
+        "examples": [
+          "There must be a mistake.",
+          "There must be water in the cup."
+        ],
+        "audio": "audio/2026-12-31/p0.mp3",
+        "exampleAudio": [
+          "audio/2026-12-31/p1.mp3",
+          "audio/2026-12-31/p2.mp3"
+        ]
+      },
+      "questions": [
+        {
+          "en": "Do you want to be rich?",
+          "zh": "你想變得富有嗎？",
+          "audio": "audio/2026-12-31/q1.mp3"
+        },
+        {
+          "en": "What do you do with your money?",
+          "zh": "你怎麼運用你的錢？",
+          "audio": "audio/2026-12-31/q2.mp3"
+        },
+        {
+          "en": "Is it good to want more and more?",
+          "zh": "想要越來越多，好嗎？",
+          "audio": "audio/2026-12-31/q3.mp3"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "day": 20,
+      "type": "新聞簡化",
+      "title": "A New Year Begins",
+      "titleZh": "新的一年開始了",
+      "level": "A2",
+      "sourceNote": "新聞主題：元旦與新年新希望，簡化改寫",
+      "kkFocus": [
+        {
+          "sound": "w",
+          "tip": "嘴唇收圓唸「ㄨ」開頭。wish、want、welcome 都有。",
+          "words": [
+            {
+              "w": "wish",
+              "kk": "wɪʃ",
+              "audio": "audio/2027-01-01/k1-1.mp3"
+            },
+            {
+              "w": "want",
+              "kk": "wɑnt",
+              "audio": "audio/2027-01-01/k1-2.mp3"
+            },
+            {
+              "w": "welcome",
+              "kk": "ˋwɛlkəm",
+              "audio": "audio/2027-01-01/k1-3.mp3"
+            }
+          ]
+        },
+        {
+          "sound": "n",
+          "tip": "舌尖頂上齒齦唸「ㄋ」。new、now、plan 都有。",
+          "words": [
+            {
+              "w": "new",
+              "kk": "nu",
+              "audio": "audio/2027-01-01/k2-1.mp3"
+            },
+            {
+              "w": "now",
+              "kk": "naʊ",
+              "audio": "audio/2027-01-01/k2-2.mp3"
+            },
+            {
+              "w": "plan",
+              "kk": "plæn",
+              "audio": "audio/2027-01-01/k2-3.mp3"
+            }
+          ]
+        },
+        {
+          "sound": "ʌ",
+          "tip": "唸短「ㄚ」，嘴巴放鬆。luck、fun、sun 都有。",
+          "words": [
+            {
+              "w": "luck",
+              "kk": "lʌk",
+              "audio": "audio/2027-01-01/k3-1.mp3"
+            },
+            {
+              "w": "fun",
+              "kk": "fʌn",
+              "audio": "audio/2027-01-01/k3-2.mp3"
+            },
+            {
+              "w": "sun",
+              "kk": "sʌn",
+              "audio": "audio/2027-01-01/k3-3.mp3"
+            }
+          ]
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Today is the first day of the new year.",
+          "zh": "今天是新年的第一天。",
+          "tip": "first 是「第一」。",
+          "audio": "audio/2027-01-01/s1.mp3"
+        },
+        {
+          "en": "Many people watched the sunrise this morning.",
+          "zh": "很多人今天早上看了日出。",
+          "tip": "sunrise 是「日出」。",
+          "audio": "audio/2027-01-01/s2.mp3"
+        },
+        {
+          "en": "They made wishes for health and happiness.",
+          "zh": "他們許下了健康與幸福的願望。",
+          "tip": "make a wish 是「許願」。",
+          "audio": "audio/2027-01-01/s3.mp3"
+        },
+        {
+          "en": "Some people wrote down new goals.",
+          "zh": "有些人寫下了新的目標。",
+          "tip": "write down 是「寫下」。",
+          "audio": "audio/2027-01-01/s4.mp3"
+        },
+        {
+          "en": "One goal may be to exercise more.",
+          "zh": "一個目標可能是多運動。",
+          "tip": "may be 是「可能是」。",
+          "audio": "audio/2027-01-01/s5.mp3"
+        },
+        {
+          "en": "Another goal may be to learn a new language.",
+          "zh": "另一個目標可能是學習一種新語言。",
+          "tip": "another 是「另一個」。",
+          "audio": "audio/2027-01-01/s6.mp3"
+        },
+        {
+          "en": "Small steps every day bring big changes.",
+          "zh": "每天一小步，帶來大改變。",
+          "tip": "steps 是「步伐」。",
+          "audio": "audio/2027-01-01/s7.mp3"
+        },
+        {
+          "en": "We can start with one simple plan.",
+          "zh": "我們可以從一個簡單的計畫開始。",
+          "tip": "start with 是「從……開始」。",
+          "audio": "audio/2027-01-01/s8.mp3"
+        },
+        {
+          "en": "Let us be kind to ourselves this year.",
+          "zh": "今年，讓我們對自己溫柔一點。",
+          "tip": "be kind to 是「對……友善」。",
+          "audio": "audio/2027-01-01/s9.mp3"
+        },
+        {
+          "en": "Happy New Year, and good luck to you!",
+          "zh": "新年快樂，祝你好運！",
+          "tip": "good luck 是「好運」。",
+          "audio": "audio/2027-01-01/s10.mp3"
+        }
+      ],
+      "vocab": [
+        {
+          "w": "sunrise",
+          "kk": "ˋsʌnˏraɪz",
+          "zh": "日出",
+          "pos": "名詞",
+          "audio": "audio/2027-01-01/v1.mp3"
+        },
+        {
+          "w": "wish",
+          "kk": "wɪʃ",
+          "zh": "願望",
+          "pos": "名詞",
+          "audio": "audio/2027-01-01/v2.mp3"
+        },
+        {
+          "w": "happiness",
+          "kk": "ˋhæpinɪs",
+          "zh": "幸福",
+          "pos": "名詞",
+          "audio": "audio/2027-01-01/v3.mp3"
+        },
+        {
+          "w": "goal",
+          "kk": "gol",
+          "zh": "目標",
+          "pos": "名詞",
+          "audio": "audio/2027-01-01/v4.mp3"
+        },
+        {
+          "w": "language",
+          "kk": "ˋlæŋgwɪdʒ",
+          "zh": "語言",
+          "pos": "名詞",
+          "audio": "audio/2027-01-01/v5.mp3"
+        },
+        {
+          "w": "step",
+          "kk": "stɛp",
+          "zh": "步伐",
+          "pos": "名詞",
+          "audio": "audio/2027-01-01/v6.mp3"
+        },
+        {
+          "w": "change",
+          "kk": "tʃendʒ",
+          "zh": "改變",
+          "pos": "名詞",
+          "audio": "audio/2027-01-01/v7.mp3"
+        },
+        {
+          "w": "simple",
+          "kk": "ˋsɪmpəl",
+          "zh": "簡單的",
+          "pos": "形容詞",
+          "audio": "audio/2027-01-01/v8.mp3"
+        },
+        {
+          "w": "luck",
+          "kk": "lʌk",
+          "zh": "運氣",
+          "pos": "名詞",
+          "audio": "audio/2027-01-01/v9.mp3"
+        }
+      ],
+      "pattern": {
+        "en": "Let us be kind to ourselves.",
+        "zh": "讓我們對自己溫柔一點。（Let us + 動詞，表示「讓我們……」）",
+        "examples": [
+          "Let us start now.",
+          "Let us learn together."
+        ],
+        "audio": "audio/2027-01-01/p0.mp3",
+        "exampleAudio": [
+          "audio/2027-01-01/p1.mp3",
+          "audio/2027-01-01/p2.mp3"
+        ]
+      },
+      "questions": [
+        {
+          "en": "What is your wish this year?",
+          "zh": "你今年的願望是什麼？",
+          "audio": "audio/2027-01-01/q1.mp3"
+        },
+        {
+          "en": "What new goal do you have?",
+          "zh": "你有什麼新的目標？",
+          "audio": "audio/2027-01-01/q2.mp3"
+        },
+        {
+          "en": "How will you learn English this year?",
+          "zh": "你今年打算怎麼學英文？",
+          "audio": "audio/2027-01-01/q3.mp3"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "day": 21,
+      "type": "生活對話",
+      "title": "At the Train Station",
+      "titleZh": "在火車站",
+      "level": "A2",
+      "sourceNote": "旅行英文對話",
+      "kkFocus": [
+        {
+          "sound": "t",
+          "tip": "舌尖彈開送氣唸「ㄊ」。ticket、train、late 都有。",
+          "words": [
+            {
+              "w": "ticket",
+              "kk": "ˋtɪkɪt",
+              "audio": "audio/2027-01-02/k1-1.mp3"
+            },
+            {
+              "w": "train",
+              "kk": "tren",
+              "audio": "audio/2027-01-02/k1-2.mp3"
+            },
+            {
+              "w": "late",
+              "kk": "let",
+              "audio": "audio/2027-01-02/k1-3.mp3"
+            }
+          ]
+        },
+        {
+          "sound": "r",
+          "tip": "舌頭往後捲一點唸「ㄖ」。arrive、ready、right 都有。",
+          "words": [
+            {
+              "w": "arrive",
+              "kk": "əˋraɪv",
+              "audio": "audio/2027-01-02/k2-1.mp3"
+            },
+            {
+              "w": "ready",
+              "kk": "ˋrɛdi",
+              "audio": "audio/2027-01-02/k2-2.mp3"
+            },
+            {
+              "w": "right",
+              "kk": "raɪt",
+              "audio": "audio/2027-01-02/k2-3.mp3"
+            }
+          ]
+        },
+        {
+          "sound": "ɛ",
+          "tip": "唸「ㄝ」，嘴巴微開。get、left、ten 都有。",
+          "words": [
+            {
+              "w": "get",
+              "kk": "gɛt",
+              "audio": "audio/2027-01-02/k3-1.mp3"
+            },
+            {
+              "w": "left",
+              "kk": "lɛft",
+              "audio": "audio/2027-01-02/k3-2.mp3"
+            },
+            {
+              "w": "ten",
+              "kk": "tɛn",
+              "audio": "audio/2027-01-02/k3-3.mp3"
+            }
+          ]
+        }
+      ],
+      "sentences": [
+        {
+          "en": "A: Excuse me, where can I buy a ticket?",
+          "zh": "A：不好意思，我可以在哪裡買票？",
+          "tip": "Excuse me 是禮貌的開頭。",
+          "audio": "audio/2027-01-02/s1.mp3"
+        },
+        {
+          "en": "B: You can buy one at the counter over there.",
+          "zh": "B：你可以在那邊的櫃檯買。",
+          "tip": "over there 是「在那邊」。",
+          "audio": "audio/2027-01-02/s2.mp3"
+        },
+        {
+          "en": "A: One ticket to Taichung, please.",
+          "zh": "A：請給我一張到台中的票。",
+          "tip": "句尾加 please 更禮貌。",
+          "audio": "audio/2027-01-02/s3.mp3"
+        },
+        {
+          "en": "B: The next train leaves at ten thirty.",
+          "zh": "B：下一班火車十點半出發。",
+          "tip": "leaves 是「出發」。",
+          "audio": "audio/2027-01-02/s4.mp3"
+        },
+        {
+          "en": "A: Which platform is it?",
+          "zh": "A：是哪個月台？",
+          "tip": "platform 是「月台」。",
+          "audio": "audio/2027-01-02/s5.mp3"
+        },
+        {
+          "en": "B: Platform two, on your left.",
+          "zh": "B：二號月台，在你的左手邊。",
+          "tip": "on your left 是「在你左邊」。",
+          "audio": "audio/2027-01-02/s6.mp3"
+        },
+        {
+          "en": "A: How long does the trip take?",
+          "zh": "A：這趟旅程要多久？",
+          "tip": "How long 是問「多久」。",
+          "audio": "audio/2027-01-02/s7.mp3"
+        },
+        {
+          "en": "B: About two hours.",
+          "zh": "B：大約兩個小時。",
+          "tip": "about 是「大約」。",
+          "audio": "audio/2027-01-02/s8.mp3"
+        },
+        {
+          "en": "A: Thank you. I should hurry.",
+          "zh": "A：謝謝你。我得趕快了。",
+          "tip": "hurry 是「趕快」。",
+          "audio": "audio/2027-01-02/s9.mp3"
+        },
+        {
+          "en": "B: Have a nice trip!",
+          "zh": "B：祝你旅途愉快！",
+          "tip": "Have a nice trip 是祝福語。",
+          "audio": "audio/2027-01-02/s10.mp3"
+        }
+      ],
+      "vocab": [
+        {
+          "w": "ticket",
+          "kk": "ˋtɪkɪt",
+          "zh": "車票",
+          "pos": "名詞",
+          "audio": "audio/2027-01-02/v1.mp3"
+        },
+        {
+          "w": "counter",
+          "kk": "ˋkaʊntɚ",
+          "zh": "櫃檯",
+          "pos": "名詞",
+          "audio": "audio/2027-01-02/v2.mp3"
+        },
+        {
+          "w": "platform",
+          "kk": "ˋplætfɔrm",
+          "zh": "月台",
+          "pos": "名詞",
+          "audio": "audio/2027-01-02/v3.mp3"
+        },
+        {
+          "w": "leave",
+          "kk": "liv",
+          "zh": "出發、離開",
+          "pos": "動詞",
+          "audio": "audio/2027-01-02/v4.mp3"
+        },
+        {
+          "w": "hurry",
+          "kk": "ˋhɝri",
+          "zh": "趕快",
+          "pos": "動詞",
+          "audio": "audio/2027-01-02/v5.mp3"
+        },
+        {
+          "w": "arrive",
+          "kk": "əˋraɪv",
+          "zh": "到達",
+          "pos": "動詞",
+          "audio": "audio/2027-01-02/v6.mp3"
+        },
+        {
+          "w": "left",
+          "kk": "lɛft",
+          "zh": "左邊",
+          "pos": "名詞",
+          "audio": "audio/2027-01-02/v7.mp3"
+        },
+        {
+          "w": "hour",
+          "kk": "aʊr",
+          "zh": "小時",
+          "pos": "名詞",
+          "audio": "audio/2027-01-02/v8.mp3"
+        },
+        {
+          "w": "next",
+          "kk": "nɛkst",
+          "zh": "下一個的",
+          "pos": "形容詞",
+          "audio": "audio/2027-01-02/v9.mp3"
+        }
+      ],
+      "pattern": {
+        "en": "Where can I buy a ticket?",
+        "zh": "我可以在哪裡買票？（Where can I + 動詞）",
+        "examples": [
+          "Where can I find a taxi?",
+          "Where can I drink water?"
+        ],
+        "audio": "audio/2027-01-02/p0.mp3",
+        "exampleAudio": [
+          "audio/2027-01-02/p1.mp3",
+          "audio/2027-01-02/p2.mp3"
+        ]
+      },
+      "questions": [
+        {
+          "en": "Do you like taking the train?",
+          "zh": "你喜歡搭火車嗎？",
+          "audio": "audio/2027-01-02/q1.mp3"
+        },
+        {
+          "en": "Where do you want to travel this year?",
+          "zh": "你今年想去哪裡旅行？",
+          "audio": "audio/2027-01-02/q2.mp3"
+        },
+        {
+          "en": "What do you bring on a train trip?",
+          "zh": "搭火車旅行你會帶什麼？",
+          "audio": "audio/2027-01-02/q3.mp3"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-03",
+      "day": 22,
+      "type": "週複習",
+      "title": "Week 3 Review",
+      "titleZh": "第三週複習",
+      "level": "A2",
+      "sourceNote": "複習本週 6 課的重點句與生詞",
+      "kkFocus": [
+        {
+          "sound": "j",
+          "tip": "複習：唸「ㄧ」開頭的滑音。year、young、yes 都有。",
+          "words": [
+            {
+              "w": "year",
+              "kk": "jɪr",
+              "audio": "audio/2027-01-03/k1-1.mp3"
+            },
+            {
+              "w": "young",
+              "kk": "jʌŋ",
+              "audio": "audio/2027-01-03/k1-2.mp3"
+            },
+            {
+              "w": "yes",
+              "kk": "jɛs",
+              "audio": "audio/2027-01-03/k1-3.mp3"
+            }
+          ]
+        },
+        {
+          "sound": "u",
+          "tip": "複習：唸「ㄨ」，嘴唇收圓。soup、food、goose 都有。",
+          "words": [
+            {
+              "w": "soup",
+              "kk": "sup",
+              "audio": "audio/2027-01-03/k2-1.mp3"
+            },
+            {
+              "w": "food",
+              "kk": "fud",
+              "audio": "audio/2027-01-03/k2-2.mp3"
+            },
+            {
+              "w": "goose",
+              "kk": "gus",
+              "audio": "audio/2027-01-03/k2-3.mp3"
+            }
+          ]
+        },
+        {
+          "sound": "g",
+          "tip": "複習：唸「ㄍ」但聲帶震動。golden、egg、goal 都有。",
+          "words": [
+            {
+              "w": "golden",
+              "kk": "ˋgoldən",
+              "audio": "audio/2027-01-03/k3-1.mp3"
+            },
+            {
+              "w": "egg",
+              "kk": "ɛg",
+              "audio": "audio/2027-01-03/k3-2.mp3"
+            },
+            {
+              "w": "goal",
+              "kk": "gol",
+              "audio": "audio/2027-01-03/k3-3.mp3"
+            }
+          ]
+        }
+      ],
+      "sentences": [
+        {
+          "en": "At midnight, fireworks will light up the sky.",
+          "zh": "午夜時，煙火將點亮天空。（12/28）",
+          "tip": "light up 是「點亮」。",
+          "audio": "audio/2027-01-03/s1.mp3"
+        },
+        {
+          "en": "Let us say goodbye to the old year with a smile.",
+          "zh": "讓我們微笑著向舊的一年說再見。（12/28）",
+          "tip": "say goodbye to 是「說再見」。",
+          "audio": "audio/2027-01-03/s2.mp3"
+        },
+        {
+          "en": "Even a small friend can be a great help.",
+          "zh": "即使是小小的朋友，也能幫上大忙。（12/29）",
+          "tip": "even 是「即使」。",
+          "audio": "audio/2027-01-03/s3.mp3"
+        },
+        {
+          "en": "\"Please let me go,\" said the mouse.",
+          "zh": "老鼠說：「請放我走。」（12/29）",
+          "tip": "let me go 是「放我走」。",
+          "audio": "audio/2027-01-03/s4.mp3"
+        },
+        {
+          "en": "Hot soup makes our bodies feel warm.",
+          "zh": "熱湯讓我們的身體感到溫暖。（12/30）",
+          "tip": "makes ... feel 是「讓……感到」。",
+          "audio": "audio/2027-01-03/s5.mp3"
+        },
+        {
+          "en": "We should not eat too much salty food.",
+          "zh": "我們不應該吃太多鹹的食物。（12/30）",
+          "tip": "should not 是「不應該」。",
+          "audio": "audio/2027-01-03/s6.mp3"
+        },
+        {
+          "en": "Every day, the goose laid a golden egg.",
+          "zh": "每天，這隻鵝都下一顆金蛋。（12/31）",
+          "tip": "laid 唸 led。",
+          "audio": "audio/2027-01-03/s7.mp3"
+        },
+        {
+          "en": "Do not be greedy, or you may lose everything.",
+          "zh": "不要貪心，否則你可能失去一切。（12/31）",
+          "tip": "greedy 是「貪心的」。",
+          "audio": "audio/2027-01-03/s8.mp3"
+        },
+        {
+          "en": "Small steps every day bring big changes.",
+          "zh": "每天一小步，帶來大改變。（1/1）",
+          "tip": "steps 是「步伐」。",
+          "audio": "audio/2027-01-03/s9.mp3"
+        },
+        {
+          "en": "Where can I buy a ticket?",
+          "zh": "我可以在哪裡買票？（1/2）",
+          "tip": "Where can I 是問地點的句型。",
+          "audio": "audio/2027-01-03/s10.mp3"
+        }
+      ],
+      "vocab": [
+        {
+          "w": "fireworks",
+          "kk": "ˋfaɪrˏwɝks",
+          "zh": "煙火",
+          "pos": "名詞",
+          "audio": "audio/2027-01-03/v1.mp3"
+        },
+        {
+          "w": "sky",
+          "kk": "skaɪ",
+          "zh": "天空",
+          "pos": "名詞",
+          "audio": "audio/2027-01-03/v2.mp3"
+        },
+        {
+          "w": "lion",
+          "kk": "ˋlaɪən",
+          "zh": "獅子",
+          "pos": "名詞",
+          "audio": "audio/2027-01-03/v3.mp3"
+        },
+        {
+          "w": "net",
+          "kk": "nɛt",
+          "zh": "網子",
+          "pos": "名詞",
+          "audio": "audio/2027-01-03/v4.mp3"
+        },
+        {
+          "w": "soup",
+          "kk": "sup",
+          "zh": "湯",
+          "pos": "名詞",
+          "audio": "audio/2027-01-03/v5.mp3"
+        },
+        {
+          "w": "spicy",
+          "kk": "ˋspaɪsi",
+          "zh": "辣的",
+          "pos": "形容詞",
+          "audio": "audio/2027-01-03/v6.mp3"
+        },
+        {
+          "w": "golden",
+          "kk": "ˋgoldən",
+          "zh": "金色的",
+          "pos": "形容詞",
+          "audio": "audio/2027-01-03/v7.mp3"
+        },
+        {
+          "w": "wish",
+          "kk": "wɪʃ",
+          "zh": "願望",
+          "pos": "名詞",
+          "audio": "audio/2027-01-03/v8.mp3"
+        },
+        {
+          "w": "ticket",
+          "kk": "ˋtɪkɪt",
+          "zh": "車票",
+          "pos": "名詞",
+          "audio": "audio/2027-01-03/v9.mp3"
+        }
+      ],
+      "pattern": {
+        "en": "I can speak English step by step.",
+        "zh": "我可以一步一步說英文。（step by step，表示「一步一步地」）",
+        "examples": [
+          "I can learn English step by step.",
+          "We can get better step by step."
+        ],
+        "audio": "audio/2027-01-03/p0.mp3",
+        "exampleAudio": [
+          "audio/2027-01-03/p1.mp3",
+          "audio/2027-01-03/p2.mp3"
+        ]
+      },
+      "questions": [
+        {
+          "en": "Which story do you like best this week?",
+          "zh": "你最喜歡這週的哪個故事？",
+          "audio": "audio/2027-01-03/q1.mp3"
+        },
+        {
+          "en": "What new words do you remember?",
+          "zh": "你記得哪些新單字？",
+          "audio": "audio/2027-01-03/q2.mp3"
+        },
+        {
+          "en": "What will you practice next week?",
+          "zh": "你下週打算練習什麼？",
+          "audio": "audio/2027-01-03/q3.mp3"
+        }
+      ]
     }
   ]
 }
