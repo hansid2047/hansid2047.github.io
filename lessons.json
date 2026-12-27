@@ -5081,6 +5081,1623 @@
           "audio": "audio/2027-01-03/q3.mp3"
         }
       ]
+    },
+    {
+      "date": "2027-01-04",
+      "day": 23,
+      "type": "新聞簡化",
+      "title": "Back to Daily Life",
+      "titleZh": "回到日常生活",
+      "level": "A2",
+      "sourceNote": "新聞主題：元旦假期後回到工作與上學的日常，簡化改寫",
+      "kkFocus": [
+        {
+          "sound": "b",
+          "tip": "雙唇彈開唸「ㄅ」，聲帶震動。back、busy、bag 都有。",
+          "words": [
+            {
+              "w": "back",
+              "kk": "bæk",
+              "audio": "audio/2027-01-04/k1-1.mp3"
+            },
+            {
+              "w": "busy",
+              "kk": "ˋbɪzi",
+              "audio": "audio/2027-01-04/k1-2.mp3"
+            },
+            {
+              "w": "bag",
+              "kk": "bæg",
+              "audio": "audio/2027-01-04/k1-3.mp3"
+            }
+          ]
+        },
+        {
+          "sound": "l",
+          "tip": "舌尖頂上齒齦唸「ㄌ」。life、sleep、plan 都有。",
+          "words": [
+            {
+              "w": "life",
+              "kk": "laɪf",
+              "audio": "audio/2027-01-04/k2-1.mp3"
+            },
+            {
+              "w": "sleep",
+              "kk": "slip",
+              "audio": "audio/2027-01-04/k2-2.mp3"
+            },
+            {
+              "w": "plan",
+              "kk": "plæn",
+              "audio": "audio/2027-01-04/k2-3.mp3"
+            }
+          ]
+        },
+        {
+          "sound": "æ",
+          "tip": "唸「ㄝ」但嘴巴張更大。back、plan、happy 都有。",
+          "words": [
+            {
+              "w": "back",
+              "kk": "bæk",
+              "audio": "audio/2027-01-04/k3-1.mp3"
+            },
+            {
+              "w": "plan",
+              "kk": "plæn",
+              "audio": "audio/2027-01-04/k3-2.mp3"
+            },
+            {
+              "w": "happy",
+              "kk": "ˋhæpi",
+              "audio": "audio/2027-01-04/k3-3.mp3"
+            }
+          ]
+        }
+      ],
+      "sentences": [
+        {
+          "en": "The New Year holiday is over.",
+          "zh": "元旦假期結束了。",
+          "tip": "is over 是「結束了」。",
+          "audio": "audio/2027-01-04/s1.mp3"
+        },
+        {
+          "en": "Many people go back to work today.",
+          "zh": "很多人今天回到工作崗位。",
+          "tip": "go back to 是「回到」。",
+          "audio": "audio/2027-01-04/s2.mp3"
+        },
+        {
+          "en": "Students also go back to school.",
+          "zh": "學生也回到學校。",
+          "tip": "also 是「也」。",
+          "audio": "audio/2027-01-04/s3.mp3"
+        },
+        {
+          "en": "The streets are busy again in the morning.",
+          "zh": "早上街道又變得忙碌了。",
+          "tip": "again 是「又、再次」。",
+          "audio": "audio/2027-01-04/s4.mp3"
+        },
+        {
+          "en": "Some people feel sleepy after the holiday.",
+          "zh": "有些人假期後覺得想睡。",
+          "tip": "sleepy 是「想睡的」。",
+          "audio": "audio/2027-01-04/s5.mp3"
+        },
+        {
+          "en": "A good sleep helps us feel fresh.",
+          "zh": "睡個好覺幫助我們感到清爽。",
+          "tip": "fresh 是「清爽的、新鮮的」。",
+          "audio": "audio/2027-01-04/s6.mp3"
+        },
+        {
+          "en": "We can make a simple plan for this week.",
+          "zh": "我們可以為這週做一個簡單的計畫。",
+          "tip": "make a plan 是「做計畫」。",
+          "audio": "audio/2027-01-04/s7.mp3"
+        },
+        {
+          "en": "First, finish the most important work.",
+          "zh": "先完成最重要的工作。",
+          "tip": "most important 是「最重要的」。",
+          "audio": "audio/2027-01-04/s8.mp3"
+        },
+        {
+          "en": "Then, take a short walk after lunch.",
+          "zh": "然後，午餐後散一小段步。",
+          "tip": "take a walk 是「散步」。",
+          "audio": "audio/2027-01-04/s9.mp3"
+        },
+        {
+          "en": "A calm start makes a good week.",
+          "zh": "平穩的開始帶來美好的一週。",
+          "tip": "calm 是「平靜的」。",
+          "audio": "audio/2027-01-04/s10.mp3"
+        }
+      ],
+      "vocab": [
+        {
+          "w": "holiday",
+          "kk": "ˋhɑləˏde",
+          "zh": "假期",
+          "pos": "名詞",
+          "audio": "audio/2027-01-04/v1.mp3"
+        },
+        {
+          "w": "routine",
+          "kk": "ruˋtin",
+          "zh": "日常作息",
+          "pos": "名詞",
+          "audio": "audio/2027-01-04/v2.mp3"
+        },
+        {
+          "w": "early",
+          "kk": "ˋɝli",
+          "zh": "早的",
+          "pos": "形容詞",
+          "audio": "audio/2027-01-04/v3.mp3"
+        },
+        {
+          "w": "busy",
+          "kk": "ˋbɪzi",
+          "zh": "忙碌的",
+          "pos": "形容詞",
+          "audio": "audio/2027-01-04/v4.mp3"
+        },
+        {
+          "w": "office",
+          "kk": "ˋɔfɪs",
+          "zh": "辦公室",
+          "pos": "名詞",
+          "audio": "audio/2027-01-04/v5.mp3"
+        },
+        {
+          "w": "school",
+          "kk": "skul",
+          "zh": "學校",
+          "pos": "名詞",
+          "audio": "audio/2027-01-04/v6.mp3"
+        },
+        {
+          "w": "plan",
+          "kk": "plæn",
+          "zh": "計畫",
+          "pos": "名詞",
+          "audio": "audio/2027-01-04/v7.mp3"
+        },
+        {
+          "w": "sleep",
+          "kk": "slip",
+          "zh": "睡覺",
+          "pos": "動詞",
+          "audio": "audio/2027-01-04/v8.mp3"
+        },
+        {
+          "w": "fresh",
+          "kk": "frɛʃ",
+          "zh": "清爽的",
+          "pos": "形容詞",
+          "audio": "audio/2027-01-04/v9.mp3"
+        }
+      ],
+      "pattern": {
+        "en": "I go back to work on Monday.",
+        "zh": "我星期一回去上班。（go back to + 地點，表示「回到……」）",
+        "examples": [
+          "I go back to school today.",
+          "We go back to the office tomorrow."
+        ],
+        "audio": "audio/2027-01-04/p0.mp3",
+        "exampleAudio": [
+          "audio/2027-01-04/p1.mp3",
+          "audio/2027-01-04/p2.mp3"
+        ]
+      },
+      "questions": [
+        {
+          "en": "Do you feel sleepy after a holiday?",
+          "zh": "假期後你會覺得想睡嗎？",
+          "audio": "audio/2027-01-04/q1.mp3"
+        },
+        {
+          "en": "What is your plan for this week?",
+          "zh": "你這週有什麼計畫？",
+          "audio": "audio/2027-01-04/q2.mp3"
+        },
+        {
+          "en": "What do you do first in the morning?",
+          "zh": "你早上第一件事做什麼？",
+          "audio": "audio/2027-01-04/q3.mp3"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-05",
+      "day": 24,
+      "type": "短篇故事",
+      "title": "The Crow and the Pitcher",
+      "titleZh": "烏鴉與水壺",
+      "level": "A2",
+      "sourceNote": "伊索寓言，自寫簡化版",
+      "kkFocus": [
+        {
+          "sound": "k",
+          "tip": "舌根彈開送氣唸「ㄎ」。crow、clever、drink 都有。",
+          "words": [
+            {
+              "w": "crow",
+              "kk": "kro",
+              "audio": "audio/2027-01-05/k1-1.mp3"
+            },
+            {
+              "w": "clever",
+              "kk": "ˋklɛvɚ",
+              "audio": "audio/2027-01-05/k1-2.mp3"
+            },
+            {
+              "w": "drink",
+              "kk": "drɪŋk",
+              "audio": "audio/2027-01-05/k1-3.mp3"
+            }
+          ]
+        },
+        {
+          "sound": "o",
+          "tip": "唸「ㄡ」，嘴唇收圓。crow、stone、slowly 都有。",
+          "words": [
+            {
+              "w": "crow",
+              "kk": "kro",
+              "audio": "audio/2027-01-05/k2-1.mp3"
+            },
+            {
+              "w": "stone",
+              "kk": "ston",
+              "audio": "audio/2027-01-05/k2-2.mp3"
+            },
+            {
+              "w": "slowly",
+              "kk": "ˋsloli",
+              "audio": "audio/2027-01-05/k2-3.mp3"
+            }
+          ]
+        },
+        {
+          "sound": "ɪ",
+          "tip": "短音「ㄧ」，嘴巴放鬆。pitcher、drink、little 都有。",
+          "words": [
+            {
+              "w": "pitcher",
+              "kk": "ˋpɪtʃɚ",
+              "audio": "audio/2027-01-05/k3-1.mp3"
+            },
+            {
+              "w": "drink",
+              "kk": "drɪŋk",
+              "audio": "audio/2027-01-05/k3-2.mp3"
+            },
+            {
+              "w": "little",
+              "kk": "ˋlɪtəl",
+              "audio": "audio/2027-01-05/k3-3.mp3"
+            }
+          ]
+        }
+      ],
+      "sentences": [
+        {
+          "en": "A crow was very thirsty on a hot day.",
+          "zh": "在炎熱的一天，一隻烏鴉非常口渴。",
+          "tip": "thirsty 是「口渴的」。",
+          "audio": "audio/2027-01-05/s1.mp3"
+        },
+        {
+          "en": "She saw a pitcher with a little water.",
+          "zh": "她看見一個水壺，裡面有一點水。",
+          "tip": "a little 是「一點點」。",
+          "audio": "audio/2027-01-05/s2.mp3"
+        },
+        {
+          "en": "But the water was too low to drink.",
+          "zh": "但水太低了，喝不到。",
+          "tip": "too ... to 是「太……而不能」。",
+          "audio": "audio/2027-01-05/s3.mp3"
+        },
+        {
+          "en": "The crow thought for a moment.",
+          "zh": "烏鴉想了一下。",
+          "tip": "thought 是 think 的過去式。",
+          "audio": "audio/2027-01-05/s4.mp3"
+        },
+        {
+          "en": "Then she had a clever idea.",
+          "zh": "然後她想到了一個聰明的點子。",
+          "tip": "idea 是「想法、點子」。",
+          "audio": "audio/2027-01-05/s5.mp3"
+        },
+        {
+          "en": "She picked up small stones one by one.",
+          "zh": "她一顆一顆撿起小石頭。",
+          "tip": "one by one 是「一個接一個」。",
+          "audio": "audio/2027-01-05/s6.mp3"
+        },
+        {
+          "en": "She put the stones into the pitcher.",
+          "zh": "她把石頭放進水壺裡。",
+          "tip": "put ... into 是「把……放進」。",
+          "audio": "audio/2027-01-05/s7.mp3"
+        },
+        {
+          "en": "Slowly, the water rose higher and higher.",
+          "zh": "慢慢地，水升得越來越高。",
+          "tip": "rose 是 rise 的過去式。",
+          "audio": "audio/2027-01-05/s8.mp3"
+        },
+        {
+          "en": "At last, the crow could drink the water.",
+          "zh": "最後，烏鴉終於能喝到水了。",
+          "tip": "at last 是「終於」。",
+          "audio": "audio/2027-01-05/s9.mp3"
+        },
+        {
+          "en": "A clever idea can solve a hard problem.",
+          "zh": "一個聰明的點子能解決困難的問題。",
+          "tip": "solve 是「解決」。",
+          "audio": "audio/2027-01-05/s10.mp3"
+        }
+      ],
+      "vocab": [
+        {
+          "w": "crow",
+          "kk": "kro",
+          "zh": "烏鴉",
+          "pos": "名詞",
+          "audio": "audio/2027-01-05/v1.mp3"
+        },
+        {
+          "w": "pitcher",
+          "kk": "ˋpɪtʃɚ",
+          "zh": "水壺",
+          "pos": "名詞",
+          "audio": "audio/2027-01-05/v2.mp3"
+        },
+        {
+          "w": "stone",
+          "kk": "ston",
+          "zh": "石頭",
+          "pos": "名詞",
+          "audio": "audio/2027-01-05/v3.mp3"
+        },
+        {
+          "w": "thirsty",
+          "kk": "ˋθɝsti",
+          "zh": "口渴的",
+          "pos": "形容詞",
+          "audio": "audio/2027-01-05/v4.mp3"
+        },
+        {
+          "w": "water",
+          "kk": "ˋwɔtɚ",
+          "zh": "水",
+          "pos": "名詞",
+          "audio": "audio/2027-01-05/v5.mp3"
+        },
+        {
+          "w": "drop",
+          "kk": "drɑp",
+          "zh": "水滴",
+          "pos": "名詞",
+          "audio": "audio/2027-01-05/v6.mp3"
+        },
+        {
+          "w": "rise",
+          "kk": "raɪz",
+          "zh": "上升",
+          "pos": "動詞",
+          "audio": "audio/2027-01-05/v7.mp3"
+        },
+        {
+          "w": "clever",
+          "kk": "ˋklɛvɚ",
+          "zh": "聰明的",
+          "pos": "形容詞",
+          "audio": "audio/2027-01-05/v8.mp3"
+        },
+        {
+          "w": "idea",
+          "kk": "aɪˋdiə",
+          "zh": "想法",
+          "pos": "名詞",
+          "audio": "audio/2027-01-05/v9.mp3"
+        }
+      ],
+      "pattern": {
+        "en": "She put stones into the pitcher.",
+        "zh": "她把石頭放進水壺裡。（put + 東西 + into + 地點）",
+        "examples": [
+          "He put water into the cup.",
+          "I put my book into my bag."
+        ],
+        "audio": "audio/2027-01-05/p0.mp3",
+        "exampleAudio": [
+          "audio/2027-01-05/p1.mp3",
+          "audio/2027-01-05/p2.mp3"
+        ]
+      },
+      "questions": [
+        {
+          "en": "What do you drink on a hot day?",
+          "zh": "炎熱的天氣你喝什麼？",
+          "audio": "audio/2027-01-05/q1.mp3"
+        },
+        {
+          "en": "Do you think the crow is clever?",
+          "zh": "你覺得這隻烏鴉聰明嗎？",
+          "audio": "audio/2027-01-05/q2.mp3"
+        },
+        {
+          "en": "What do you do when a problem is hard?",
+          "zh": "遇到困難的問題時，你會怎麼做？",
+          "audio": "audio/2027-01-05/q3.mp3"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-06",
+      "day": 25,
+      "type": "新聞簡化",
+      "title": "Bikes in the City",
+      "titleZh": "城市裡的腳踏車",
+      "level": "A2",
+      "sourceNote": "新聞主題：城市公共自行車與綠色交通，簡化改寫",
+      "kkFocus": [
+        {
+          "sound": "aɪ",
+          "tip": "唸「ㄞ」，從「ㄚ」滑到「ㄧ」。bike、ride、light 都有。",
+          "words": [
+            {
+              "w": "bike",
+              "kk": "baɪk",
+              "audio": "audio/2027-01-06/k1-1.mp3"
+            },
+            {
+              "w": "ride",
+              "kk": "raɪd",
+              "audio": "audio/2027-01-06/k1-2.mp3"
+            },
+            {
+              "w": "light",
+              "kk": "laɪt",
+              "audio": "audio/2027-01-06/k1-3.mp3"
+            }
+          ]
+        },
+        {
+          "sound": "ʃ",
+          "tip": "唸「ㄒ」但舌頭不捲。station、share、short 都有。",
+          "words": [
+            {
+              "w": "station",
+              "kk": "ˋsteʃən",
+              "audio": "audio/2027-01-06/k2-1.mp3"
+            },
+            {
+              "w": "share",
+              "kk": "ʃɛr",
+              "audio": "audio/2027-01-06/k2-2.mp3"
+            },
+            {
+              "w": "short",
+              "kk": "ʃɔrt",
+              "audio": "audio/2027-01-06/k2-3.mp3"
+            }
+          ]
+        },
+        {
+          "sound": "ɛr",
+          "tip": "唸「ㄝ」加捲舌。share、careful、where 都有。",
+          "words": [
+            {
+              "w": "share",
+              "kk": "ʃɛr",
+              "audio": "audio/2027-01-06/k3-1.mp3"
+            },
+            {
+              "w": "careful",
+              "kk": "ˋkɛrfəl",
+              "audio": "audio/2027-01-06/k3-2.mp3"
+            },
+            {
+              "w": "where",
+              "kk": "wɛr",
+              "audio": "audio/2027-01-06/k3-3.mp3"
+            }
+          ]
+        }
+      ],
+      "sentences": [
+        {
+          "en": "More people ride bikes in the city now.",
+          "zh": "現在更多人在城市裡騎腳踏車。",
+          "tip": "more 是「更多」。",
+          "audio": "audio/2027-01-06/s1.mp3"
+        },
+        {
+          "en": "City bikes are easy to find near stations.",
+          "zh": "在車站附近很容易找到公共自行車。",
+          "tip": "easy to find 是「容易找到」。",
+          "audio": "audio/2027-01-06/s2.mp3"
+        },
+        {
+          "en": "You can ride a bike for a short trip.",
+          "zh": "你可以騎腳踏車進行短程移動。",
+          "tip": "short trip 是「短程旅途」。",
+          "audio": "audio/2027-01-06/s3.mp3"
+        },
+        {
+          "en": "Riding a bike is good for our health.",
+          "zh": "騎腳踏車對健康很好。",
+          "tip": "be good for 是「對……有益」。",
+          "audio": "audio/2027-01-06/s4.mp3"
+        },
+        {
+          "en": "It also makes the air cleaner.",
+          "zh": "它也讓空氣更乾淨。",
+          "tip": "cleaner 是「更乾淨的」。",
+          "audio": "audio/2027-01-06/s5.mp3"
+        },
+        {
+          "en": "But riders must be careful in traffic.",
+          "zh": "但騎士在車流中必須小心。",
+          "tip": "must 是「必須」。",
+          "audio": "audio/2027-01-06/s6.mp3"
+        },
+        {
+          "en": "Always stop at a red light.",
+          "zh": "永遠要在紅燈時停下來。",
+          "tip": "always 是「總是、永遠」。",
+          "audio": "audio/2027-01-06/s7.mp3"
+        },
+        {
+          "en": "Wear a helmet to keep your head safe.",
+          "zh": "戴安全帽保護你的頭。",
+          "tip": "keep ... safe 是「讓……安全」。",
+          "audio": "audio/2027-01-06/s8.mp3"
+        },
+        {
+          "en": "On weekends, families ride bikes by the river.",
+          "zh": "週末，家庭在河邊騎腳踏車。",
+          "tip": "by the river 是「在河邊」。",
+          "audio": "audio/2027-01-06/s9.mp3"
+        },
+        {
+          "en": "A bike ride can be fun and healthy.",
+          "zh": "騎腳踏車可以既有趣又健康。",
+          "tip": "fun 是「有趣的」。",
+          "audio": "audio/2027-01-06/s10.mp3"
+        }
+      ],
+      "vocab": [
+        {
+          "w": "bike",
+          "kk": "baɪk",
+          "zh": "腳踏車",
+          "pos": "名詞",
+          "audio": "audio/2027-01-06/v1.mp3"
+        },
+        {
+          "w": "city",
+          "kk": "ˋsɪti",
+          "zh": "城市",
+          "pos": "名詞",
+          "audio": "audio/2027-01-06/v2.mp3"
+        },
+        {
+          "w": "ride",
+          "kk": "raɪd",
+          "zh": "騎",
+          "pos": "動詞",
+          "audio": "audio/2027-01-06/v3.mp3"
+        },
+        {
+          "w": "station",
+          "kk": "ˋsteʃən",
+          "zh": "車站",
+          "pos": "名詞",
+          "audio": "audio/2027-01-06/v4.mp3"
+        },
+        {
+          "w": "helmet",
+          "kk": "ˋhɛlmɪt",
+          "zh": "安全帽",
+          "pos": "名詞",
+          "audio": "audio/2027-01-06/v5.mp3"
+        },
+        {
+          "w": "safe",
+          "kk": "sef",
+          "zh": "安全的",
+          "pos": "形容詞",
+          "audio": "audio/2027-01-06/v6.mp3"
+        },
+        {
+          "w": "traffic",
+          "kk": "ˋtræfɪk",
+          "zh": "交通、車流",
+          "pos": "名詞",
+          "audio": "audio/2027-01-06/v7.mp3"
+        },
+        {
+          "w": "river",
+          "kk": "ˋrɪvɚ",
+          "zh": "河流",
+          "pos": "名詞",
+          "audio": "audio/2027-01-06/v8.mp3"
+        },
+        {
+          "w": "cheap",
+          "kk": "tʃip",
+          "zh": "便宜的",
+          "pos": "形容詞",
+          "audio": "audio/2027-01-06/v9.mp3"
+        }
+      ],
+      "pattern": {
+        "en": "Riding a bike is good for health.",
+        "zh": "騎腳踏車對健康很好。（動詞-ing 開頭當主詞）",
+        "examples": [
+          "Walking is good for health.",
+          "Reading is good for you."
+        ],
+        "audio": "audio/2027-01-06/p0.mp3",
+        "exampleAudio": [
+          "audio/2027-01-06/p1.mp3",
+          "audio/2027-01-06/p2.mp3"
+        ]
+      },
+      "questions": [
+        {
+          "en": "Do you ride a bike?",
+          "zh": "你騎腳踏車嗎？",
+          "audio": "audio/2027-01-06/q1.mp3"
+        },
+        {
+          "en": "Where do you like to ride a bike?",
+          "zh": "你喜歡在哪裡騎腳踏車？",
+          "audio": "audio/2027-01-06/q2.mp3"
+        },
+        {
+          "en": "Is riding a bike safe in your city?",
+          "zh": "在你的城市騎腳踏車安全嗎？",
+          "audio": "audio/2027-01-06/q3.mp3"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-07",
+      "day": 26,
+      "type": "短篇故事",
+      "title": "The Fox and the Crow",
+      "titleZh": "狐狸與烏鴉",
+      "level": "A2",
+      "sourceNote": "伊索寓言，自寫簡化版",
+      "kkFocus": [
+        {
+          "sound": "ɔ",
+          "tip": "唸「ㄛ」，嘴巴張圓。fall、small、talk 都有。",
+          "words": [
+            {
+              "w": "fall",
+              "kk": "fɔl",
+              "audio": "audio/2027-01-07/k1-1.mp3"
+            },
+            {
+              "w": "small",
+              "kk": "smɔl",
+              "audio": "audio/2027-01-07/k1-2.mp3"
+            },
+            {
+              "w": "talk",
+              "kk": "tɔk",
+              "audio": "audio/2027-01-07/k1-3.mp3"
+            }
+          ]
+        },
+        {
+          "sound": "z",
+          "tip": "唸「ㄙ」但聲帶震動。cheese、please、nose 都有。",
+          "words": [
+            {
+              "w": "cheese",
+              "kk": "tʃiz",
+              "audio": "audio/2027-01-07/k2-1.mp3"
+            },
+            {
+              "w": "please",
+              "kk": "pliz",
+              "audio": "audio/2027-01-07/k2-2.mp3"
+            },
+            {
+              "w": "nose",
+              "kk": "noz",
+              "audio": "audio/2027-01-07/k2-3.mp3"
+            }
+          ]
+        },
+        {
+          "sound": "v",
+          "tip": "上齒輕碰下唇，聲帶震動唸「ㄪ」。voice、lovely、clever 都有。",
+          "words": [
+            {
+              "w": "voice",
+              "kk": "vɔɪs",
+              "audio": "audio/2027-01-07/k3-1.mp3"
+            },
+            {
+              "w": "lovely",
+              "kk": "ˋlʌvli",
+              "audio": "audio/2027-01-07/k3-2.mp3"
+            },
+            {
+              "w": "clever",
+              "kk": "ˋklɛvɚ",
+              "audio": "audio/2027-01-07/k3-3.mp3"
+            }
+          ]
+        }
+      ],
+      "sentences": [
+        {
+          "en": "A crow sat in a tree with a piece of cheese.",
+          "zh": "一隻烏鴉坐在樹上，嘴裡有一塊起司。",
+          "tip": "a piece of 是「一塊」。",
+          "audio": "audio/2027-01-07/s1.mp3"
+        },
+        {
+          "en": "A hungry fox saw the crow and the cheese.",
+          "zh": "一隻飢餓的狐狸看見烏鴉和起司。",
+          "tip": "hungry 是「飢餓的」。",
+          "audio": "audio/2027-01-07/s2.mp3"
+        },
+        {
+          "en": "The fox wanted the cheese very much.",
+          "zh": "狐狸非常想要那塊起司。",
+          "tip": "very much 是「非常」。",
+          "audio": "audio/2027-01-07/s3.mp3"
+        },
+        {
+          "en": "\"Good morning, beautiful crow,\" said the fox.",
+          "zh": "狐狸說：「早安，美麗的烏鴉。」",
+          "tip": "beautiful 是「美麗的」。",
+          "audio": "audio/2027-01-07/s4.mp3"
+        },
+        {
+          "en": "\"You have such lovely feathers.\"",
+          "zh": "「你的羽毛真漂亮。」",
+          "tip": "such 是「如此的」。",
+          "audio": "audio/2027-01-07/s5.mp3"
+        },
+        {
+          "en": "\"I am sure you have a beautiful voice too.\"",
+          "zh": "「我相信你也有美麗的歌聲。」",
+          "tip": "I am sure 是「我相信、我確定」。",
+          "audio": "audio/2027-01-07/s6.mp3"
+        },
+        {
+          "en": "\"Please sing a song for me.\"",
+          "zh": "「請為我唱一首歌。」",
+          "tip": "sing a song 是「唱一首歌」。",
+          "audio": "audio/2027-01-07/s7.mp3"
+        },
+        {
+          "en": "The crow opened her mouth to sing.",
+          "zh": "烏鴉張開嘴巴唱歌。",
+          "tip": "open her mouth 是「張開嘴巴」。",
+          "audio": "audio/2027-01-07/s8.mp3"
+        },
+        {
+          "en": "The cheese fell down, and the fox ate it.",
+          "zh": "起司掉了下來，狐狸把它吃了。",
+          "tip": "fell 是 fall 的過去式。",
+          "audio": "audio/2027-01-07/s9.mp3"
+        },
+        {
+          "en": "Do not believe every sweet word.",
+          "zh": "不要相信每一句甜言蜜語。",
+          "tip": "believe 是「相信」。",
+          "audio": "audio/2027-01-07/s10.mp3"
+        }
+      ],
+      "vocab": [
+        {
+          "w": "fox",
+          "kk": "fɑks",
+          "zh": "狐狸",
+          "pos": "名詞",
+          "audio": "audio/2027-01-07/v1.mp3"
+        },
+        {
+          "w": "cheese",
+          "kk": "tʃiz",
+          "zh": "起司",
+          "pos": "名詞",
+          "audio": "audio/2027-01-07/v2.mp3"
+        },
+        {
+          "w": "tree",
+          "kk": "tri",
+          "zh": "樹",
+          "pos": "名詞",
+          "audio": "audio/2027-01-07/v3.mp3"
+        },
+        {
+          "w": "beautiful",
+          "kk": "ˋbjutəfəl",
+          "zh": "美麗的",
+          "pos": "形容詞",
+          "audio": "audio/2027-01-07/v4.mp3"
+        },
+        {
+          "w": "voice",
+          "kk": "vɔɪs",
+          "zh": "聲音、歌聲",
+          "pos": "名詞",
+          "audio": "audio/2027-01-07/v5.mp3"
+        },
+        {
+          "w": "sing",
+          "kk": "sɪŋ",
+          "zh": "唱歌",
+          "pos": "動詞",
+          "audio": "audio/2027-01-07/v6.mp3"
+        },
+        {
+          "w": "open",
+          "kk": "ˋopən",
+          "zh": "張開、打開",
+          "pos": "動詞",
+          "audio": "audio/2027-01-07/v7.mp3"
+        },
+        {
+          "w": "fall",
+          "kk": "fɔl",
+          "zh": "掉下",
+          "pos": "動詞",
+          "audio": "audio/2027-01-07/v8.mp3"
+        },
+        {
+          "w": "hungry",
+          "kk": "ˋhʌŋgri",
+          "zh": "飢餓的",
+          "pos": "形容詞",
+          "audio": "audio/2027-01-07/v9.mp3"
+        }
+      ],
+      "pattern": {
+        "en": "The crow opened her mouth to sing.",
+        "zh": "烏鴉張開嘴巴唱歌。（to + 動詞，表示目的）",
+        "examples": [
+          "I opened the door to go out.",
+          "She opened the book to read."
+        ],
+        "audio": "audio/2027-01-07/p0.mp3",
+        "exampleAudio": [
+          "audio/2027-01-07/p1.mp3",
+          "audio/2027-01-07/p2.mp3"
+        ]
+      },
+      "questions": [
+        {
+          "en": "Do you like cheese?",
+          "zh": "你喜歡起司嗎？",
+          "audio": "audio/2027-01-07/q1.mp3"
+        },
+        {
+          "en": "Can you sing a song?",
+          "zh": "你會唱歌嗎？",
+          "audio": "audio/2027-01-07/q2.mp3"
+        },
+        {
+          "en": "Do you believe sweet words easily?",
+          "zh": "你容易相信甜言蜜語嗎？",
+          "audio": "audio/2027-01-07/q3.mp3"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-08",
+      "day": 27,
+      "type": "新聞簡化",
+      "title": "Reading at the Library",
+      "titleZh": "在圖書館閱讀",
+      "level": "A2",
+      "sourceNote": "新聞主題：城市圖書館與閱讀習慣，簡化改寫",
+      "kkFocus": [
+        {
+          "sound": "i",
+          "tip": "唸長「ㄧ」，嘴角往兩邊拉。read、free、people 都有。",
+          "words": [
+            {
+              "w": "read",
+              "kk": "rid",
+              "audio": "audio/2027-01-08/k1-1.mp3"
+            },
+            {
+              "w": "free",
+              "kk": "fri",
+              "audio": "audio/2027-01-08/k1-2.mp3"
+            },
+            {
+              "w": "people",
+              "kk": "ˋpipəl",
+              "audio": "audio/2027-01-08/k1-3.mp3"
+            }
+          ]
+        },
+        {
+          "sound": "θ",
+          "tip": "舌尖輕碰上齒，送氣唸「ㄙ」但舌頭伸出。think、month、healthy 都有。",
+          "words": [
+            {
+              "w": "think",
+              "kk": "θɪŋk",
+              "audio": "audio/2027-01-08/k2-1.mp3"
+            },
+            {
+              "w": "month",
+              "kk": "mʌnθ",
+              "audio": "audio/2027-01-08/k2-2.mp3"
+            },
+            {
+              "w": "healthy",
+              "kk": "ˋhɛlθi",
+              "audio": "audio/2027-01-08/k2-3.mp3"
+            }
+          ]
+        },
+        {
+          "sound": "ɝ",
+          "tip": "唸捲舌的「ㄦ」重音。learn、return、first 都有。",
+          "words": [
+            {
+              "w": "learn",
+              "kk": "lɝn",
+              "audio": "audio/2027-01-08/k3-1.mp3"
+            },
+            {
+              "w": "return",
+              "kk": "rɪˋtɝn",
+              "audio": "audio/2027-01-08/k3-2.mp3"
+            },
+            {
+              "w": "first",
+              "kk": "fɝst",
+              "audio": "audio/2027-01-08/k3-3.mp3"
+            }
+          ]
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Libraries are quiet places in the city.",
+          "zh": "圖書館是城市裡安靜的地方。",
+          "tip": "quiet 是「安靜的」。",
+          "audio": "audio/2027-01-08/s1.mp3"
+        },
+        {
+          "en": "People go there to read and study.",
+          "zh": "人們去那裡閱讀和學習。",
+          "tip": "go there to 是「去那裡做……」。",
+          "audio": "audio/2027-01-08/s2.mp3"
+        },
+        {
+          "en": "You can borrow books for free.",
+          "zh": "你可以免費借書。",
+          "tip": "for free 是「免費」。",
+          "audio": "audio/2027-01-08/s3.mp3"
+        },
+        {
+          "en": "There are story books for children.",
+          "zh": "那裡有給兒童的故事書。",
+          "tip": "story books 是「故事書」。",
+          "audio": "audio/2027-01-08/s4.mp3"
+        },
+        {
+          "en": "Students read there before exams.",
+          "zh": "學生在考試前在那裡讀書。",
+          "tip": "before exams 是「考試前」。",
+          "audio": "audio/2027-01-08/s5.mp3"
+        },
+        {
+          "en": "Older people read newspapers in the morning.",
+          "zh": "年長者早上在那裡看報紙。",
+          "tip": "newspapers 是「報紙」。",
+          "audio": "audio/2027-01-08/s6.mp3"
+        },
+        {
+          "en": "Reading helps us learn new words.",
+          "zh": "閱讀幫助我們學習新單字。",
+          "tip": "helps us learn 是「幫助我們學習」。",
+          "audio": "audio/2027-01-08/s7.mp3"
+        },
+        {
+          "en": "A good book can take us to new places.",
+          "zh": "一本好書能帶我們去新的地方。",
+          "tip": "take us to 是「帶我們去」。",
+          "audio": "audio/2027-01-08/s8.mp3"
+        },
+        {
+          "en": "Please return books on time.",
+          "zh": "請準時還書。",
+          "tip": "on time 是「準時」。",
+          "audio": "audio/2027-01-08/s9.mp3"
+        },
+        {
+          "en": "Let us read a little every day.",
+          "zh": "讓我們每天讀一點。",
+          "tip": "a little 是「一點點」。",
+          "audio": "audio/2027-01-08/s10.mp3"
+        }
+      ],
+      "vocab": [
+        {
+          "w": "library",
+          "kk": "ˋlaɪˏbrɛri",
+          "zh": "圖書館",
+          "pos": "名詞",
+          "audio": "audio/2027-01-08/v1.mp3"
+        },
+        {
+          "w": "book",
+          "kk": "bʊk",
+          "zh": "書",
+          "pos": "名詞",
+          "audio": "audio/2027-01-08/v2.mp3"
+        },
+        {
+          "w": "quiet",
+          "kk": "ˋkwaɪət",
+          "zh": "安靜的",
+          "pos": "形容詞",
+          "audio": "audio/2027-01-08/v3.mp3"
+        },
+        {
+          "w": "story",
+          "kk": "ˋstɔri",
+          "zh": "故事",
+          "pos": "名詞",
+          "audio": "audio/2027-01-08/v4.mp3"
+        },
+        {
+          "w": "borrow",
+          "kk": "ˋbɑro",
+          "zh": "借（入）",
+          "pos": "動詞",
+          "audio": "audio/2027-01-08/v5.mp3"
+        },
+        {
+          "w": "return",
+          "kk": "rɪˋtɝn",
+          "zh": "歸還",
+          "pos": "動詞",
+          "audio": "audio/2027-01-08/v6.mp3"
+        },
+        {
+          "w": "learn",
+          "kk": "lɝn",
+          "zh": "學習",
+          "pos": "動詞",
+          "audio": "audio/2027-01-08/v7.mp3"
+        },
+        {
+          "w": "free",
+          "kk": "fri",
+          "zh": "免費的",
+          "pos": "形容詞",
+          "audio": "audio/2027-01-08/v8.mp3"
+        },
+        {
+          "w": "weekend",
+          "kk": "ˋwikˏɛnd",
+          "zh": "週末",
+          "pos": "名詞",
+          "audio": "audio/2027-01-08/v9.mp3"
+        }
+      ],
+      "pattern": {
+        "en": "You can borrow books for free.",
+        "zh": "你可以免費借書。（can + 動詞，表示「可以」）",
+        "examples": [
+          "We can learn English for free.",
+          "You can read books here."
+        ],
+        "audio": "audio/2027-01-08/p0.mp3",
+        "exampleAudio": [
+          "audio/2027-01-08/p1.mp3",
+          "audio/2027-01-08/p2.mp3"
+        ]
+      },
+      "questions": [
+        {
+          "en": "Do you like reading books?",
+          "zh": "你喜歡看書嗎？",
+          "audio": "audio/2027-01-08/q1.mp3"
+        },
+        {
+          "en": "What book do you want to read?",
+          "zh": "你想讀什麼書？",
+          "audio": "audio/2027-01-08/q2.mp3"
+        },
+        {
+          "en": "Do you go to the library?",
+          "zh": "你去圖書館嗎？",
+          "audio": "audio/2027-01-08/q3.mp3"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-09",
+      "day": 28,
+      "type": "生活對話",
+      "title": "At the Supermarket",
+      "titleZh": "在超市",
+      "level": "A2",
+      "sourceNote": "生活英文對話",
+      "kkFocus": [
+        {
+          "sound": "ʃ",
+          "tip": "唸「ㄒ」但舌頭不捲。fresh、cash、shop 都有。",
+          "words": [
+            {
+              "w": "fresh",
+              "kk": "frɛʃ",
+              "audio": "audio/2027-01-09/k1-1.mp3"
+            },
+            {
+              "w": "cash",
+              "kk": "kæʃ",
+              "audio": "audio/2027-01-09/k1-2.mp3"
+            },
+            {
+              "w": "shop",
+              "kk": "ʃɑp",
+              "audio": "audio/2027-01-09/k1-3.mp3"
+            }
+          ]
+        },
+        {
+          "sound": "tʃ",
+          "tip": "唸「ㄑ」但舌頭不捲。cheap、choose、much 都有。",
+          "words": [
+            {
+              "w": "cheap",
+              "kk": "tʃip",
+              "audio": "audio/2027-01-09/k2-1.mp3"
+            },
+            {
+              "w": "choose",
+              "kk": "tʃuz",
+              "audio": "audio/2027-01-09/k2-2.mp3"
+            },
+            {
+              "w": "much",
+              "kk": "mʌtʃ",
+              "audio": "audio/2027-01-09/k2-3.mp3"
+            }
+          ]
+        },
+        {
+          "sound": "ɑ",
+          "tip": "唸「ㄚ」，嘴巴張大。shop、box、hot 都有。",
+          "words": [
+            {
+              "w": "shop",
+              "kk": "ʃɑp",
+              "audio": "audio/2027-01-09/k3-1.mp3"
+            },
+            {
+              "w": "box",
+              "kk": "bɑks",
+              "audio": "audio/2027-01-09/k3-2.mp3"
+            },
+            {
+              "w": "hot",
+              "kk": "hɑt",
+              "audio": "audio/2027-01-09/k3-3.mp3"
+            }
+          ]
+        }
+      ],
+      "sentences": [
+        {
+          "en": "A: Excuse me, where is the milk?",
+          "zh": "A：不好意思，牛奶在哪裡？",
+          "tip": "Excuse me 是禮貌的開頭。",
+          "audio": "audio/2027-01-09/s1.mp3"
+        },
+        {
+          "en": "B: It is over there, next to the bread.",
+          "zh": "B：在那邊，麵包旁邊。",
+          "tip": "next to 是「在……旁邊」。",
+          "audio": "audio/2027-01-09/s2.mp3"
+        },
+        {
+          "en": "A: How much is this milk?",
+          "zh": "A：這瓶牛奶多少錢？",
+          "tip": "How much is 是問價錢。",
+          "audio": "audio/2027-01-09/s3.mp3"
+        },
+        {
+          "en": "B: It is sixty dollars.",
+          "zh": "B：六十元。",
+          "tip": "dollars 是「元」。",
+          "audio": "audio/2027-01-09/s4.mp3"
+        },
+        {
+          "en": "A: Is the bread fresh today?",
+          "zh": "A：今天的麵包新鮮嗎？",
+          "tip": "fresh 是「新鮮的」。",
+          "audio": "audio/2027-01-09/s5.mp3"
+        },
+        {
+          "en": "B: Yes, we made it this morning.",
+          "zh": "B：是的，我們今天早上做的。",
+          "tip": "made 是 make 的過去式。",
+          "audio": "audio/2027-01-09/s6.mp3"
+        },
+        {
+          "en": "A: I will take one bag of apples too.",
+          "zh": "A：我也要一袋蘋果。",
+          "tip": "take 是「拿、買」。",
+          "audio": "audio/2027-01-09/s7.mp3"
+        },
+        {
+          "en": "B: Do you need a shopping bag?",
+          "zh": "B：你需要購物袋嗎？",
+          "tip": "shopping bag 是「購物袋」。",
+          "audio": "audio/2027-01-09/s8.mp3"
+        },
+        {
+          "en": "A: No, thank you. I have my own bag.",
+          "zh": "A：不用，謝謝。我有自己的袋子。",
+          "tip": "my own 是「我自己的」。",
+          "audio": "audio/2027-01-09/s9.mp3"
+        },
+        {
+          "en": "B: You can pay by cash or by card.",
+          "zh": "B：你可以用現金或刷卡付款。",
+          "tip": "pay by 是「用……付款」。",
+          "audio": "audio/2027-01-09/s10.mp3"
+        }
+      ],
+      "vocab": [
+        {
+          "w": "supermarket",
+          "kk": "ˋsupɚˏmɑrkɪt",
+          "zh": "超市",
+          "pos": "名詞",
+          "audio": "audio/2027-01-09/v1.mp3"
+        },
+        {
+          "w": "milk",
+          "kk": "mɪlk",
+          "zh": "牛奶",
+          "pos": "名詞",
+          "audio": "audio/2027-01-09/v2.mp3"
+        },
+        {
+          "w": "bread",
+          "kk": "brɛd",
+          "zh": "麵包",
+          "pos": "名詞",
+          "audio": "audio/2027-01-09/v3.mp3"
+        },
+        {
+          "w": "fresh",
+          "kk": "frɛʃ",
+          "zh": "新鮮的",
+          "pos": "形容詞",
+          "audio": "audio/2027-01-09/v4.mp3"
+        },
+        {
+          "w": "basket",
+          "kk": "ˋbæskɪt",
+          "zh": "籃子",
+          "pos": "名詞",
+          "audio": "audio/2027-01-09/v5.mp3"
+        },
+        {
+          "w": "price",
+          "kk": "praɪs",
+          "zh": "價錢",
+          "pos": "名詞",
+          "audio": "audio/2027-01-09/v6.mp3"
+        },
+        {
+          "w": "bag",
+          "kk": "bæg",
+          "zh": "袋子",
+          "pos": "名詞",
+          "audio": "audio/2027-01-09/v7.mp3"
+        },
+        {
+          "w": "pay",
+          "kk": "pe",
+          "zh": "付款",
+          "pos": "動詞",
+          "audio": "audio/2027-01-09/v8.mp3"
+        },
+        {
+          "w": "cash",
+          "kk": "kæʃ",
+          "zh": "現金",
+          "pos": "名詞",
+          "audio": "audio/2027-01-09/v9.mp3"
+        }
+      ],
+      "pattern": {
+        "en": "How much is the milk?",
+        "zh": "牛奶多少錢？（How much is + 東西，問價錢）",
+        "examples": [
+          "How much is the bread?",
+          "How much are the apples?"
+        ],
+        "audio": "audio/2027-01-09/p0.mp3",
+        "exampleAudio": [
+          "audio/2027-01-09/p1.mp3",
+          "audio/2027-01-09/p2.mp3"
+        ]
+      },
+      "questions": [
+        {
+          "en": "Do you go to the supermarket often?",
+          "zh": "你常去超市嗎？",
+          "audio": "audio/2027-01-09/q1.mp3"
+        },
+        {
+          "en": "What do you buy at the supermarket?",
+          "zh": "你在超市買什麼？",
+          "audio": "audio/2027-01-09/q2.mp3"
+        },
+        {
+          "en": "Do you pay by cash or by card?",
+          "zh": "你用現金還是刷卡付款？",
+          "audio": "audio/2027-01-09/q3.mp3"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-10",
+      "day": 29,
+      "type": "週複習",
+      "title": "Week 4 Review",
+      "titleZh": "第四週複習",
+      "level": "A2",
+      "sourceNote": "複習本週 6 課的重點句與生詞",
+      "kkFocus": [
+        {
+          "sound": "b",
+          "tip": "複習：雙唇彈開唸「ㄅ」。back、busy、bag 都有。",
+          "words": [
+            {
+              "w": "back",
+              "kk": "bæk",
+              "audio": "audio/2027-01-10/k1-1.mp3"
+            },
+            {
+              "w": "busy",
+              "kk": "ˋbɪzi",
+              "audio": "audio/2027-01-10/k1-2.mp3"
+            },
+            {
+              "w": "bag",
+              "kk": "bæg",
+              "audio": "audio/2027-01-10/k1-3.mp3"
+            }
+          ]
+        },
+        {
+          "sound": "k",
+          "tip": "複習：舌根彈開送氣唸「ㄎ」。crow、clever、drink 都有。",
+          "words": [
+            {
+              "w": "crow",
+              "kk": "kro",
+              "audio": "audio/2027-01-10/k2-1.mp3"
+            },
+            {
+              "w": "clever",
+              "kk": "ˋklɛvɚ",
+              "audio": "audio/2027-01-10/k2-2.mp3"
+            },
+            {
+              "w": "drink",
+              "kk": "drɪŋk",
+              "audio": "audio/2027-01-10/k2-3.mp3"
+            }
+          ]
+        },
+        {
+          "sound": "aɪ",
+          "tip": "複習：唸「ㄞ」。bike、ride、light 都有。",
+          "words": [
+            {
+              "w": "bike",
+              "kk": "baɪk",
+              "audio": "audio/2027-01-10/k3-1.mp3"
+            },
+            {
+              "w": "ride",
+              "kk": "raɪd",
+              "audio": "audio/2027-01-10/k3-2.mp3"
+            },
+            {
+              "w": "light",
+              "kk": "laɪt",
+              "audio": "audio/2027-01-10/k3-3.mp3"
+            }
+          ]
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Many people go back to work today.",
+          "zh": "很多人今天回到工作崗位。（1/4）",
+          "tip": "go back to 是「回到」。",
+          "audio": "audio/2027-01-10/s1.mp3"
+        },
+        {
+          "en": "A calm start makes a good week.",
+          "zh": "平穩的開始帶來美好的一週。（1/4）",
+          "tip": "calm 是「平靜的」。",
+          "audio": "audio/2027-01-10/s2.mp3"
+        },
+        {
+          "en": "She put the stones into the pitcher.",
+          "zh": "她把石頭放進水壺裡。（1/5）",
+          "tip": "put ... into 是「放進」。",
+          "audio": "audio/2027-01-10/s3.mp3"
+        },
+        {
+          "en": "A clever idea can solve a hard problem.",
+          "zh": "一個聰明的點子能解決困難的問題。（1/5）",
+          "tip": "solve 是「解決」。",
+          "audio": "audio/2027-01-10/s4.mp3"
+        },
+        {
+          "en": "Riding a bike is good for our health.",
+          "zh": "騎腳踏車對健康很好。（1/6）",
+          "tip": "be good for 是「有益」。",
+          "audio": "audio/2027-01-10/s5.mp3"
+        },
+        {
+          "en": "Always stop at a red light.",
+          "zh": "永遠要在紅燈時停下來。（1/6）",
+          "tip": "always 是「總是」。",
+          "audio": "audio/2027-01-10/s6.mp3"
+        },
+        {
+          "en": "The crow opened her mouth to sing.",
+          "zh": "烏鴉張開嘴巴唱歌。（1/7）",
+          "tip": "to sing 是目的。",
+          "audio": "audio/2027-01-10/s7.mp3"
+        },
+        {
+          "en": "Do not believe every sweet word.",
+          "zh": "不要相信每一句甜言蜜語。（1/7）",
+          "tip": "believe 是「相信」。",
+          "audio": "audio/2027-01-10/s8.mp3"
+        },
+        {
+          "en": "You can borrow books for free.",
+          "zh": "你可以免費借書。（1/8）",
+          "tip": "for free 是「免費」。",
+          "audio": "audio/2027-01-10/s9.mp3"
+        },
+        {
+          "en": "How much is this milk?",
+          "zh": "這瓶牛奶多少錢？（1/9）",
+          "tip": "How much is 問價錢。",
+          "audio": "audio/2027-01-10/s10.mp3"
+        }
+      ],
+      "vocab": [
+        {
+          "w": "holiday",
+          "kk": "ˋhɑləˏde",
+          "zh": "假期",
+          "pos": "名詞",
+          "audio": "audio/2027-01-10/v1.mp3"
+        },
+        {
+          "w": "crow",
+          "kk": "kro",
+          "zh": "烏鴉",
+          "pos": "名詞",
+          "audio": "audio/2027-01-10/v2.mp3"
+        },
+        {
+          "w": "stone",
+          "kk": "ston",
+          "zh": "石頭",
+          "pos": "名詞",
+          "audio": "audio/2027-01-10/v3.mp3"
+        },
+        {
+          "w": "bike",
+          "kk": "baɪk",
+          "zh": "腳踏車",
+          "pos": "名詞",
+          "audio": "audio/2027-01-10/v4.mp3"
+        },
+        {
+          "w": "helmet",
+          "kk": "ˋhɛlmɪt",
+          "zh": "安全帽",
+          "pos": "名詞",
+          "audio": "audio/2027-01-10/v5.mp3"
+        },
+        {
+          "w": "cheese",
+          "kk": "tʃiz",
+          "zh": "起司",
+          "pos": "名詞",
+          "audio": "audio/2027-01-10/v6.mp3"
+        },
+        {
+          "w": "library",
+          "kk": "ˋlaɪˏbrɛri",
+          "zh": "圖書館",
+          "pos": "名詞",
+          "audio": "audio/2027-01-10/v7.mp3"
+        },
+        {
+          "w": "borrow",
+          "kk": "ˋbɑro",
+          "zh": "借（入）",
+          "pos": "動詞",
+          "audio": "audio/2027-01-10/v8.mp3"
+        },
+        {
+          "w": "cash",
+          "kk": "kæʃ",
+          "zh": "現金",
+          "pos": "名詞",
+          "audio": "audio/2027-01-10/v9.mp3"
+        }
+      ],
+      "pattern": {
+        "en": "I can learn a little every day.",
+        "zh": "我每天可以學一點。（a little，表示「一點點」）",
+        "examples": [
+          "I can read a little every day.",
+          "We can speak a little every day."
+        ],
+        "audio": "audio/2027-01-10/p0.mp3",
+        "exampleAudio": [
+          "audio/2027-01-10/p1.mp3",
+          "audio/2027-01-10/p2.mp3"
+        ]
+      },
+      "questions": [
+        {
+          "en": "Which lesson do you like best this week?",
+          "zh": "你最喜歡這週的哪一課？",
+          "audio": "audio/2027-01-10/q1.mp3"
+        },
+        {
+          "en": "What new words do you remember?",
+          "zh": "你記得哪些新單字？",
+          "audio": "audio/2027-01-10/q2.mp3"
+        },
+        {
+          "en": "What will you practice next week?",
+          "zh": "你下週打算練習什麼？",
+          "audio": "audio/2027-01-10/q3.mp3"
+        }
+      ]
     }
   ]
 }
